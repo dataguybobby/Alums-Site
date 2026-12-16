@@ -29,6 +29,9 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   trailingSlash: true,
+  // Proxy issues the slash 308 (and one-hop legacy player URLs). If Next
+  // adds the slash first, /desk/herbert never reaches the player redirect.
+  skipTrailingSlashRedirect: true,
   poweredByHeader: false,
   images: {
     formats: ["image/avif", "image/webp"],

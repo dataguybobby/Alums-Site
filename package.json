@@ -9,7 +9,7 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "check-data": "node scripts/check-data.mjs",
+    "check-data": "node scripts/check-data.mjs && node --experimental-strip-types --no-warnings scripts/check-legacy.ts",
     "snapshot": "node scripts/snapshot-week.mjs",
     "extract": "node scripts/extract-legacy.mjs"
   },
