@@ -1,5 +1,13 @@
+import { getDeskBySchool } from "./desks";
 import { dash, hasSnap, isDef, isOl, pprValue } from "./scoring";
-import type { Player, WeekBox } from "./types";
+import type { DeskSlug, Player, WeekBox } from "./types";
+
+export type TickerItem = {
+  playerId?: string;
+  desk?: DeskSlug;
+  name: string;
+  rest: string;
+};
 
 export function teamScore(box: WeekBox | undefined): string {
   if (box?.teamScore) return box.teamScore;
@@ -36,8 +44,8 @@ export function pprCell(player: Player, box: WeekBox | undefined): string {
   return "—";
 }
 
-export function tickerLine(player: Player, box: WeekBox | undefined): string {
-  const tag = `${player.name} · ${player.pos} ${player.team}`;
+function tickerRest(player: Player, box: WeekBox | undefined): string {
+  const tag = ` · ${player.pos} ${player.team}`;
   if ((player.league || "NFL") === "CFL") {
     return `${tag} · CFL · ${box?.result || box?.note || "—"}`;
   }
@@ -56,6 +64,17 @@ export function tickerLine(player: Player, box: WeekBox | undefined): string {
     return `${tag} · ${def}${st} · team ${teamScore(box)}*`;
   }
   return `${tag} · ${box?.note || box?.result || "—"}`;
+}
+
+export function tickerItem(player: Player, box: WeekBox | undefined): TickerItem {
+  const desk = (player.league || "NFL") === "CFL" ? undefined : getDeskBySchool(player.school);
+  const slug = desk?.slug;
+  return {
+    name: player.name,
+    rest: tickerRest(player, box),
+    playerId: slug ? player.id : undefined,
+    desk: slug,
+  };
 }
 
 export function parseBox(box: WeekBox | undefined, pos: string) {

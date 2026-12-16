@@ -8,7 +8,7 @@ import { Ticker } from "@/components/Ticker";
 import { WeekToggle } from "@/components/WeekToggle";
 import { rankPerformers } from "@/lib/board";
 import { deskHref, isDeskSlug, playerHref, requireDesk } from "@/lib/desks";
-import { newsHref, pprCell, statLine, tickerLine } from "@/lib/format";
+import { newsHref, pprCell, statLine, tickerItem } from "@/lib/format";
 import { deskCounts, newsForSchool, playersForSchool } from "@/lib/players";
 import { availableWeeks, boxesForWeek, parseWeekParam, resolveDefaultWeek } from "@/lib/weeks";
 import type { DeskSlug } from "@/lib/types";
@@ -39,14 +39,14 @@ export default async function DeskHomePage({
   const rest = news.filter((n) => n !== featured).slice(0, 4);
   const ticker = players
     .filter((p) => p.featured || boxes[p.id])
-    .map((p) => tickerLine(p, boxes[p.id]));
+    .map((p) => tickerItem(p, boxes[p.id]));
 
   const isOregon = desk.id === "oregon";
 
   return (
     <div className={`page ${desk.bodyClass}`}>
       <Header variant="desk" desk={desk} active="home" />
-      <Ticker lines={ticker} />
+      <Ticker items={ticker} />
       <main>
         <section className="hero compact">
           <div className="wrap hero-brand">

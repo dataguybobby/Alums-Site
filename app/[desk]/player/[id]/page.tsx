@@ -4,7 +4,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Ticker } from "@/components/Ticker";
 import { isDeskSlug, playerHref, requireDesk, schoolLabel } from "@/lib/desks";
-import { newsHref, parseBox, pprCell, tickerLine } from "@/lib/format";
+import { newsHref, parseBox, pprCell, tickerItem } from "@/lib/format";
 import { getPlayer, newsForPlayer, playersForSchool } from "@/lib/players";
 import { dash, num } from "@/lib/scoring";
 import { SEASON_YEAR } from "@/lib/site";
@@ -54,7 +54,7 @@ export default async function PlayerPage({
   const related = newsForPlayer(player.id);
   const ticker = playersForSchool(desk.id)
     .filter((p) => p.featured)
-    .map((p) => tickerLine(p, current.boxes[p.id]));
+    .map((p) => tickerItem(p, current.boxes[p.id]));
 
   const seasonPass = weekRows.reduce((s, row) => s + num(parseBox(row.box, player.pos).pyds), 0);
   const seasonPassTd = weekRows.reduce((s, row) => s + num(parseBox(row.box, player.pos).ptd), 0);
@@ -67,7 +67,7 @@ export default async function PlayerPage({
   return (
     <div className={`page ${desk.bodyClass}`}>
       <Header variant="desk" desk={desk} active="roster" />
-      <Ticker lines={ticker} />
+      <Ticker items={ticker} />
       <main>
         <section className="section">
           <div className="wrap">

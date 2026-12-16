@@ -6,7 +6,7 @@ import { Seal } from "@/components/Seal";
 import { StatsBoards } from "@/components/StatsBoards";
 import { Ticker } from "@/components/Ticker";
 import { deskHref, isDeskSlug, requireDesk } from "@/lib/desks";
-import { tickerLine } from "@/lib/format";
+import { tickerItem } from "@/lib/format";
 import { playersForSchool } from "@/lib/players";
 import { availableWeeks, boxesForWeek, parseWeekParam, resolveDefaultWeek } from "@/lib/weeks";
 import type { DeskSlug } from "@/lib/types";
@@ -48,12 +48,12 @@ export default async function StatsPage({
   const { boxes } = await boxesForWeek(selectedWeek);
   const ticker = players
     .filter((p) => p.featured || boxes[p.id])
-    .map((p) => tickerLine(p, boxes[p.id]));
+    .map((p) => tickerItem(p, boxes[p.id]));
 
   return (
     <div className={`page ${desk.bodyClass}`}>
       <Header variant="desk" desk={desk} active="stats" />
-      <Ticker lines={ticker} />
+      <Ticker items={ticker} />
       <main>
         <section className="hero slim">
           <div className="wrap hero-title">

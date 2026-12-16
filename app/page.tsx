@@ -1,12 +1,14 @@
 import Link from "next/link";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { Ticker } from "@/components/Ticker";
 import { WeekToggle } from "@/components/WeekToggle";
 import { Seal } from "@/components/Seal";
 import { bestAtPos, cupStandings, sundayKings } from "@/lib/board";
 import { desks } from "@/lib/desks";
 import { allPlayers } from "@/lib/players";
 import { pprValue } from "@/lib/scoring";
+import { tickerItem } from "@/lib/format";
 import { SITE_DESCRIPTION } from "@/lib/site";
 import { SKILL_POSITIONS } from "@/lib/types";
 import { availableWeeks, boxesForWeek, parseWeekParam, resolveDefaultWeek } from "@/lib/weeks";
@@ -32,10 +34,14 @@ export default async function HomePage({
   const { boxes, status } = await boxesForWeek(week);
   const cup = cupStandings(allPlayers, boxes);
   const kings = sundayKings(allPlayers, boxes);
+  const ticker = allPlayers
+    .filter((p) => p.featured)
+    .map((p) => tickerItem(p, boxes[p.id]));
 
   return (
     <div className="page network">
       <Header variant="network" active="network" />
+      <Ticker items={ticker} />
       <main>
         <section className="hero">
           <div className="wrap">

@@ -145,8 +145,18 @@ footer {
   animation: tick 260s linear infinite;
   width: max-content;
 }
-.ticker:hover .ticker-track {
+.ticker:hover .ticker-track,
+.ticker:focus-within .ticker-track {
   animation-play-state: paused;
+}
+.ticker a {
+  color: inherit;
+  text-decoration: none;
+}
+.ticker a:hover,
+.ticker a:focus,
+.ticker a:focus-visible {
+  text-decoration: underline;
 }
 @keyframes tick {
   from {
@@ -162,6 +172,9 @@ footer {
     flex-wrap: wrap;
     width: 100%;
     white-space: normal;
+  }
+  .ticker-item[aria-hidden="true"] {
+    display: none;
   }
 }
 h1,
