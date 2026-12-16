@@ -81,4 +81,46 @@ export function playerPath(player: Player): string {
   return playerHref(slug, player.id);
 }
 
+export function deskWeekSummary(
+  schoolName: string,
+  week: number,
+  players: Player[],
+  boxes: Record<string, WeekBox>,
+): string {
+  const snapped = snappedPlayers(players, boxes);
+  if (!snapped.length) {
+    return `In Week ${week}, no ${schoolName} alumni recorded a snap in the stored boxes.`;
+  }
+  const skill = snapped.filter((p) => !isDef(p.pos));
+  const total = Math.round(skill.reduce((sum, p) => sum + pprValue(boxes[p.id]), 0) * 10) / 10;
+  const leader = skill.slice().sort((a, b) => pprValue(boxes[b.id]) - pprValue(boxes[a.id]))[0];
+  const leaderPpr = leader ? pprValue(boxes[leader.id]) : 0;
+  let line = `In Week ${week}, ${schoolName} alumni combined for ${total} PPR across ${snapped.length} players with a snap`;
+  if (leader && leaderPpr) {
+    line += `, led by ${leader.name} (${leaderPpr} PPR)`;
+  }
+  return `${line}.`;
+}
+
+export function playerSeasonSummary(
+  player: Player,
+  weekRows: Array<{ week: number; box: WeekBox | undefined }>,
+): string {
+  const played = weekRows.filter((row) => hasSnap(row.box));
+  const games = played.length;
+  if (!games) {
+    return `${player.name} has no stored snap in the ${weekRows.length} week boxes on file.`;
+  }
+  const ppr = Math.round(played.reduce((sum, row) => sum + pprValue(row.box), 0) * 10) / 10;
+  const bits = [`${player.name} has ${games} stored game${games === 1 ? "" : "s"}`];
+  if (!isDef(player.pos) && isSkill(player.pos)) {
+    bits.push(`${ppr} PPR`);
+  }
+  const last = played[played.length - 1];
+  if (last?.box?.result && last.box.result !== "—" && last.box.result !== "-") {
+    bits.push(`latest result ${last.box.result}`);
+  }
+  return `${bits.join(", ")}.`;
+}
+
 export { schoolName };

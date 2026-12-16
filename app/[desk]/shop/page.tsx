@@ -1,9 +1,10 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
+import { DeskHero } from "@/components/DeskHero";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
-import { Seal } from "@/components/Seal";
 import { deskHref, isDeskSlug, requireDesk } from "@/lib/desks";
+import { deskShopH1, deskShopTitle, pageMetadata } from "@/lib/seo";
 import type { DeskSlug } from "@/lib/types";
 import type { Metadata } from "next";
 
@@ -17,11 +18,12 @@ export async function generateMetadata({
   const { desk: slug } = await params;
   if (!isDeskSlug(slug)) return {};
   const desk = requireDesk(slug);
-  return {
-    title: `Shop · ${desk.channel}`,
-    description: `Affiliate gear for the ${desk.name} tree is coming soon.`,
-    alternates: { canonical: deskHref(desk.slug as DeskSlug, "shop") },
-  };
+  return pageMetadata(
+    deskShopTitle(desk),
+    `Affiliate gear for the ${desk.name} tree is coming soon.`,
+    deskHref(desk.slug as DeskSlug, "shop"),
+    { robots: { index: false, follow: false } },
+  );
 }
 
 export default async function ShopPage({ params }: { params: Promise<{ desk: string }> }) {
@@ -33,14 +35,7 @@ export default async function ShopPage({ params }: { params: Promise<{ desk: str
     <div className={`page ${desk.bodyClass}`}>
       <Header variant="desk" desk={desk} active="shop" />
       <main>
-        <section className="hero slim">
-          <div className="wrap hero-title">
-            <Link href={desk.href}>
-              <Seal src={desk.seal} alt={desk.channel} size={72} className="hero-seal" />
-            </Link>
-            <h1>{desk.channel}</h1>
-          </div>
-        </section>
+        <DeskHero desk={desk} h1={deskShopH1(desk)} />
         <section className="section">
           <div className="wrap">
             <h2>Shop — coming soon</h2>

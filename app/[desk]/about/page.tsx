@@ -1,7 +1,11 @@
 import { notFound } from "next/navigation";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
-import { isDeskSlug, requireDesk } from "@/lib/desks";
+import { JsonLd } from "@/components/JsonLd";
+import { deskAboutTitle, deskBreadcrumb, pageMetadata } from "@/lib/seo";
+import { deskHref, isDeskSlug, requireDesk } from "@/lib/desks";
+import { SEASON_YEAR, SITE_NAME } from "@/lib/site";
+import type { DeskSlug } from "@/lib/types";
 import type { Metadata } from "next";
 
 export const revalidate = 3600;
@@ -10,11 +14,20 @@ export function generateStaticParams() {
   return [{ desk: "producks" }];
 }
 
-export const metadata: Metadata = {
-  title: "The Idea",
-  description: "Product brief for The Alums.",
-  alternates: { canonical: "/producks/about/" },
-};
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ desk: string }>;
+}): Promise<Metadata> {
+  const { desk: slug } = await params;
+  if (!isDeskSlug(slug)) return {};
+  const desk = requireDesk(slug);
+  return pageMetadata(
+    deskAboutTitle(desk),
+    `${SITE_NAME} tracks ${desk.name} alumni in the NFL — week boards, player files, and PPR from nflverse and ESPN.`,
+    deskHref(desk.slug as DeskSlug, "about"),
+  );
+}
 
 export default async function AboutPage({ params }: { params: Promise<{ desk: string }> }) {
   const { desk: slug } = await params;
@@ -25,43 +38,36 @@ export default async function AboutPage({ params }: { params: Promise<{ desk: st
   return (
     <div className={`page ${desk.bodyClass}`}>
       <Header variant="desk" desk={desk} active="about" />
+      <JsonLd data={deskBreadcrumb(desk, { name: "About", path: deskHref(desk.slug as DeskSlug, "about") })} />
       <main>
         <section className="section">
           <div className="wrap prose">
-            <div className="kicker">Product brief</div>
-            <h1 style={{ fontSize: 56, textTransform: "uppercase", lineHeight: 0.95 }}>A desk for a college tree.</h1>
+            <div className="kicker">{desk.channel}</div>
+            <h1 style={{ fontSize: 56, textTransform: "uppercase", lineHeight: 0.95 }}>About The Alums</h1>
             <p style={{ fontSize: 18, marginTop: 16 }}>
-              Bleacher Report organizes the sports internet around leagues and teams. The Alums organizes it around{" "}
-              <em>where they went to school</em>. Oregon is the beachhead because the pipeline is deep, the brand is
-              loud, and former Ducks fill NFL 53-man rosters every Sunday.
+              The Alums is a week scoreboard for college trees in the NFL. Each desk follows one school&apos;s alumni
+              — currently Oregon, Alabama, Ohio State, Georgia, and Penn State — and posts the Sunday boxes in one
+              place.
             </p>
-            <h2>What v1 has to do</h2>
-            <ul>
-              <li>
-                <b>Roster truth.</b> Every alum on a 53, plus IR / practice squad flags.
-              </li>
-              <li>
-                <b>Sunday board.</b> One page with every box score after the slate.
-              </li>
-              <li>
-                <b>News filter.</b> Keep only stories that mention a rostered alum.
-              </li>
-              <li>
-                <b>Fantasy layer.</b> PPR actuals + weekly projection + a start/sit chip.
-              </li>
-              <li>
-                <b>Player files.</b> College years, draft slot, current team, season line.
-              </li>
-            </ul>
-            <h2>Name and brand</h2>
+            <h2>What it tracks</h2>
             <p>
-              Network name is <b>The Alums</b>. Oregon lives at <code>/producks</code> as a channel, not the company.
-              Footer: not affiliated with UO, the NFL, the CFL, or Alum hotels. Sibling desks share the same engine.
+              Rostered alumni, week results, passing/rushing/receiving/defense lines, and PPR built from those stored
+              boxes. Player pages keep the college years, draft slot, current team, and season line when those fields
+              are in the data.
             </p>
-            <h2>Legal</h2>
+            <h2>Data sources</h2>
             <p>
-              Player names and stats are facts. Do not use official NFL or university marks without a license. Do not
-              republish full articles.
+              Completed weeks are snapshotted from{" "}
+              <a href="https://github.com/nflverse/nflverse-data" rel="noreferrer">
+                nflverse
+              </a>
+              . The live week uses ESPN&apos;s public site API. {SEASON_YEAR} snapshots run Tuesday and Friday. Past
+              weeks are served from the committed files; ESPN is not used for them at request time.
+            </p>
+            <h2>Independence</h2>
+            <p>
+              The Alums is independent. It is not affiliated with any university, the NFL, or the CFL. Player names and
+              stats are facts. Official marks stay with their owners.
             </p>
           </div>
         </section>

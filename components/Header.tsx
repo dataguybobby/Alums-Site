@@ -25,7 +25,7 @@ export function Header({ variant, desk, active }: Props) {
       <div className="wrap nav-inner">
         <Link className="brand" href="/">
           <span className="seal-wrap">
-            <Seal src="/alums-seal-cream.webp" alt="The Alums" size={44} priority />
+            <Seal src="/alums-seal-cream.webp" alt="" size={44} priority />
           </span>
           THE&nbsp;ALUMS
         </Link>
@@ -52,7 +52,7 @@ export function Header({ variant, desk, active }: Props) {
                   href={deskHref(desk.slug as DeskSlug, "about")}
                   className={active === "about" ? "active" : undefined}
                 >
-                  The Idea
+                  About
                 </Link>
               ) : null}
             </>

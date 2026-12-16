@@ -1,11 +1,13 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
+import { DeskHero } from "@/components/DeskHero";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { JsonLd } from "@/components/JsonLd";
 import { PlayerCard } from "@/components/PlayerCard";
-import { Seal } from "@/components/Seal";
 import { deskHref, isDeskSlug, playerHref, requireDesk } from "@/lib/desks";
 import { allProspects, playersForSchool } from "@/lib/players";
+import { deskBreadcrumb, deskDraftH1, deskDraftTitle, pageMetadata } from "@/lib/seo";
 import { boxesForWeek, resolveDefaultWeek } from "@/lib/weeks";
 import type { DeskSlug } from "@/lib/types";
 import type { Metadata } from "next";
@@ -20,11 +22,11 @@ export async function generateMetadata({
   const { desk: slug } = await params;
   if (!isDeskSlug(slug)) return {};
   const desk = requireDesk(slug);
-  return {
-    title: `Draft · ${desk.channel}`,
-    description: `Watch list and recent draftees for ${desk.name}.`,
-    alternates: { canonical: deskHref(desk.slug as DeskSlug, "draft") },
-  };
+  return pageMetadata(
+    deskDraftTitle(desk),
+    `Watch list and recent draftees for ${desk.name}.`,
+    deskHref(desk.slug as DeskSlug, "draft"),
+  );
 }
 
 export default async function DraftPage({ params }: { params: Promise<{ desk: string }> }) {
@@ -40,17 +42,9 @@ export default async function DraftPage({ params }: { params: Promise<{ desk: st
   return (
     <div className={`page ${desk.bodyClass}`}>
       <Header variant="desk" desk={desk} active="draft" />
+      <JsonLd data={deskBreadcrumb(desk, { name: "Draft", path: deskHref(deskSlug, "draft") })} />
       <main>
-        <section className="hero slim">
-          <div className="wrap hero-title">
-            <Link href={desk.href}>
-              <Seal src={desk.seal} alt={desk.channel} size={72} className="hero-seal" />
-            </Link>
-            <h1>
-              <Link href={desk.href}>{desk.channel}</Link>
-            </h1>
-          </div>
-        </section>
+        <DeskHero desk={desk} h1={deskDraftH1(desk)} />
         {showProspects ? (
           <section className="section">
             <div className="wrap">

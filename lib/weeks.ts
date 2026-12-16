@@ -51,6 +51,14 @@ export function latestStaticWeek(): number {
   return nums.length ? Math.max(...nums) : seasonMeta.defaultWeek || MIN_WEEK;
 }
 
+export function latestSnapshotUpdated(): string | null {
+  const dates = loadSnapshots()
+    .map((week) => week.lastUpdated)
+    .filter((value): value is string => Boolean(value))
+    .sort();
+  return dates.length ? dates[dates.length - 1] : seasonMeta.lastUpdated;
+}
+
 export async function resolveDefaultWeek(): Promise<{ week: number; source: "espn" | "static"; status: string }> {
   const fallback = seasonMeta.defaultWeek || latestStaticWeek();
   try {

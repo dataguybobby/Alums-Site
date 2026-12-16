@@ -46,6 +46,15 @@ export type WeekBox = {
   recTD?: number;
   tackles?: number;
   sacks?: number;
+  tfl?: number;
+  pd?: number;
+  defInt?: number;
+  ff?: number;
+  qbHits?: number;
+  fgMade?: number;
+  fgAtt?: number;
+  xpMade?: number;
+  xpAtt?: number;
   teamScore?: string;
   dnp?: boolean;
   espnId?: string;
@@ -89,6 +98,8 @@ export type Desk = {
   slug: DeskSlug;
   name: string;
   channel: string;
+  mascot: string;
+  university: string;
   href: string;
   live: boolean;
   accent: string;
@@ -97,19 +108,29 @@ export type Desk = {
   hasAbout: boolean;
 };
 
+export type NewsSource = {
+  label: string;
+  url: string;
+};
+
 export type NewsItem = {
   id: string;
+  slug?: string;
   tag: string;
-  href?: string;
   featured?: boolean;
   title: string;
   dek: string;
+  body?: string[];
   time: string;
+  published?: string;
   author?: string;
   source?: string;
   photo?: string;
   playerIds: string[];
   school?: string;
+  week?: number;
+  kind?: "story" | "recap";
+  sources?: NewsSource[];
 };
 
 export type Prospect = {

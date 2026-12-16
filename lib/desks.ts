@@ -20,6 +20,14 @@ export function deskHref(slug: DeskSlug, page?: string): string {
   return `/${slug}/${page}/`;
 }
 
+export function weekHref(slug: DeskSlug, week: number): string {
+  return `/${slug}/week/${week}/`;
+}
+
+export function schoolTree(desk: Desk): string {
+  return `${desk.name} ${desk.mascot}`;
+}
+
 export function playerHref(slug: DeskSlug, id: string): string {
   return `/${slug}/player/${id}/`;
 }

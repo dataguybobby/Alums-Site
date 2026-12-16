@@ -224,6 +224,36 @@ h4 {
   max-width: 46ch;
   font-size: 16px;
 }
+.hero.slim h1,
+.hero.compact h1 {
+  font-size: clamp(28px, 4.2vw, 52px);
+}
+.lede-summary {
+  max-width: 70ch;
+  margin: 12px 0 8px;
+  font-size: 18px;
+  line-height: 1.45;
+}
+.updated {
+  font-size: 13px;
+  color: #8a9a91;
+  margin: 0 0 12px;
+}
+.coverage-note {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #8a9a91;
+}
+.more-alumni {
+  margin-top: 28px;
+}
+.more-alumni ul {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  display: grid;
+  gap: 8px;
+}
 .hero.compact .hero-stats {
   display: flex;
   flex-direction: row;
