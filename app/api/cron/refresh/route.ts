@@ -17,7 +17,7 @@ export async function GET(request: Request) {
     return NextResponse.json({ error: "unauthorized" }, { status: 401 });
   }
   const current = await getCurrentWeekInfo();
-  revalidateTag("espn");
+  revalidateTag("espn", "max");
   revalidatePath("/");
   for (const desk of desks) {
     revalidatePath(desk.href);

@@ -12,13 +12,13 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: "22"
           cache: npm
       - run: npm ci
       - run: npm run lint
-      - run: npm run typecheck
       - run: npm run check-data
       - run: npm run build
+      - run: npm run typecheck
 
   gitleaks:
     runs-on: ubuntu-latest

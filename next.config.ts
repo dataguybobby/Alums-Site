@@ -33,6 +33,9 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   images: {
     formats: ["image/avif", "image/webp"],
+    qualities: [75],
+    minimumCacheTTL: 14400,
+    localPatterns: [{ pathname: "/**" }],
   },
   outputFileTracingIncludes: {
     "/**": ["./data/weeks/**/*.json"],
@@ -48,13 +51,6 @@ const nextConfig: NextConfig = {
       { source: `/:desk(${DESKS})/fantasy.html`, destination: "/:desk/stats/", permanent: true },
       { source: `/:desk(${DESKS})/players`, destination: "/:desk/roster/", permanent: true },
       { source: `/:desk(${DESKS})/players.html`, destination: "/:desk/roster/", permanent: true },
-      {
-        source: `/:desk(${DESKS})/player.html`,
-        has: [{ type: "query", key: "id", value: "(?<pid>[^&]+)" }],
-        destination: "/:desk/player/:pid/",
-        permanent: true,
-      },
-      { source: `/:desk(${DESKS})/player.html`, destination: "/:desk/roster/", permanent: true },
       {
         source: `/:desk(${DESKS})/:page(roster|stats|news|draft|shop|about|index).html`,
         destination: "/:desk/:page/",

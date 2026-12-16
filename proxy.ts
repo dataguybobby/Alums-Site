@@ -17,7 +17,7 @@ function isDesk(value: string): boolean {
   return (DESK_SLUGS as readonly string[]).includes(value);
 }
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const { pathname, searchParams } = request.nextUrl;
   const parts = pathname.split("/").filter(Boolean);
   if (parts.length === 2 && isDesk(parts[0])) {
