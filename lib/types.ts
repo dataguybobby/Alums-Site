@@ -1,0 +1,157 @@
+export const DESK_SLUGS = ["producks", "protide", "probucks", "prodawgs", "prolions"] as const;
+export type DeskSlug = (typeof DESK_SLUGS)[number];
+
+export const SCHOOL_IDS = ["oregon", "alabama", "ohiostate", "georgia", "pennstate"] as const;
+export type SchoolId = (typeof SCHOOL_IDS)[number];
+
+export const SKILL_POSITIONS = ["QB", "RB", "WR", "TE"] as const;
+export type SkillPosition = (typeof SKILL_POSITIONS)[number];
+
+export const DEF_POSITIONS = [
+  "DL",
+  "DE",
+  "DT",
+  "EDGE",
+  "LB",
+  "OLB",
+  "ILB",
+  "DB",
+  "CB",
+  "S",
+  "FS",
+  "SS",
+] as const;
+export type DefPosition = (typeof DEF_POSITIONS)[number];
+
+export const OL_POSITIONS = ["OT", "OL", "G", "C", "OG", "OC"] as const;
+
+export type WeekStatus = "final" | "provisional" | "scheduled";
+
+export type WeekBox = {
+  result?: string;
+  pass?: string;
+  rush?: string;
+  recLine?: string;
+  def?: string;
+  olLine?: string;
+  kick?: string;
+  ret?: string;
+  st?: string;
+  note?: string;
+  snaps?: number | string;
+  ppr?: number | string;
+  tgt?: number;
+  rec?: number;
+  recYds?: number;
+  recTD?: number;
+  tackles?: number;
+  sacks?: number;
+  teamScore?: string;
+  dnp?: boolean;
+  espnId?: string;
+  event?: string;
+  source?: string;
+  rushTD?: number;
+};
+
+export type Player = {
+  id: string;
+  name: string;
+  pos: string;
+  team: string;
+  teamName: string;
+  league: string;
+  school: SchoolId | string;
+  years: number | null;
+  draft: string;
+  yearsAtSchool: string;
+  status: string;
+  jersey: string | number;
+  featured: boolean;
+  fantasyRelevant: boolean;
+  roster: string;
+  statusLabel: string;
+  bio: string;
+  espnIds: string[];
+  season: Record<string, number | string | undefined>;
+  fantasy: {
+    week1PPR?: number;
+    proj?: number;
+    adp?: string;
+    grade?: string;
+  };
+  weeks?: Record<string, WeekBox>;
+};
+
+export type Desk = {
+  id: SchoolId | string;
+  slug: DeskSlug;
+  name: string;
+  channel: string;
+  href: string;
+  live: boolean;
+  accent: string;
+  bodyClass: string;
+  seal: string;
+  hasAbout: boolean;
+};
+
+export type NewsItem = {
+  id: string;
+  tag: string;
+  href?: string;
+  featured?: boolean;
+  title: string;
+  dek: string;
+  time: string;
+  author?: string;
+  source?: string;
+  photo?: string;
+  playerIds: string[];
+  school?: string;
+};
+
+export type Prospect = {
+  id: string;
+  name: string;
+  pos: string;
+  class: number;
+  status: string;
+  ht: string;
+  wt: string;
+  forty: string;
+  shuttle?: string;
+  vert: string;
+  broad: string;
+  bench?: string;
+  note: string;
+};
+
+export type ShopItem = {
+  id: string;
+  name: string;
+  team: string;
+  price: string;
+  href: string;
+  art: string;
+};
+
+export type WeekFile = {
+  week: number;
+  season: number;
+  lastUpdated: string | null;
+  status: WeekStatus | string;
+  source: string;
+  players: Record<string, WeekBox>;
+};
+
+export type EspnWeekPayload = {
+  week: number;
+  season: number;
+  pulledAt: string;
+  games: number;
+  matched: number;
+  missedGames: string[];
+  status?: string;
+  players: Record<string, WeekBox>;
+};

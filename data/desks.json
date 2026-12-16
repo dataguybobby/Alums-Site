@@ -1,0 +1,62 @@
+[
+  {
+    "id": "oregon",
+    "slug": "producks",
+    "name": "Oregon",
+    "channel": "ProDucks",
+    "href": "/producks/",
+    "live": true,
+    "accent": "#154733",
+    "bodyClass": "channel",
+    "seal": "/producks-seal.webp",
+    "hasAbout": true
+  },
+  {
+    "id": "alabama",
+    "slug": "protide",
+    "name": "Alabama",
+    "channel": "ProTide",
+    "href": "/protide/",
+    "live": true,
+    "accent": "#9E1B32",
+    "bodyClass": "channel tide",
+    "seal": "/protide-seal.webp",
+    "hasAbout": false
+  },
+  {
+    "id": "ohiostate",
+    "slug": "probucks",
+    "name": "Ohio State",
+    "channel": "ProBucks",
+    "href": "/probucks/",
+    "live": true,
+    "accent": "#BA0C2F",
+    "bodyClass": "channel bucks",
+    "seal": "/probucks-seal.webp",
+    "hasAbout": false
+  },
+  {
+    "id": "georgia",
+    "slug": "prodawgs",
+    "name": "Georgia",
+    "channel": "ProDawgs",
+    "href": "/prodawgs/",
+    "live": true,
+    "accent": "#BA0C2F",
+    "bodyClass": "channel dawgs",
+    "seal": "/prodawgs-seal.webp",
+    "hasAbout": false
+  },
+  {
+    "id": "pennstate",
+    "slug": "prolions",
+    "name": "Penn State",
+    "channel": "ProLions",
+    "href": "/prolions/",
+    "live": true,
+    "accent": "#041E42",
+    "bodyClass": "channel lions",
+    "seal": "/prolions-seal.webp",
+    "hasAbout": false
+  }
+]

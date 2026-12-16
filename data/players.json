@@ -1,0 +1,8334 @@
+[
+  {
+    "id": "acarter",
+    "name": "Abdul Carter",
+    "pos": "OLB",
+    "team": "NYG",
+    "teamName": "New York Giants",
+    "league": "NFL",
+    "school": "pennstate",
+    "years": 2,
+    "draft": "2025 R1 #3",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 51,
+    "featured": true,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {},
+    "weeks": {
+      "1": {
+        "result": "W 28-20 vs DAL",
+        "def": "3 tackles",
+        "tackles": 3,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872930"
+      },
+      "2": {
+        "result": "L 6-28 at LAR",
+        "def": "3 tackles, 1 sack, 1 TFL",
+        "tackles": 3,
+        "sacks": 1,
+        "snaps": 55,
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "W 36-24 vs ARI",
+        "def": "3 tackles",
+        "tackles": 3,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872966"
+      },
+      "5": {
+        "result": "T 27-27 at WSH",
+        "def": "5 tackles, 1 sack, 1 TFL",
+        "tackles": 5,
+        "sacks": 1,
+        "snaps": 1,
+        "event": "401872988"
+      },
+      "6": {
+        "result": "L 27-34 vs NO",
+        "def": "0 tackles",
+        "tackles": 0,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873000"
+      },
+      "7": {
+        "result": "W 27-21 at HOU",
+        "def": "4 tackles",
+        "tackles": 4,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873016"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "L 21-24 vs WSH",
+        "def": "3 tackles, 1 TFL",
+        "tackles": 3,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873052"
+      }
+    }
+  },
+  {
+    "id": "cornelius",
+    "name": "Ajani Cornelius",
+    "pos": "OL",
+    "team": "DAL",
+    "teamName": "Dallas Cowboys",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 2,
+    "draft": "2025 · R6",
+    "yearsAtSchool": "2023–2024",
+    "status": "Depth",
+    "jersey": 65,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Tackle/guard swing who followed the Oregon OL factory into Dallas.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 0,
+      "proj": 0,
+      "adp": "—",
+      "grade": "—"
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "pass": "-",
+        "rush": "-",
+        "recLine": "-",
+        "note": "",
+        "olLine": "0 snaps, - pen"
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "forsyth",
+    "name": "Alex Forsyth",
+    "pos": "OL",
+    "team": "DEN",
+    "teamName": "Denver Broncos",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 4,
+    "draft": "2023 · R7",
+    "yearsAtSchool": "2018–2022",
+    "status": "Rotation",
+    "jersey": 54,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Center/guard who stayed in the same city as Nix. Reliable depth with starting experience.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 0,
+      "proj": 0,
+      "adp": "—",
+      "grade": "—"
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "pass": "-",
+        "rush": "-",
+        "recLine": "-",
+        "note": "",
+        "olLine": "0 snaps, - pen"
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "harkey",
+    "name": "Alex Harkey",
+    "pos": "OL",
+    "team": "LAC",
+    "teamName": "Los Angeles Chargers",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 1,
+    "draft": "2026 · R6 #206",
+    "yearsAtSchool": "2023–2025",
+    "status": "Rookie",
+    "jersey": 68,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Sixth-round interior lineman joining Herbert in Los Angeles.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 0,
+      "proj": 0,
+      "adp": "—",
+      "grade": "—"
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "pass": "-",
+        "rush": "-",
+        "recLine": "-",
+        "note": "",
+        "olLine": "0 snaps, - pen"
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "armstead",
+    "name": "Arik Armstead",
+    "pos": "DL",
+    "team": "JAC",
+    "teamName": "Jacksonville Jaguars",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 12,
+    "draft": "2015 · R1 #17",
+    "yearsAtSchool": "2012–2014",
+    "status": "Starter",
+    "jersey": 91,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Twelve-year veteran still starting on the interior. Sacramento-to-Eugene-to-the-league path that defined a generation of Duck linemen.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 3,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 6,
+      "proj": 7.1,
+      "adp": "IDP",
+      "grade": "Flex"
+    },
+    "weeks": {
+      "1": {
+        "result": "W 34-10 vs CLE",
+        "def": "2 tackles",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872922"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "W 22-17 at CIN",
+        "def": "2 tackles, 1 sack, 1 TFL",
+        "tackles": 2,
+        "sacks": 1,
+        "snaps": 1,
+        "event": "401872969"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "L 31-34 vs HOU",
+        "def": "2 tackles, 1 PD",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872996"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "W 42-7 vs IND",
+        "def": "3 tackles, 0.5 sack",
+        "tackles": 3,
+        "sacks": 0.5,
+        "snaps": 1,
+        "event": "401873028"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "nix",
+    "name": "Bo Nix",
+    "pos": "QB",
+    "team": "DEN",
+    "teamName": "Denver Broncos",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 3,
+    "draft": "2024 · R1 #12",
+    "yearsAtSchool": "2022–2023",
+    "status": "Starter",
+    "jersey": 10,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Transferred from Auburn and remade himself in Eugene. Nix led Oregon to the College Football Playoff and has settled in as Denver's starter — a high-volume passer with enough legs to stay fantasy-relevant.",
+    "espnIds": [],
+    "season": {
+      "passYds": 176,
+      "passTD": 1,
+      "int": 2,
+      "rushYds": 18,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 15.5,
+      "proj": 16.1,
+      "adp": "QB14",
+      "grade": "C-"
+    },
+    "weeks": {
+      "1": {
+        "result": "L 10-31 at KC",
+        "pass": "17/28, 131 yds, 1 TD, 1 INT",
+        "rush": "3 att, 2 yds",
+        "snaps": 1,
+        "ppr": 7.4,
+        "event": "401872931"
+      },
+      "2": {
+        "result": "W 20-13 vs JAX",
+        "pass": "22/31, 288 yds, 1 TD, 1 INT",
+        "rush": "5 att, 6 yds",
+        "snaps": 1,
+        "ppr": 15.5,
+        "note": ""
+      },
+      "3": {
+        "result": "W 30-26 vs LAR",
+        "pass": "17/34, 186 yds, 2 TD, 1 INT",
+        "rush": "4 att, 7 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 20.1
+      },
+      "4": {
+        "result": "L 14-24 at SF",
+        "pass": "25/42, 214 yds, 1 TD, 0 INT",
+        "rush": "2 att, 10 yds",
+        "snaps": 1,
+        "ppr": 13.6,
+        "event": "401872975"
+      },
+      "5": {
+        "result": "W 23-17 at LAC",
+        "pass": "16/27, 123 yds, 1 TD, 0 INT",
+        "rush": "4 att, 10 yds",
+        "snaps": 1,
+        "ppr": 9.9,
+        "event": "401872989"
+      },
+      "6": {
+        "result": "W 17-14 vs SEA",
+        "pass": "17/27, 107 yds, 0 TD, 0 INT",
+        "rush": "4 att, 2 yds",
+        "snaps": 1,
+        "ppr": 4.5,
+        "event": "401872995"
+      },
+      "7": {
+        "result": "W 30-16 at ARI",
+        "pass": "15/29, 222 yds, 1 TD, 0 INT",
+        "rush": "7 att, 73 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 26.2,
+        "event": "401873019"
+      },
+      "8": {
+        "result": "W 28-24 vs KC",
+        "pass": "20/32, 222 yds, 2 TD, 0 INT",
+        "rush": "3 att, 4 yds",
+        "snaps": 1,
+        "ppr": 17.3,
+        "event": "401873033"
+      },
+      "9": {
+        "result": "W 26-21 at CAR",
+        "pass": "25/37, 237 yds, 2 TD, 1 INT",
+        "rush": "5 att, 2 yds",
+        "snaps": 1,
+        "ppr": 15.5
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "addison",
+    "name": "Bralon Addison",
+    "pos": "WR",
+    "team": "SSK",
+    "teamName": "Saskatchewan Roughriders",
+    "league": "CFL",
+    "school": "oregon",
+    "years": 8,
+    "draft": "CFL",
+    "yearsAtSchool": "2013–2015",
+    "status": "CFL",
+    "jersey": 0,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "cfl",
+    "statusLabel": "CFL",
+    "bio": "Former Duck receiver in the CFL. Kept on a separate filter so the NFL board stays clean.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 0,
+      "proj": 0,
+      "adp": "CFL",
+      "grade": "—"
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "dorlus",
+    "name": "Brandon Dorlus",
+    "pos": "DL",
+    "team": "ATL",
+    "teamName": "Atlanta Falcons",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 3,
+    "draft": "2024 · R4",
+    "yearsAtSchool": "2019–2023",
+    "status": "Rotation",
+    "jersey": 92,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Long-armed interior/edge hybrid. Rotational piece in Atlanta.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 2,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 3,
+      "proj": 4,
+      "adp": "—",
+      "grade": "Sit"
+    },
+    "weeks": {
+      "1": {
+        "result": "L 13-20 at PIT",
+        "def": "3 tackles",
+        "tackles": 3,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872658"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "W 45-24 at NO",
+        "def": "2 tackles",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872979"
+      },
+      "5": {
+        "result": "L 23-30 vs BAL",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872993"
+      },
+      "6": {
+        "result": "L 23-31 vs CHI",
+        "def": "2 tackles, 1 sack, 2 TFL, 1 PD",
+        "tackles": 2,
+        "sacks": 1,
+        "snaps": 1,
+        "event": "401872999"
+      },
+      "7": {
+        "result": "W 29-20 vs SF",
+        "def": "2 tackles",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873017"
+      },
+      "8": {
+        "result": "L 0-16 at TB",
+        "def": "2 tackles, 1 TFL",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873025"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "L 13-35 vs KC",
+        "def": "2 tackles, 0.5 sack",
+        "tackles": 2,
+        "sacks": 0.5,
+        "snaps": 1,
+        "event": "401873058"
+      }
+    }
+  },
+  {
+    "id": "bowers",
+    "name": "Brock Bowers",
+    "pos": "TE",
+    "team": "LV",
+    "teamName": "Las Vegas Raiders",
+    "league": "NFL",
+    "school": "georgia",
+    "years": 2,
+    "draft": "2024 · R1",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 89,
+    "featured": false,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "Preview row for Dawgs.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 3.8,
+      "proj": 14,
+      "adp": "TE",
+      "grade": "A-"
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "DNP - knee",
+        "snaps": 0,
+        "ppr": 0,
+        "note": ""
+      },
+      "3": {
+        "result": "W 35-27 at NO",
+        "recLine": "10 rec, 116 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 27.6
+      },
+      "4": {
+        "result": "L 27-30 vs KC",
+        "recLine": "11 tgt, 6 rec, 86 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 20.6,
+        "event": "401872976"
+      },
+      "5": {
+        "result": "L 17-45 at NE",
+        "recLine": "10 tgt, 8 rec, 110 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 25,
+        "event": "401872986"
+      },
+      "6": {
+        "result": "L 30-33 vs BUF",
+        "recLine": "9 tgt, 4 rec, 70 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 11,
+        "event": "401873005"
+      },
+      "7": {
+        "result": "L 21-35 vs LAR",
+        "recLine": "8 tgt, 6 rec, 73 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 13.3,
+        "event": "401873021"
+      },
+      "8": {
+        "result": "W 38-33 at NYJ",
+        "recLine": "10 tgt, 7 rec, 92 yds, 2 TD",
+        "snaps": 1,
+        "ppr": 28.2,
+        "event": "401873029"
+      },
+      "9": {
+        "result": "L 17-38 at SF",
+        "recLine": "7 rec, 111 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 24.1
+      },
+      "10": {
+        "result": "L 13-21 vs SEA",
+        "recLine": "2 tgt, 2 rec, 18 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 3.8,
+        "event": "401873062"
+      }
+    }
+  },
+  {
+    "id": "boettcher",
+    "name": "Bryce Boettcher",
+    "pos": "LB",
+    "team": "IND",
+    "teamName": "Indianapolis Colts",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 1,
+    "draft": "2026 · R4 #135",
+    "yearsAtSchool": "2021–2025",
+    "status": "Rookie",
+    "jersey": 50,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Local product and tackling machine. Seven tackles in his NFL debut — instant impact as a rookie linebacker in Indianapolis.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 7,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 10.5,
+      "proj": 6.8,
+      "adp": "IDP sleeper",
+      "grade": "Start"
+    },
+    "weeks": {
+      "1": {
+        "result": "L 23-41 vs BAL",
+        "def": "7 tackles",
+        "tackles": 7,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872659"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "W 30-13 at WSH",
+        "def": "5 tackles",
+        "tackles": 5,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872965"
+      },
+      "5": {
+        "result": "L 22-34 at PIT",
+        "def": "2 tackles",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872985"
+      },
+      "6": {
+        "result": "L 20-26 vs TEN",
+        "def": "4 tackles",
+        "tackles": 4,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873003"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "W 24-22 vs MIA",
+        "def": "7 tackles",
+        "tackles": 7,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873059"
+      }
+    }
+  },
+  {
+    "id": "young",
+    "name": "Bryce Young",
+    "pos": "QB",
+    "team": "CAR",
+    "teamName": "Carolina Panthers",
+    "league": "NFL",
+    "school": "alabama",
+    "years": 4,
+    "draft": "2023 R1 #1",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 9,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 8.1,
+      "proj": 16.2
+    },
+    "weeks": {
+      "1": {
+        "result": "L 37-59 vs CHI",
+        "pass": "23/37, 361 yds, 3 TD, 1 INT",
+        "rush": "2 att, 10 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 31.4,
+        "event": "401872661"
+      },
+      "2": {
+        "result": "W 34-3 at ATL",
+        "pass": "287 yds",
+        "snaps": 1,
+        "ppr": 18.5,
+        "note": ""
+      },
+      "3": {
+        "result": "L 18-21 at CLE",
+        "pass": "26/48, 291 yds, 1 TD, 1 INT",
+        "snaps": 1,
+        "ppr": 13.6
+      },
+      "4": {
+        "result": "W 32-26 vs DET",
+        "pass": "29/41, 329 yds, 2 TD, 0 INT",
+        "rush": "3 att, 3 yds",
+        "snaps": 1,
+        "ppr": 21.5,
+        "event": "401872978"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "W 25-14 at PHI",
+        "pass": "20/39, 281 yds, 2 TD, 0 INT",
+        "rush": "3 att, 6 yds",
+        "snaps": 1,
+        "ppr": 19.8,
+        "event": "401872998"
+      },
+      "7": {
+        "result": "L 13-43 vs TB",
+        "pass": "14/27, 163 yds, 1 TD, 2 INT",
+        "rush": "1 att, 9 yds",
+        "snaps": 1,
+        "ppr": 7.4,
+        "event": "401873018"
+      },
+      "8": {
+        "result": "L 19-27 at GB",
+        "pass": "23/41, 209 yds, 1 TD, 1 INT",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "ppr": 10.4,
+        "event": "401873023"
+      },
+      "9": {
+        "result": "L 21-26 vs DEN",
+        "pass": "28/39, 276 yds, 3 TD, 1 INT",
+        "rush": "1 att, 13 yds",
+        "snaps": 1,
+        "ppr": 20
+      },
+      "10": {
+        "result": "W 20-17 at NO",
+        "pass": "17/30, 200 yds, 0 TD, 0 INT",
+        "rush": "1 att, 1 yds",
+        "snaps": 1,
+        "ppr": 8.1,
+        "event": "401873055"
+      }
+    }
+  },
+  {
+    "id": "irving",
+    "name": "Bucky Irving",
+    "pos": "RB",
+    "team": "TB",
+    "teamName": "Tampa Bay Buccaneers",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 3,
+    "draft": "2024 · R4 #125",
+    "yearsAtSchool": "2022–2023",
+    "status": "Starter",
+    "jersey": 7,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "A compact, decisive runner who turned a mid-round draft slot into a featured role in Tampa. Irving is the most valuable Oregon skill player in fantasy formats right now.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 37,
+      "rushTD": 0,
+      "rec": 4,
+      "recYds": 8,
+      "recTD": 1,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 28.5,
+      "proj": 13.5,
+      "adp": "RB22",
+      "grade": "B"
+    },
+    "weeks": {
+      "1": {
+        "result": "L 27-33 at CIN",
+        "rush": "8 att, 45 yds, 1 TD",
+        "recLine": "7 tgt, 7 rec, 48 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 22.3,
+        "event": "401872925"
+      },
+      "2": {
+        "result": "L 19-23 vs CLE",
+        "rush": "17 att, 89 yds",
+        "recLine": "4 tgt, 4 rec, 1 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 12.9,
+        "note": ""
+      },
+      "3": {
+        "result": "L 16-23 vs MIN",
+        "rush": "15 att, 46 yds",
+        "recLine": "2 rec, 12 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 7.8
+      },
+      "4": {
+        "result": "L 14-17 vs GB",
+        "rush": "16 att, 61 yds",
+        "snaps": 1,
+        "ppr": 6.1,
+        "event": "401872968"
+      },
+      "5": {
+        "result": "W 24-16 at DAL",
+        "rush": "21 att, 165 yds, 1 TD",
+        "recLine": "3 tgt, 2 rec, 10 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 31.5,
+        "event": "401872980"
+      },
+      "6": {
+        "result": "L 19-26 vs PIT",
+        "rush": "19 att, 46 yds",
+        "recLine": "3 tgt, 2 rec, 3 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 6.9,
+        "event": "401873002"
+      },
+      "7": {
+        "result": "W 43-13 at CAR",
+        "rush": "24 att, 106 yds, 2 TD",
+        "recLine": "2 tgt, 1 rec, 4 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 24,
+        "event": "401873018"
+      },
+      "8": {
+        "result": "W 16-0 vs ATL",
+        "rush": "27 att, 170 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 23,
+        "event": "401873025"
+      },
+      "9": {
+        "result": "L 24-27 at CHI",
+        "rush": "20 att, 97 yds, 2 TD",
+        "recLine": "4 rec, 28 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 28.5
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "stroud",
+    "name": "C.J. Stroud",
+    "pos": "QB",
+    "team": "HOU",
+    "teamName": "Houston Texans",
+    "league": "NFL",
+    "school": "ohiostate",
+    "years": 4,
+    "draft": "2023 R1 #2",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 7,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 20.4,
+      "proj": 17.6
+    },
+    "weeks": {
+      "1": {
+        "result": "L 31-36 vs BUF",
+        "pass": "26/38, 274 yds, 2 TD, 0 INT",
+        "rush": "2 att, 15 yds",
+        "snaps": 1,
+        "ppr": 20.5,
+        "event": "401872660"
+      },
+      "2": {
+        "result": "L 6-20 vs CIN",
+        "pass": "30/55, 353 yds, 0 TD, 0 INT",
+        "rush": "3 att, 29 yds",
+        "snaps": 1,
+        "ppr": 17,
+        "note": ""
+      },
+      "3": {
+        "result": "L 17-19 at IND",
+        "pass": "16/27, 167 yds, 1 TD, 0 INT",
+        "rush": "2 att, 10 yds",
+        "snaps": 1,
+        "ppr": 11.7
+      },
+      "4": {
+        "result": "L 30-34 vs DAL",
+        "pass": "21/31, 347 yds, 2 TD, 0 INT",
+        "rush": "2 att, 12 yds",
+        "snaps": 1,
+        "ppr": 23.1,
+        "event": "401872967"
+      },
+      "5": {
+        "result": "W 26-3 at TEN",
+        "pass": "26/34, 261 yds, 1 TD, 0 INT",
+        "rush": "6 att, 5 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 20.9,
+        "event": "401872984"
+      },
+      "6": {
+        "result": "W 34-31 at JAX",
+        "pass": "24/34, 312 yds, 3 TD, 1 INT",
+        "rush": "1 att, 5 yds",
+        "snaps": 1,
+        "ppr": 23,
+        "event": "401872996"
+      },
+      "7": {
+        "result": "L 21-27 vs NYG",
+        "pass": "17/28, 153 yds, 2 TD, 0 INT",
+        "rush": "2 att, 4 yds",
+        "snaps": 1,
+        "ppr": 14.5,
+        "event": "401873016"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "W 44-22 at LAC",
+        "pass": "21/35, 384 yds, 5 TD, 1 INT",
+        "rush": "2 att, 20 yds",
+        "snaps": 1,
+        "ppr": 35.4
+      },
+      "10": {
+        "result": "L 24-27 at CLE",
+        "pass": "20/38, 211 yds, 3 TD, 1 INT",
+        "rush": "3 att, 20 yds",
+        "snaps": 1,
+        "ppr": 20.4,
+        "event": "401873056"
+      }
+    }
+  },
+  {
+    "id": "throckmorton",
+    "name": "Calvin Throckmorton",
+    "pos": "OL",
+    "team": "DEN",
+    "teamName": "Denver Broncos",
+    "league": "NFL",
+    "school": "oregon",
+    "years": null,
+    "draft": "—",
+    "yearsAtSchool": "2015-19",
+    "status": "Practice squad",
+    "jersey": 76,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "practice",
+    "statusLabel": "Practice squad",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {},
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "pass": "-",
+        "rush": "-",
+        "recLine": "-",
+        "note": "",
+        "olLine": "0 snaps, - pen"
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "olave",
+    "name": "Chris Olave",
+    "pos": "WR",
+    "team": "NO",
+    "teamName": "New Orleans Saints",
+    "league": "NFL",
+    "school": "ohiostate",
+    "years": 5,
+    "draft": "2022 R1",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 12,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 6,
+      "proj": 13.9
+    },
+    "weeks": {
+      "1": {
+        "result": "L 30-31 at DET",
+        "recLine": "13 tgt, 10 rec, 182 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 28.2,
+        "event": "401872923"
+      },
+      "2": {
+        "result": "W 24-17 at BAL",
+        "recLine": "10 tgt, 8 rec, 86 yds, 1 TD",
+        "tgt": 10,
+        "rec": 8,
+        "recYds": 86,
+        "recTD": 1,
+        "snaps": 1,
+        "ppr": 22.6,
+        "note": ""
+      },
+      "3": {
+        "result": "L 27-35 vs LV",
+        "recLine": "9 rec, 107 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 19.7
+      },
+      "4": {
+        "result": "L 24-45 vs ATL",
+        "recLine": "12 tgt, 8 rec, 116 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 19.6,
+        "event": "401872979"
+      },
+      "5": {
+        "result": "L 13-23 vs MIN",
+        "recLine": "6 tgt, 4 rec, 46 yds, 0 TD",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "ppr": 8.6,
+        "event": "401872987"
+      },
+      "6": {
+        "result": "W 34-27 at NYG",
+        "recLine": "7 tgt, 4 rec, 43 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 14.3,
+        "event": "401873000"
+      },
+      "7": {
+        "result": "L 10-16 vs PIT",
+        "recLine": "10 tgt, 6 rec, 56 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 11.6,
+        "event": "401873011"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "W 23-22 vs CLE",
+        "recLine": "7 rec, 98 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 16.8
+      },
+      "10": {
+        "result": "L 17-20 vs CAR",
+        "recLine": "4 tgt, 3 rec, 30 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 6,
+        "event": "401873055"
+      }
+    }
+  },
+  {
+    "id": "gonzalez",
+    "name": "Christian Gonzalez",
+    "pos": "CB",
+    "team": "NE",
+    "teamName": "New England Patriots",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 4,
+    "draft": "2023 · R1 #17",
+    "yearsAtSchool": "2021–2022",
+    "status": "Starter",
+    "jersey": 0,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Cover corner on a Super Bowl trajectory. One of the highest-paid-corner conversations in football after anchoring New England's defense.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 4,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 6,
+      "proj": 7.8,
+      "adp": "IDP DB",
+      "grade": "Start"
+    },
+    "weeks": {
+      "1": {
+        "result": "L 10-13 at SEA",
+        "def": "2 tackles, 2 PD",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872656"
+      },
+      "2": {
+        "result": "W 20-3 vs PIT",
+        "def": "4 tackles, 2 PD",
+        "tackles": 4,
+        "snaps": 1,
+        "note": ""
+      },
+      "3": {
+        "result": "L 6-35 at JAX",
+        "def": "played",
+        "snaps": 1
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "W 26-19 vs NYJ",
+        "def": "6 tackles",
+        "tackles": 6,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873001"
+      },
+      "7": {
+        "result": "L 24-30 at CHI",
+        "def": "4 tackles",
+        "tackles": 4,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873010"
+      },
+      "8": {
+        "result": "W 24-19 at MIA",
+        "def": "3 tackles",
+        "tackles": 3,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873034"
+      },
+      "9": {
+        "result": "L 27-45 vs GB",
+        "def": "10 tackles",
+        "snaps": 1
+      },
+      "10": {
+        "result": "L 10-35 at DET",
+        "def": "3 tackles, 1 INT, 1 PD",
+        "tackles": 3,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873053"
+      }
+    }
+  },
+  {
+    "id": "swift",
+    "name": "D'Andre Swift",
+    "pos": "RB",
+    "team": "CHI",
+    "teamName": "Chicago Bears",
+    "league": "NFL",
+    "school": "georgia",
+    "years": 7,
+    "draft": "2020 R2",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 4,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 27.9,
+      "proj": 11.2
+    },
+    "weeks": {
+      "1": {
+        "result": "W 59-37 at CAR",
+        "rush": "18 att, 124 yds, 3 TD",
+        "recLine": "1 tgt, 1 rec, 10 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 32.4,
+        "event": "401872661"
+      },
+      "2": {
+        "result": "L 3-9 vs MIN",
+        "rush": "16 att, 45 yds",
+        "recLine": "5 tgt, 5 rec, 54 yds, 0 TD",
+        "tgt": 5,
+        "rec": 5,
+        "recYds": 54,
+        "recTD": 0,
+        "snaps": 1,
+        "ppr": 14.9,
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "W 23-12 vs NYJ",
+        "rush": "15 att, 58 yds",
+        "recLine": "2 tgt, 2 rec, 16 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 9.4,
+        "event": "401872972"
+      },
+      "5": {
+        "result": "L 7-31 at GB",
+        "rush": "9 att, 43 yds, 1 TD",
+        "recLine": "5 tgt, 4 rec, 30 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 17.3,
+        "event": "401872990"
+      },
+      "6": {
+        "result": "W 31-23 at ATL",
+        "rush": "16 att, 44 yds, 2 TD",
+        "recLine": "5 tgt, 4 rec, 26 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 23,
+        "event": "401872999"
+      },
+      "7": {
+        "result": "W 30-24 vs NE",
+        "rush": "22 att, 78 yds, 1 TD",
+        "recLine": "4 tgt, 4 rec, 12 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 19,
+        "event": "401873010"
+      },
+      "8": {
+        "result": "W 34-17 at SEA",
+        "rush": "27 att, 69 yds, 3 TD",
+        "recLine": "3 tgt, 2 rec, 10 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 27.9,
+        "event": "401873036"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "buckner",
+    "name": "DeForest Buckner",
+    "pos": "DL",
+    "team": "IND",
+    "teamName": "Indianapolis Colts",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 11,
+    "draft": "2016 · R1 #7",
+    "yearsAtSchool": "2012–2015",
+    "status": "Starter",
+    "jersey": 99,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Still a wrecking-ball three-technique more than a decade in. The senior voice of the Duck defensive line tree.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 5,
+      "sacks": 0.5
+    },
+    "fantasy": {
+      "week1PPR": 8.5,
+      "proj": 9.2,
+      "adp": "IDP DL1",
+      "grade": "Start"
+    },
+    "weeks": {
+      "1": {
+        "result": "L 23-41 vs BAL",
+        "def": "2 tackles, 0.5 sack",
+        "tackles": 2,
+        "sacks": 0.5,
+        "snaps": 1,
+        "event": "401872659"
+      },
+      "2": {
+        "result": "L 30-33 OT at KC",
+        "def": "5 tackles, 1 sack, 1 PD",
+        "tackles": 5,
+        "sacks": 1,
+        "snaps": 1,
+        "note": ""
+      },
+      "3": {
+        "result": "W 19-17 vs HOU",
+        "def": "1.5 sack",
+        "snaps": 1
+      },
+      "4": {
+        "result": "W 30-13 at WSH",
+        "def": "4 tackles, 1 TFL, 1 PD",
+        "tackles": 4,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872965"
+      },
+      "5": {
+        "result": "L 22-34 at PIT",
+        "def": "6 tackles, 1 sack, 1 TFL",
+        "tackles": 6,
+        "sacks": 1,
+        "snaps": 1,
+        "event": "401872985"
+      },
+      "6": {
+        "result": "L 20-26 vs TEN",
+        "def": "2 tackles, 1 PD",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873003"
+      },
+      "7": {
+        "result": "L 10-16 at MIN",
+        "def": "5 tackles",
+        "tackles": 5,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873014"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "L 23-27 vs DAL",
+        "def": "1 tackle",
+        "snaps": 1
+      },
+      "10": {
+        "result": "W 46-40 at DAL",
+        "def": "3 tackles",
+        "tackles": 3,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873063"
+      }
+    }
+  },
+  {
+    "id": "lenoir",
+    "name": "Deommodore Lenoir",
+    "pos": "CB",
+    "team": "SF",
+    "teamName": "San Francisco 49ers",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 6,
+    "draft": "2021 · R5",
+    "yearsAtSchool": "2017–2020",
+    "status": "Starter",
+    "jersey": 2,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Fifth-round steal who became a full-time starter in San Francisco's secondary. Physical, smart, and rarely off the field.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 5,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 7,
+      "proj": 7.2,
+      "adp": "IDP",
+      "grade": "Start"
+    },
+    "weeks": {
+      "1": {
+        "result": "W 27-7 at LAR",
+        "def": "6 tackles",
+        "tackles": 6,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872657"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "W 24-14 vs DEN",
+        "def": "4 tackles",
+        "tackles": 4,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872975"
+      },
+      "5": {
+        "result": "W 32-29 at SEA",
+        "def": "2 tackles",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872992"
+      },
+      "6": {
+        "result": "W 23-17 vs WSH",
+        "def": "3 tackles",
+        "tackles": 3,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873008"
+      },
+      "7": {
+        "result": "L 20-29 at ATL",
+        "def": "6 tackles",
+        "tackles": 6,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873017"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "W 46-40 at DAL",
+        "def": "5 tackles, 4 PD",
+        "tackles": 5,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873063"
+      }
+    }
+  },
+  {
+    "id": "harmon",
+    "name": "Derrick Harmon",
+    "pos": "DL",
+    "team": "PIT",
+    "teamName": "Pittsburgh Steelers",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 2,
+    "draft": "2025 · R1 #22",
+    "yearsAtSchool": "2023–2024",
+    "status": "Starter",
+    "jersey": 99,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "First-round interior defender now in Pittsburgh's always-physical front. Year-two starter with IDP upside.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 3,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 5.5,
+      "proj": 8,
+      "adp": "IDP",
+      "grade": "Flex"
+    },
+    "weeks": {
+      "1": {
+        "result": "W 20-13 vs ATL",
+        "def": "3 tackles",
+        "tackles": 3,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872658"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "L 18-38 at CIN",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873064"
+      }
+    }
+  },
+  {
+    "id": "henry",
+    "name": "Derrick Henry",
+    "pos": "RB",
+    "team": "BAL",
+    "teamName": "Baltimore Ravens",
+    "league": "NFL",
+    "school": "alabama",
+    "years": 10,
+    "draft": "2016 · R2",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 22,
+    "featured": false,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "Preview row for ProTide.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 5.7,
+      "proj": 16,
+      "adp": "RB",
+      "grade": "A"
+    },
+    "weeks": {
+      "1": {
+        "result": "W 41-23 at IND",
+        "rush": "24 att, 144 yds, 3 TD",
+        "recLine": "1 tgt, 1 rec, 19 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 35.3,
+        "event": "401872659"
+      },
+      "2": {
+        "result": "L 17-24 vs NO",
+        "rush": "16 att, 68 yds, 1 TD",
+        "recLine": "3 tgt, 3 rec, 19 yds, 0 TD",
+        "tgt": 3,
+        "rec": 3,
+        "recYds": 19,
+        "recTD": 0,
+        "snaps": 1,
+        "ppr": 17.7,
+        "note": ""
+      },
+      "3": {
+        "result": "W 34-31 at DAL",
+        "rush": "26 att, 89 yds, 2 TD",
+        "recLine": "1 rec, 0 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 21.9
+      },
+      "4": {
+        "result": "W 24-18 vs TEN",
+        "rush": "23 att, 73 yds, 1 TD",
+        "recLine": "2 tgt, 2 rec, 6 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 15.9,
+        "event": "401872973"
+      },
+      "5": {
+        "result": "W 30-23 at ATL",
+        "rush": "24 att, 102 yds",
+        "recLine": "2 tgt, 1 rec, 18 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 19,
+        "event": "401872993"
+      },
+      "6": {
+        "result": "L 10-13 at CLE",
+        "rush": "17 att, 58 yds",
+        "recLine": "1 tgt, 1 rec, 2 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 7,
+        "event": "401872997"
+      },
+      "7": {
+        "result": "L 13-35 vs CIN",
+        "rush": "17 att, 45 yds",
+        "recLine": "2 tgt, 1 rec, 4 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 5.9,
+        "event": "401873012"
+      },
+      "8": {
+        "result": "L 10-36 at BUF",
+        "rush": "11 att, 53 yds, 1 TD",
+        "recLine": "2 tgt, 2 rec, 7 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 14,
+        "event": "401873026"
+      },
+      "9": {
+        "result": "L 10-33 vs JAX",
+        "rush": "17 att, 57 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 5.7
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "dsmith",
+    "name": "DeVonta Smith",
+    "pos": "WR",
+    "team": "PHI",
+    "teamName": "Philadelphia Eagles",
+    "league": "NFL",
+    "school": "alabama",
+    "years": 6,
+    "draft": "2021 R1 #10",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 6,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 20.5,
+      "proj": 14.8
+    },
+    "weeks": {
+      "1": {
+        "result": "W 24-22 vs WSH",
+        "recLine": "6 tgt, 3 rec, 53 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 8.3,
+        "event": "401872929"
+      },
+      "2": {
+        "result": "W 24-20 at TEN",
+        "recLine": "13 tgt, 10 rec, 117 yds, 1 TD",
+        "tgt": 13,
+        "rec": 10,
+        "recYds": 117,
+        "recTD": 1,
+        "snaps": 1,
+        "ppr": 27.7,
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "L 14-25 vs CAR",
+        "recLine": "14 tgt, 7 rec, 75 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 20.5,
+        "event": "401872998"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "gabriel",
+    "name": "Dillon Gabriel",
+    "pos": "QB",
+    "team": "CLE",
+    "teamName": "Cleveland Browns",
+    "league": "NFL",
+    "school": "oregon",
+    "years": null,
+    "draft": "—",
+    "yearsAtSchool": "2024",
+    "status": "Reserve/Injured",
+    "jersey": 6,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "ir",
+    "statusLabel": "Reserve/Injured",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {},
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "thieneman",
+    "name": "Dillon Thieneman",
+    "pos": "S",
+    "team": "CHI",
+    "teamName": "Chicago Bears",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 1,
+    "draft": "2026 · R1 #25",
+    "yearsAtSchool": "2025",
+    "status": "Starter",
+    "jersey": 31,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "First-round safety after one year in Eugene (via Purdue). Earned a game ball in his NFL debut — the defensive headline of Week 1 for the Flock.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 9,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 14,
+      "proj": 8.5,
+      "adp": "IDP sleeper",
+      "grade": "Start"
+    },
+    "weeks": {
+      "1": {
+        "result": "W 59-37 at CAR",
+        "def": "10 tackles, 1 PD",
+        "tackles": 10,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872661"
+      },
+      "2": {
+        "result": "L 3-9 vs MIN",
+        "def": "7 tackles, 1 PD",
+        "tackles": 7,
+        "snaps": 1,
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "W 23-12 vs NYJ",
+        "def": "7 tackles",
+        "tackles": 7,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872972"
+      },
+      "5": {
+        "result": "L 7-31 at GB",
+        "def": "7 tackles, 1 TFL, 1 PD",
+        "tackles": 7,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872990"
+      },
+      "6": {
+        "result": "W 31-23 at ATL",
+        "def": "2 tackles, 1 sack, 1 TFL, 1 PD",
+        "tackles": 2,
+        "sacks": 1,
+        "snaps": 1,
+        "event": "401872999"
+      },
+      "7": {
+        "result": "W 30-24 vs NE",
+        "def": "8 tackles, 0.5 sack",
+        "tackles": 8,
+        "sacks": 0.5,
+        "snaps": 1,
+        "event": "401873010"
+      },
+      "8": {
+        "result": "W 34-17 at SEA",
+        "def": "5 tackles",
+        "tackles": 5,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873036"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "allar",
+    "name": "Drew Allar",
+    "pos": "QB",
+    "team": "PIT",
+    "teamName": "Pittsburgh Steelers",
+    "league": "NFL",
+    "school": "pennstate",
+    "years": 1,
+    "draft": "2026",
+    "yearsAtSchool": "",
+    "status": "Backup",
+    "jersey": 16,
+    "featured": false,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Backup",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 0,
+      "proj": 0
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "DNP",
+        "snaps": 0,
+        "ppr": 0,
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "egbuka",
+    "name": "Emeka Egbuka",
+    "pos": "WR",
+    "team": "TB",
+    "teamName": "Tampa Bay Buccaneers",
+    "league": "NFL",
+    "school": "ohiostate",
+    "years": 2,
+    "draft": "2025 · R1",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 2,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "Buckeye pipeline.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 5,
+      "recYds": 62,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 17.8,
+      "proj": 12,
+      "adp": "WR",
+      "grade": "B"
+    },
+    "weeks": {
+      "1": {
+        "result": "L 27-33 at CIN",
+        "recLine": "6 tgt, 5 rec, 63 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 11.3,
+        "event": "401872925"
+      },
+      "2": {
+        "result": "L 19-23 vs CLE",
+        "recLine": "5 tgt, 3 rec, 16 yds, 1 TD",
+        "tgt": 5,
+        "rec": 3,
+        "recYds": 16,
+        "recTD": 1,
+        "snaps": 1,
+        "ppr": 10.6,
+        "note": ""
+      },
+      "3": {
+        "result": "L 16-23 vs MIN",
+        "recLine": "5 rec, 62 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 11.2
+      },
+      "4": {
+        "result": "L 14-17 vs GB",
+        "recLine": "4 tgt, 2 rec, 13 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 3.3,
+        "event": "401872968"
+      },
+      "5": {
+        "result": "W 24-16 at DAL",
+        "rush": "1 att, 14 yds, 1 TD",
+        "recLine": "9 tgt, 6 rec, 38 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 17.2,
+        "event": "401872980"
+      },
+      "6": {
+        "result": "L 19-26 vs PIT",
+        "recLine": "16 tgt, 7 rec, 48 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 17.8,
+        "event": "401873002"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "pregnon",
+    "name": "Emmanuel Pregnon",
+    "pos": "OL",
+    "team": "JAC",
+    "teamName": "Jacksonville Jaguars",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 1,
+    "draft": "2026 · R3 #88",
+    "yearsAtSchool": "2024–2025",
+    "status": "Rookie",
+    "jersey": 75,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Third-round guard from the 2026 draft. Physical interior prospect who made Jacksonville's 53 as a rookie.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 0,
+      "proj": 0,
+      "adp": "—",
+      "grade": "—"
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "pass": "-",
+        "rush": "-",
+        "recLine": "-",
+        "note": "",
+        "olLine": "0 snaps, - pen"
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "evanwilliams",
+    "name": "Evan Williams",
+    "pos": "DB",
+    "team": "GB",
+    "teamName": "Green Bay Packers",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 3,
+    "draft": "2024 · R4",
+    "yearsAtSchool": "2023",
+    "status": "Starter",
+    "jersey": 33,
+    "featured": false,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Physical safety who earned a starting job in Green Bay. Another mid-round Duck who outplayed his draft slot.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 6,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 8,
+      "proj": 7.4,
+      "adp": "IDP",
+      "grade": "Flex"
+    },
+    "weeks": {
+      "1": {
+        "result": "L 22-39 at MIN",
+        "def": "7 tackles",
+        "tackles": 7,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872927"
+      },
+      "2": {
+        "result": "W 20-17 OT vs NYJ",
+        "def": "10 tackles, 1 TFL, 2 PD",
+        "tackles": 10,
+        "snaps": 1,
+        "note": ""
+      },
+      "3": {
+        "result": "L 14-35 vs ATL",
+        "def": "played",
+        "snaps": 1
+      },
+      "4": {
+        "result": "W 17-14 at TB",
+        "def": "7 tackles, 1 sack, 1 TFL, 1 INT, 2 PD",
+        "tackles": 7,
+        "sacks": 1,
+        "snaps": 1,
+        "event": "401872968"
+      },
+      "5": {
+        "result": "W 31-7 vs CHI",
+        "def": "12 tackles",
+        "tackles": 12,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872990"
+      },
+      "6": {
+        "result": "W 23-13 vs DAL",
+        "def": "6 tackles, 1 INT, 1 PD",
+        "tackles": 6,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873007"
+      },
+      "7": {
+        "result": "L 17-20 at DET",
+        "def": "9 tackles, 1 PD",
+        "tackles": 9,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873020"
+      },
+      "8": {
+        "result": "W 27-19 vs CAR",
+        "def": "10 tackles",
+        "tackles": 10,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873023"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "L 10-30 vs MIN",
+        "def": "8 tackles, 1 PD",
+        "tackles": 8,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873060"
+      }
+    }
+  },
+  {
+    "id": "gwilson",
+    "name": "Garrett Wilson",
+    "pos": "WR",
+    "team": "NYJ",
+    "teamName": "New York Jets",
+    "league": "NFL",
+    "school": "ohiostate",
+    "years": 5,
+    "draft": "2022 R1 #10",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 5,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 17.6,
+      "proj": 13.1
+    },
+    "weeks": {
+      "1": {
+        "result": "W 23-10 at TEN",
+        "recLine": "7 tgt, 6 rec, 79 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 13.9,
+        "event": "401872924"
+      },
+      "2": {
+        "result": "L 17-20 OT vs GB",
+        "recLine": "7 tgt, 5 rec, 57 yds, 1 TD",
+        "tgt": 7,
+        "rec": 5,
+        "recYds": 57,
+        "recTD": 1,
+        "snaps": 1,
+        "ppr": 16.7,
+        "note": ""
+      },
+      "3": {
+        "result": "L 24-31 at DET",
+        "recLine": "10 rec, 107 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 26.7
+      },
+      "4": {
+        "result": "L 12-23 at CHI",
+        "recLine": "4 tgt, 3 rec, 27 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 5.7,
+        "event": "401872972"
+      },
+      "5": {
+        "result": "W 17-12 vs CLE",
+        "recLine": "11 tgt, 7 rec, 104 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 23.4,
+        "event": "401872983"
+      },
+      "6": {
+        "result": "L 19-26 at NE",
+        "recLine": "6 tgt, 4 rec, 44 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 8.4,
+        "event": "401873001"
+      },
+      "7": {
+        "result": "L 25-28 vs MIA",
+        "recLine": "3 tgt, 2 rec, 26 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 4.6,
+        "event": "401873015"
+      },
+      "8": {
+        "result": "L 33-38 vs LV",
+        "recLine": "12 tgt, 6 rec, 83 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 14.3,
+        "event": "401873029"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "L 12-31 vs BUF",
+        "recLine": "14 tgt, 7 rec, 106 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 17.6,
+        "event": "401873054"
+      }
+    }
+  },
+  {
+    "id": "pickens",
+    "name": "George Pickens",
+    "pos": "WR",
+    "team": "DAL",
+    "teamName": "Dallas Cowboys",
+    "league": "NFL",
+    "school": "georgia",
+    "years": 5,
+    "draft": "2022 R2",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 3,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 43.5,
+      "proj": 13
+    },
+    "weeks": {
+      "1": {
+        "result": "L 20-28 at NYG",
+        "recLine": "6 tgt, 3 rec, 28 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 5.8,
+        "event": "401872930"
+      },
+      "2": {
+        "result": "W 37-20 vs WSH",
+        "recLine": "8 tgt, 6 rec, 40 yds, 0 TD",
+        "tgt": 8,
+        "rec": 6,
+        "recYds": 40,
+        "recTD": 0,
+        "snaps": 1,
+        "ppr": 10,
+        "note": ""
+      },
+      "3": {
+        "result": "L 31-34 vs BAL",
+        "recLine": "7 rec, 82 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 15.2
+      },
+      "4": {
+        "result": "W 34-30 at HOU",
+        "recLine": "3 tgt, 2 rec, 75 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 9.5,
+        "event": "401872967"
+      },
+      "5": {
+        "result": "L 16-24 vs TB",
+        "recLine": "13 tgt, 9 rec, 130 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 28,
+        "event": "401872980"
+      },
+      "6": {
+        "result": "L 13-23 at GB",
+        "recLine": "11 tgt, 6 rec, 73 yds, 0 TD",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "ppr": 13.3,
+        "event": "401873007"
+      },
+      "7": {
+        "result": "W 38-21 at PHI",
+        "recLine": "6 tgt, 4 rec, 57 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 15.7,
+        "event": "401873009"
+      },
+      "8": {
+        "result": "L 30-33 vs ARI",
+        "recLine": "4 tgt, 2 rec, 48 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 6.8,
+        "event": "401873024"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "L 40-46 vs SF",
+        "recLine": "18 tgt, 11 rec, 145 yds, 3 TD",
+        "snaps": 1,
+        "ppr": 43.5,
+        "event": "401873063"
+      }
+    }
+  },
+  {
+    "id": "world",
+    "name": "Isaiah World",
+    "pos": "OL",
+    "team": "LAC",
+    "teamName": "Los Angeles Chargers",
+    "league": "NFL",
+    "school": "oregon",
+    "years": null,
+    "draft": "—",
+    "yearsAtSchool": "2025",
+    "status": "Reserve/PUP",
+    "jersey": 67,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "pup",
+    "statusLabel": "Reserve/PUP",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {},
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "pass": "-",
+        "rush": "-",
+        "recLine": "-",
+        "note": "",
+        "olLine": "0 snaps, - pen"
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "muhammad",
+    "name": "Jabbar Muhammad",
+    "pos": "DB",
+    "team": "JAC",
+    "teamName": "Jacksonville Jaguars",
+    "league": "NFL",
+    "school": "oregon",
+    "years": null,
+    "draft": "—",
+    "yearsAtSchool": "2024",
+    "status": "Practice squad",
+    "jersey": 37,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "practice",
+    "statusLabel": "Practice squad",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {},
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "jpj",
+    "name": "Jackson Powers-Johnson",
+    "pos": "OL",
+    "team": "LV",
+    "teamName": "Las Vegas Raiders",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 3,
+    "draft": "2024 · R2 #44",
+    "yearsAtSchool": "2021–2023",
+    "status": "Starter",
+    "jersey": 58,
+    "featured": true,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Rimington-level interior lineman who can play guard or center. Already a Raiders building block on the interior.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 0,
+      "proj": 0,
+      "adp": "—",
+      "grade": "—"
+    },
+    "weeks": {
+      "1": {
+        "result": "W 27-13 vs MIA",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872928"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "pass": "-",
+        "rush": "-",
+        "recLine": "-",
+        "note": "",
+        "olLine": "0 snaps, - pen"
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "canady",
+    "name": "Jadon Canady",
+    "pos": "DB",
+    "team": "KC",
+    "teamName": "Kansas City Chiefs",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 1,
+    "draft": "2026 · R4 #109",
+    "yearsAtSchool": "2025",
+    "status": "Rookie",
+    "jersey": 29,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Ole Miss transfer who started 13 games for Oregon in 2025. Fourth-round pick into Kansas City's secondary.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 1,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 1.5,
+      "proj": 2,
+      "adp": "—",
+      "grade": "Sit"
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "L 24-28 at DEN",
+        "def": "2 tackles",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873033"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "W 35-13 at ATL",
+        "def": "3 tackles, 1 PD",
+        "tackles": 3,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873058"
+      }
+    }
+  },
+  {
+    "id": "gibbs",
+    "name": "Jahmyr Gibbs",
+    "pos": "RB",
+    "team": "DET",
+    "teamName": "Detroit Lions",
+    "league": "NFL",
+    "school": "alabama",
+    "years": 4,
+    "draft": "2023 R1",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 0,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 44.2,
+      "proj": 18.1
+    },
+    "weeks": {
+      "1": {
+        "result": "W 31-30 vs NO",
+        "rush": "29 att, 156 yds, 2 TD",
+        "recLine": "5 tgt, 5 rec, 30 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 35.6,
+        "event": "401872923"
+      },
+      "2": {
+        "result": "L 31-41 at BUF",
+        "rush": "16 att, 52 yds",
+        "recLine": "8 tgt, 6 rec, 61 yds, 1 TD",
+        "tgt": 8,
+        "rec": 6,
+        "recYds": 61,
+        "recTD": 1,
+        "snaps": 1,
+        "ppr": 23.3,
+        "note": ""
+      },
+      "3": {
+        "result": "W 31-24 vs NYJ",
+        "rush": "20 att, 99 yds, 2 TD",
+        "recLine": "7 rec, 65 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 41.4
+      },
+      "4": {
+        "result": "L 26-32 at CAR",
+        "rush": "15 att, 46 yds, 1 TD",
+        "recLine": "7 tgt, 4 rec, 31 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 17.7,
+        "event": "401872978"
+      },
+      "5": {
+        "result": "W 45-21 at ARI",
+        "rush": "25 att, 151 yds, 2 TD",
+        "recLine": "6 tgt, 5 rec, 56 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 37.7,
+        "event": "401872991"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "W 20-17 vs GB",
+        "rush": "29 att, 116 yds",
+        "recLine": "6 tgt, 5 rec, 27 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 19.3,
+        "event": "401873020"
+      },
+      "8": {
+        "result": "W 19-15 vs MIN",
+        "rush": "23 att, 153 yds, 1 TD",
+        "recLine": "4 tgt, 2 rec, 15 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 24.8,
+        "event": "401873030"
+      },
+      "9": {
+        "result": "W 19-9 at MIA",
+        "rush": "20 att, 74 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 13.4
+      },
+      "10": {
+        "result": "W 35-10 vs NE",
+        "rush": "22 att, 153 yds, 2 TD",
+        "recLine": "8 tgt, 7 rec, 99 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 44.2,
+        "event": "401873053"
+      }
+    }
+  },
+  {
+    "id": "hurts",
+    "name": "Jalen Hurts",
+    "pos": "QB",
+    "team": "PHI",
+    "teamName": "Philadelphia Eagles",
+    "league": "NFL",
+    "school": "alabama",
+    "years": 6,
+    "draft": "2020 · R2",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 1,
+    "featured": false,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "Preview row for ProTide until the Alabama channel is live.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 13,
+      "proj": 22,
+      "adp": "QB1",
+      "grade": "A"
+    },
+    "weeks": {
+      "1": {
+        "result": "W 24-22 vs WSH",
+        "pass": "14/25, 203 yds, 3 TD, 0 INT",
+        "rush": "7 att, 46 yds",
+        "snaps": 1,
+        "ppr": 24.7,
+        "event": "401872929"
+      },
+      "2": {
+        "result": "W 24-20 at TEN",
+        "pass": "26/37, 264 yds, 2 TD, 2 INT",
+        "rush": "5 att, 16 yds",
+        "snaps": 1,
+        "ppr": 16.2,
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "L 20-24 vs LAR",
+        "pass": "12/27, 93 yds, 2 TD, 0 INT",
+        "rush": "5 att, 18 yds",
+        "snaps": 1,
+        "ppr": 13.5,
+        "event": "401872970"
+      },
+      "5": {
+        "result": "L 17-19 at JAX",
+        "pass": "21/40, 220 yds, 1 TD, 0 INT",
+        "rush": "2 att, 2 yds",
+        "snaps": 1,
+        "ppr": 13,
+        "event": "401872981"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "jamalhill",
+    "name": "Jamal Hill",
+    "pos": "LB",
+    "team": "HOU",
+    "teamName": "Houston Texans",
+    "league": "NFL",
+    "school": "oregon",
+    "years": null,
+    "draft": "—",
+    "yearsAtSchool": "2019-23",
+    "status": "53-man",
+    "jersey": 56,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {},
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "L 30-34 vs DAL",
+        "def": "2 tackles",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872967"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "caldwell",
+    "name": "Jamaree Caldwell",
+    "pos": "DL",
+    "team": "LAC",
+    "teamName": "Los Angeles Chargers",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 2,
+    "draft": "2025 · R3",
+    "yearsAtSchool": "2024",
+    "status": "Rotation",
+    "jersey": 90,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Transfer nose who joined Herbert's Chargers after one year in Eugene.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 2,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 2.5,
+      "proj": 3.5,
+      "adp": "—",
+      "grade": "Sit"
+    },
+    "weeks": {
+      "1": {
+        "result": "L 14-26 vs ARI",
+        "def": "5 tackles",
+        "tackles": 5,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872926"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "L 23-30 at SEA",
+        "def": "2 tackles, 1 TFL",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872977"
+      },
+      "5": {
+        "result": "L 17-23 vs DEN",
+        "def": "2 tackles, 1 TFL",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872989"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "L 9-24 at LAR",
+        "def": "2 tackles",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873032"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "jcook",
+    "name": "James Cook",
+    "pos": "RB",
+    "team": "BUF",
+    "teamName": "Buffalo Bills",
+    "league": "NFL",
+    "school": "georgia",
+    "years": 5,
+    "draft": "2022 R2",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 4,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 21.7,
+      "proj": 15.4
+    },
+    "weeks": {
+      "1": {
+        "result": "W 36-31 at HOU",
+        "rush": "13 att, 57 yds",
+        "recLine": "4 tgt, 3 rec, 12 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 9.9,
+        "event": "401872660"
+      },
+      "2": {
+        "result": "W 41-31 vs DET",
+        "rush": "21 att, 135 yds, 1 TD",
+        "snaps": 55,
+        "ppr": 19.5,
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "L 26-29 vs NE",
+        "rush": "12 att, 75 yds, 1 TD",
+        "recLine": "2 tgt, 2 rec, 8 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 16.3,
+        "event": "401872971"
+      },
+      "5": {
+        "result": "W 37-34 at LAR",
+        "rush": "25 att, 111 yds, 2 TD",
+        "recLine": "1 tgt, 1 rec, 7 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 24.8,
+        "event": "401872994"
+      },
+      "6": {
+        "result": "W 33-30 at LV",
+        "rush": "22 att, 95 yds, 1 TD",
+        "recLine": "3 tgt, 3 rec, 58 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 24.3,
+        "event": "401873005"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "W 36-10 vs BAL",
+        "rush": "21 att, 80 yds, 1 TD",
+        "recLine": "3 tgt, 2 rec, 21 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 18.1,
+        "event": "401873026"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "W 31-12 at NYJ",
+        "rush": "18 att, 157 yds, 1 TD",
+        "recLine": "1 tgt, 0 rec, 0 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 21.7,
+        "event": "401873054"
+      }
+    }
+  },
+  {
+    "id": "jwilliams",
+    "name": "Jameson Williams",
+    "pos": "WR",
+    "team": "DET",
+    "teamName": "Detroit Lions",
+    "league": "NFL",
+    "school": "alabama",
+    "years": 5,
+    "draft": "2022 R1",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 9,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 9,
+      "proj": 10.4
+    },
+    "weeks": {
+      "1": {
+        "result": "W 31-30 vs NO",
+        "recLine": "9 tgt, 4 rec, 45 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 8.5,
+        "event": "401872923"
+      },
+      "2": {
+        "result": "L 31-41 at BUF",
+        "snaps": 1,
+        "ppr": 7.1,
+        "note": ""
+      },
+      "3": {
+        "result": "W 31-24 vs NYJ",
+        "recLine": "4 rec, 49 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 8.9
+      },
+      "4": {
+        "result": "L 26-32 at CAR",
+        "recLine": "8 tgt, 6 rec, 102 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 16.2,
+        "event": "401872978"
+      },
+      "5": {
+        "result": "W 45-21 at ARI",
+        "recLine": "4 tgt, 2 rec, 47 yds, 2 TD",
+        "snaps": 1,
+        "ppr": 18.7,
+        "event": "401872991"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "W 20-17 vs GB",
+        "recLine": "9 tgt, 5 rec, 91 yds, 2 TD",
+        "snaps": 1,
+        "ppr": 26.1,
+        "event": "401873020"
+      },
+      "8": {
+        "result": "W 19-15 vs MIN",
+        "recLine": "6 tgt, 4 rec, 70 yds, 1 TD",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "ppr": 17,
+        "event": "401873030"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "W 35-10 vs NE",
+        "recLine": "7 tgt, 4 rec, 50 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 9,
+        "event": "401873053"
+      }
+    }
+  },
+  {
+    "id": "jbrisker",
+    "name": "Jaquan Brisker",
+    "pos": "S",
+    "team": "PIT",
+    "teamName": "Pittsburgh Steelers",
+    "league": "NFL",
+    "school": "pennstate",
+    "years": 5,
+    "draft": "2022 R2",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 9,
+    "featured": true,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {},
+    "weeks": {
+      "1": {
+        "result": "W 20-13 vs ATL",
+        "def": "6 tackles, 1 INT, 1 PD",
+        "tackles": 6,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872658"
+      },
+      "2": {
+        "result": "L 3-20 at NE",
+        "def": "6 tackles",
+        "tackles": 6,
+        "snaps": 54,
+        "note": ""
+      },
+      "3": {
+        "result": "W 30-27 vs CIN",
+        "def": "played",
+        "snaps": 1
+      },
+      "4": {
+        "result": "L 24-27 at CLE",
+        "def": "7 tackles",
+        "tackles": 7,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872964"
+      },
+      "5": {
+        "result": "W 34-22 vs IND",
+        "def": "7 tackles, 2 PD",
+        "tackles": 7,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872985"
+      },
+      "6": {
+        "result": "W 26-19 at TB",
+        "def": "7 tackles",
+        "tackles": 7,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873002"
+      },
+      "7": {
+        "result": "W 16-10 at NO",
+        "def": "3 tackles",
+        "tackles": 3,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873011"
+      },
+      "8": {
+        "result": "W 27-6 vs CLE",
+        "def": "7 tackles",
+        "tackles": 7,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873027"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "L 18-38 at CIN",
+        "def": "10 tackles",
+        "tackles": 10,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873064"
+      }
+    }
+  },
+  {
+    "id": "jsn",
+    "name": "Jaxon Smith-Njigba",
+    "pos": "WR",
+    "team": "SEA",
+    "teamName": "Seattle Seahawks",
+    "league": "NFL",
+    "school": "ohiostate",
+    "years": 4,
+    "draft": "2023 R1 #20",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 11,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 31.1,
+      "proj": 15.6
+    },
+    "weeks": {
+      "1": {
+        "result": "W 13-10 vs NE",
+        "recLine": "11 tgt, 8 rec, 122 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 26.2,
+        "event": "401872656"
+      },
+      "2": {
+        "result": "W 31-7 at ARI",
+        "recLine": "155 yds",
+        "recYds": 155,
+        "snaps": 1,
+        "ppr": 21.5,
+        "note": ""
+      },
+      "3": {
+        "result": "L 31-33 at WSH",
+        "recLine": "10 rec, 128 yds, 2 TD",
+        "snaps": 1,
+        "ppr": 35.4
+      },
+      "4": {
+        "result": "W 30-23 vs LAC",
+        "recLine": "6 tgt, 5 rec, 76 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 12.6,
+        "event": "401872977"
+      },
+      "5": {
+        "result": "L 29-32 vs SF",
+        "rush": "1 att, 16 yds",
+        "recLine": "8 tgt, 5 rec, 102 yds, 1 TD",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "ppr": 22.8,
+        "event": "401872992"
+      },
+      "6": {
+        "result": "L 14-17 at DEN",
+        "recLine": "16 tgt, 12 rec, 134 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 25.4,
+        "event": "401872995"
+      },
+      "7": {
+        "result": "W 20-3 vs KC",
+        "rush": "2 att, 13 yds",
+        "recLine": "12 tgt, 9 rec, 150 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 31.3,
+        "event": "401873022"
+      },
+      "8": {
+        "result": "L 17-34 vs CHI",
+        "recLine": "11 tgt, 6 rec, 118 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 23.8,
+        "event": "401873036"
+      },
+      "9": {
+        "result": "W 17-3 vs ARI",
+        "recLine": "7 rec, 51 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 12.1
+      },
+      "10": {
+        "result": "W 21-13 at LV",
+        "recLine": "10 tgt, 8 rec, 171 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 31.1,
+        "event": "401873062"
+      }
+    }
+  },
+  {
+    "id": "waddle",
+    "name": "Jaylen Waddle",
+    "pos": "WR",
+    "team": "MIA",
+    "teamName": "Miami Dolphins",
+    "league": "NFL",
+    "school": "alabama",
+    "years": 5,
+    "draft": "2021 · R1",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 17,
+    "featured": false,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "Preview row for ProTide.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 12.9,
+      "proj": 13,
+      "adp": "WR",
+      "grade": "B+"
+    },
+    "weeks": {
+      "1": {
+        "result": "L 10-31 at KC",
+        "recLine": "3 tgt, 1 rec, 2 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 1.2,
+        "event": "401872931"
+      },
+      "2": {
+        "result": "W 20-13 vs JAX",
+        "recLine": "10 tgt, 8 rec, 138 yds, 0 TD",
+        "tgt": 10,
+        "rec": 8,
+        "recYds": 138,
+        "recTD": 0,
+        "snaps": 1,
+        "ppr": 21.8,
+        "note": ""
+      },
+      "3": {
+        "result": "W 30-26 vs LAR",
+        "rush": "1 att, 14 yds",
+        "recLine": "2 rec, 10 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 4.4
+      },
+      "4": {
+        "result": "L 14-24 at SF",
+        "recLine": "6 tgt, 5 rec, 35 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 14.5,
+        "event": "401872975"
+      },
+      "5": {
+        "result": "W 23-17 at LAC",
+        "rush": "1 att, 9 yds",
+        "recLine": "5 tgt, 2 rec, 19 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 4.8,
+        "event": "401872989"
+      },
+      "6": {
+        "result": "W 17-14 vs SEA",
+        "recLine": "7 tgt, 4 rec, 24 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 6.4,
+        "event": "401872995"
+      },
+      "7": {
+        "result": "W 30-16 at ARI",
+        "recLine": "7 tgt, 4 rec, 48 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 8.8,
+        "event": "401873019"
+      },
+      "8": {
+        "result": "W 28-24 vs KC",
+        "recLine": "6 tgt, 3 rec, 39 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 12.9,
+        "event": "401873033"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "bassa",
+    "name": "Jeffrey Bassa",
+    "pos": "LB",
+    "team": "KC",
+    "teamName": "Kansas City Chiefs",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 2,
+    "draft": "2025 · R5",
+    "yearsAtSchool": "2021–2024",
+    "status": "Rotation",
+    "jersey": 31,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Physical linebacker now in Kansas City's always-loaded front seven.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 3,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 3.5,
+      "proj": 4,
+      "adp": "—",
+      "grade": "Sit"
+    },
+    "weeks": {
+      "1": {
+        "result": "W 31-10 vs DEN",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872931"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "W 30-27 at LV",
+        "def": "3 tackles",
+        "tackles": 3,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872976"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "W 22-6 vs LAC",
+        "def": "4 tackles",
+        "tackles": 4,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873006"
+      },
+      "7": {
+        "result": "L 3-20 at SEA",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873022"
+      },
+      "8": {
+        "result": "L 24-28 at DEN",
+        "def": "2 tackles",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873033"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "W 35-13 at ATL",
+        "def": "2 tackles",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873058"
+      }
+    }
+  },
+  {
+    "id": "holland",
+    "name": "Jevon Holland",
+    "pos": "S",
+    "team": "NYG",
+    "teamName": "New York Giants",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 6,
+    "draft": "2021 · R2",
+    "yearsAtSchool": "2018–2020",
+    "status": "Starter",
+    "jersey": 8,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Rangy free safety with ball skills. Now paired with Thibodeaux in New York — an all-Oregon defensive backfield look on some snaps.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 8,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 11,
+      "proj": 9.5,
+      "adp": "IDP S",
+      "grade": "Start"
+    },
+    "weeks": {
+      "1": {
+        "result": "W 28-20 vs DAL",
+        "def": "2 tackles, 1 INT, 1 PD",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872930"
+      },
+      "2": {
+        "result": "L 6-28 at LAR",
+        "def": "8 tackles, 1 INT, 1 FF, 1 FR",
+        "tackles": 8,
+        "snaps": 1,
+        "note": ""
+      },
+      "3": {
+        "result": "W 12-7 vs TEN",
+        "def": "played",
+        "snaps": 1
+      },
+      "4": {
+        "result": "W 36-24 vs ARI",
+        "def": "7 tackles",
+        "tackles": 7,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872966"
+      },
+      "5": {
+        "result": "T 27-27 at WSH",
+        "def": "2 tackles",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872988"
+      },
+      "6": {
+        "result": "L 27-34 vs NO",
+        "def": "9 tackles, 1 TFL, 1 PD",
+        "tackles": 9,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873000"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "W 19-11 at PHI",
+        "def": "4 tackles",
+        "snaps": 1
+      },
+      "10": {
+        "result": "L 21-24 vs WSH",
+        "def": "3 tackles, 1 INT, 1 PD",
+        "tackles": 3,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873052"
+      }
+    }
+  },
+  {
+    "id": "mundt",
+    "name": "Johnny Mundt",
+    "pos": "TE",
+    "team": "PHI",
+    "teamName": "Philadelphia Eagles",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 9,
+    "draft": "2017 · UDFA",
+    "yearsAtSchool": "2013–2016",
+    "status": "Depth",
+    "jersey": 82,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Blocking specialist and special-teams veteran. One of the quieter, longer Oregon careers in the league.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 1.4,
+      "proj": 0.4,
+      "adp": "—",
+      "grade": "Sit"
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "L 17-19 at JAX",
+        "recLine": "1 tgt, 0 rec, 0 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 0,
+        "event": "401872981"
+      },
+      "6": {
+        "result": "L 14-25 vs CAR",
+        "recLine": "1 tgt, 1 rec, 4 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 1.4,
+        "event": "401872998"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "burch",
+    "name": "Jordan Burch",
+    "pos": "OLB",
+    "team": "ARI",
+    "teamName": "Arizona Cardinals",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 2,
+    "draft": "2025 · R3",
+    "yearsAtSchool": "2023–2024",
+    "status": "Rotation",
+    "jersey": 3,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Long edge who transferred in and left as a mid-round pick. Developing pass-rush piece in Arizona.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 1,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 2,
+      "proj": 3.2,
+      "adp": "—",
+      "grade": "Sit"
+    },
+    "weeks": {
+      "1": {
+        "result": "W 26-14 at LAC",
+        "def": "3 tackles, 1 sack, 1 TFL",
+        "tackles": 3,
+        "sacks": 1,
+        "snaps": 1,
+        "event": "401872926"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "L 24-36 at NYG",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872966"
+      },
+      "5": {
+        "result": "L 21-45 vs DET",
+        "def": "2 tackles",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872991"
+      },
+      "6": {
+        "result": "W 18-16 at LAR",
+        "def": "3 tackles",
+        "tackles": 3,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873004"
+      },
+      "7": {
+        "result": "L 16-30 vs DEN",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873019"
+      },
+      "8": {
+        "result": "W 33-30 at DAL",
+        "def": "3 tackles",
+        "tackles": 3,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873024"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "james",
+    "name": "Jordan James",
+    "pos": "RB",
+    "team": "SF",
+    "teamName": "San Francisco 49ers",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 2,
+    "draft": "2025 · R5",
+    "yearsAtSchool": "2021–2024",
+    "status": "Rotation",
+    "jersey": 3,
+    "featured": false,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Power runner out of the Oregon backfield now in a crowded San Francisco room. Depth-chart climber with weekly dart-throw appeal if injuries hit.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 8,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 0,
+      "proj": 3.4,
+      "adp": "Waiver",
+      "grade": "Sit"
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "W 35-13 vs MIA",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "W 32-29 at SEA",
+        "ret": "4 KR, 123 yds",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "ppr": 0,
+        "event": "401872992"
+      },
+      "6": {
+        "result": "W 23-17 vs WSH",
+        "ret": "2 KR, 58 yds",
+        "snaps": 1,
+        "ppr": 0,
+        "event": "401873008"
+      },
+      "7": {
+        "result": "L 20-29 at ATL",
+        "rush": "1 att, 6 yds",
+        "recLine": "1 tgt, 1 rec, 11 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 2.7,
+        "event": "401873017"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "W 46-40 at DAL",
+        "ret": "5 KR, 101 yds",
+        "snaps": 1,
+        "ppr": 0,
+        "event": "401873063"
+      }
+    }
+  },
+  {
+    "id": "riley",
+    "name": "Jordon Riley",
+    "pos": "DT",
+    "team": "GB",
+    "teamName": "Green Bay Packers",
+    "league": "NFL",
+    "school": "oregon",
+    "years": null,
+    "draft": "—",
+    "yearsAtSchool": "2022",
+    "status": "Reserve/PUP",
+    "jersey": 97,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "pup",
+    "statusLabel": "Reserve/PUP",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {},
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "L 17-20 at DET",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873020"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "L 10-30 vs MIN",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873060"
+      }
+    }
+  },
+  {
+    "id": "conerly",
+    "name": "Josh Conerly Jr.",
+    "pos": "OL",
+    "team": "WAS",
+    "teamName": "Washington Commanders",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 2,
+    "draft": "2025 · R1",
+    "yearsAtSchool": "2022–2024",
+    "status": "Starter",
+    "jersey": 76,
+    "featured": true,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "First-round tackle out of the 2025 class. Immediate starter in Washington's rebuilt line — the next Sewell-track Duck.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 0,
+      "proj": 0,
+      "adp": "—",
+      "grade": "—"
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "pass": "-",
+        "rush": "-",
+        "recLine": "-",
+        "note": "",
+        "olLine": "0 snaps, - pen"
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "L 13-30 vs IND",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872965"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "herbert",
+    "name": "Justin Herbert",
+    "pos": "QB",
+    "team": "LAC",
+    "teamName": "Los Angeles Chargers",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 7,
+    "draft": "2020 · R1 #6",
+    "yearsAtSchool": "2016–2019",
+    "status": "Starter",
+    "jersey": 10,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "The face of the modern Oregon pipeline. Herbert left Eugene as a dual-threat Heisman finalist and has become one of the NFL's most complete quarterbacks — a 6-foot-6 processor with a cannon and surprising mobility.",
+    "espnIds": [],
+    "season": {
+      "passYds": 209,
+      "passTD": 1,
+      "int": 1,
+      "rushYds": 29,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 10.4,
+      "proj": 19,
+      "adp": "QB8",
+      "grade": "A-"
+    },
+    "weeks": {
+      "1": {
+        "result": "L 14-26 vs ARI",
+        "pass": "17/27, 209 yds, 1 TD, 1 INT",
+        "rush": "5 att, 29 yds",
+        "snaps": 1,
+        "ppr": 13.3,
+        "event": "401872926"
+      },
+      "2": {
+        "result": "L 14-26 vs LV",
+        "pass": "15/27, 192 yds, 1 TD, 2 INT",
+        "rush": "3 att, 2 yds",
+        "snaps": 1,
+        "ppr": 9.9,
+        "note": ""
+      },
+      "3": {
+        "result": "L 16-24 at BUF",
+        "pass": "20/34, 226 yds, 1 TD, 1 INT",
+        "rush": "4 att, 17 yds",
+        "snaps": 1,
+        "ppr": 12.7
+      },
+      "4": {
+        "result": "L 23-30 at SEA",
+        "pass": "19/31, 189 yds, 1 TD, 2 INT",
+        "rush": "6 att, 40 yds",
+        "recLine": "1 tgt, 0 rec, 0 yds, 0 TD",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "ppr": 11.6,
+        "event": "401872977"
+      },
+      "5": {
+        "result": "L 17-23 vs DEN",
+        "pass": "14/24, 121 yds, 1 TD, 1 INT",
+        "rush": "6 att, 54 yds",
+        "snaps": 1,
+        "ppr": 12.2,
+        "event": "401872989"
+      },
+      "6": {
+        "result": "L 6-22 at KC",
+        "pass": "22/37, 204 yds, 0 TD, 1 INT",
+        "rush": "5 att, 26 yds",
+        "snaps": 1,
+        "ppr": 8.8,
+        "event": "401873006"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "L 9-24 at LAR",
+        "pass": "24/32, 257 yds, 0 TD, 2 INT",
+        "rush": "4 att, 15 yds",
+        "snaps": 1,
+        "ppr": 7.8,
+        "event": "401873032"
+      },
+      "9": {
+        "result": "L 22-44 vs HOU",
+        "pass": "13/23, 193 yds, 1 TD, 1 INT",
+        "rush": "1 att, 7 yds",
+        "snaps": 1,
+        "ppr": 10.4
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "juwan",
+    "name": "Juwan Johnson",
+    "pos": "TE",
+    "team": "NO",
+    "teamName": "New Orleans Saints",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 7,
+    "draft": "2020 · UDFA",
+    "yearsAtSchool": "2015–2018",
+    "status": "Starter",
+    "jersey": 83,
+    "featured": false,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Converted receiver who became a Saints tight end staple. Reliable red-zone target and one of the longer-tenured Ducks still producing on offense.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 3,
+      "recYds": 34,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 4.8,
+      "proj": 7.8,
+      "adp": "TE2",
+      "grade": "C+"
+    },
+    "weeks": {
+      "1": {
+        "result": "L 30-31 at DET",
+        "recLine": "7 tgt, 3 rec, 54 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 14.4,
+        "event": "401872923"
+      },
+      "2": {
+        "result": "W 24-17 at BAL",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "L 27-35 vs LV",
+        "recLine": "8 rec, 53 yds, 2 TD",
+        "snaps": 1,
+        "ppr": 25.3
+      },
+      "4": {
+        "result": "L 24-45 vs ATL",
+        "recLine": "8 tgt, 6 rec, 59 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 11.9,
+        "event": "401872979"
+      },
+      "5": {
+        "result": "L 13-23 vs MIN",
+        "recLine": "5 tgt, 4 rec, 16 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 5.6,
+        "event": "401872987"
+      },
+      "6": {
+        "result": "W 34-27 at NYG",
+        "recLine": "2 tgt, 0 rec, 0 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 0,
+        "event": "401873000"
+      },
+      "7": {
+        "result": "L 10-16 vs PIT",
+        "recLine": "3 tgt, 1 rec, 7 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 1.7,
+        "event": "401873011"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "W 23-22 vs CLE",
+        "recLine": "2 rec, 34 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 15.4
+      },
+      "10": {
+        "result": "L 17-20 vs CAR",
+        "recLine": "3 tgt, 2 rec, 28 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 4.8,
+        "event": "401873055"
+      }
+    }
+  },
+  {
+    "id": "kallen",
+    "name": "Kaytron Allen",
+    "pos": "RB",
+    "team": "WAS",
+    "teamName": "Washington Commanders",
+    "league": "NFL",
+    "school": "pennstate",
+    "years": 1,
+    "draft": "2026 R6",
+    "yearsAtSchool": "",
+    "status": "Rotation",
+    "jersey": 26,
+    "featured": false,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Rotation",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 0.6,
+      "proj": 3.6
+    },
+    "weeks": {
+      "1": {
+        "result": "L 22-24 at PHI",
+        "rush": "4 att, 16 yds",
+        "snaps": 1,
+        "ppr": 1.6,
+        "event": "401872929"
+      },
+      "2": {
+        "result": "L 20-37 at DAL",
+        "rush": "5 att, 24 yds",
+        "snaps": 6,
+        "ppr": 2.4,
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "L 13-30 vs IND",
+        "rush": "3 att, 1 yds",
+        "snaps": 1,
+        "ppr": 0.1,
+        "event": "401872965"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "L 19-24 vs NE",
+        "def": "2 tackles",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873034"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "L 22-24 at IND",
+        "rush": "1 att, 0 yds",
+        "recLine": "1 tgt, 1 rec, -4 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 0.6,
+        "event": "401873059"
+      }
+    }
+  },
+  {
+    "id": "thibodeaux",
+    "name": "Kayvon Thibodeaux",
+    "pos": "OLB",
+    "team": "NYG",
+    "teamName": "New York Giants",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 5,
+    "draft": "2022 · R1 #5",
+    "yearsAtSchool": "2019–2021",
+    "status": "Starter",
+    "jersey": 5,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Edge rusher with first-round pedigree and a flair for the moment. Still hunting a true breakout year in New York.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 4,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 7.5,
+      "proj": 10.4,
+      "adp": "IDP EDGE",
+      "grade": "Start"
+    },
+    "weeks": {
+      "1": {
+        "result": "W 28-20 vs DAL",
+        "def": "2 tackles",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872930"
+      },
+      "2": {
+        "result": "L 6-28 at LAR",
+        "def": "-",
+        "snaps": 1,
+        "note": ""
+      },
+      "3": {
+        "result": "W 12-7 vs TEN",
+        "def": "played",
+        "snaps": 1
+      },
+      "4": {
+        "result": "W 36-24 vs ARI",
+        "def": "2 tackles",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872966"
+      },
+      "5": {
+        "result": "T 27-27 at WSH",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872988"
+      },
+      "6": {
+        "result": "L 27-34 vs NO",
+        "def": "5 tackles",
+        "tackles": 5,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873000"
+      },
+      "7": {
+        "result": "W 27-21 at HOU",
+        "def": "4 tackles",
+        "tackles": 4,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873016"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "W 19-11 at PHI",
+        "def": "4 tackles",
+        "snaps": 1
+      },
+      "10": {
+        "result": "L 21-24 vs WSH",
+        "def": "8 tackles",
+        "tackles": 8,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873052"
+      }
+    }
+  },
+  {
+    "id": "milton",
+    "name": "Kendall Milton",
+    "pos": "RB",
+    "team": "PHI",
+    "teamName": "Philadelphia Eagles",
+    "league": "NFL",
+    "school": "georgia",
+    "years": 1,
+    "draft": "UDFA",
+    "yearsAtSchool": "",
+    "status": "Depth",
+    "jersey": 36,
+    "featured": false,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Depth",
+    "bio": "Preview row for Dawgs.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 3.1,
+      "proj": 2,
+      "adp": "—",
+      "grade": "Sit"
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "sadiq",
+    "name": "Kenyon Sadiq",
+    "pos": "TE",
+    "team": "NYJ",
+    "teamName": "New York Jets",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 1,
+    "draft": "2026 · R1 #16",
+    "yearsAtSchool": "2023–2025",
+    "status": "Starter",
+    "jersey": 16,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "First-round tight end who announced himself immediately — a rushing touchdown in the first five minutes of his NFL career. Big Ten TE of the Year in 2025. The rookie to watch.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 3,
+      "rushTD": 1,
+      "rec": 3,
+      "recYds": 21,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 1.3,
+      "proj": 8.2,
+      "adp": "TE streamer",
+      "grade": "B+"
+    },
+    "weeks": {
+      "1": {
+        "result": "W 23-10 at TEN",
+        "rush": "1 att, 3 yds, 1 TD",
+        "recLine": "3 tgt, 3 rec, 21 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 11.4,
+        "event": "401872924"
+      },
+      "2": {
+        "result": "L 17-20 OT vs GB",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "L 12-23 at CHI",
+        "recLine": "4 tgt, 0 rec, 0 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 0,
+        "event": "401872972"
+      },
+      "5": {
+        "result": "W 17-12 vs CLE",
+        "recLine": "3 tgt, 2 rec, 3 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 2.3,
+        "event": "401872983"
+      },
+      "6": {
+        "result": "L 19-26 at NE",
+        "recLine": "3 tgt, 1 rec, 12 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 2.2,
+        "event": "401873001"
+      },
+      "7": {
+        "result": "L 25-28 vs MIA",
+        "recLine": "1 tgt, 1 rec, 6 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 1.6,
+        "event": "401873015"
+      },
+      "8": {
+        "result": "L 33-38 vs LV",
+        "recLine": "2 tgt, 1 rec, 22 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 3.2,
+        "event": "401873029"
+      },
+      "9": {
+        "result": "L 12-35 at KC",
+        "recLine": "4 rec, 49 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 8.9
+      },
+      "10": {
+        "result": "L 12-31 vs BUF",
+        "recLine": "2 tgt, 1 rec, 3 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 1.3,
+        "event": "401873054"
+      }
+    }
+  },
+  {
+    "id": "mcconkey",
+    "name": "Ladd McConkey",
+    "pos": "WR",
+    "team": "LAC",
+    "teamName": "Los Angeles Chargers",
+    "league": "NFL",
+    "school": "georgia",
+    "years": 3,
+    "draft": "2024 R2",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 15,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 12.6,
+      "proj": 12.6
+    },
+    "weeks": {
+      "1": {
+        "result": "L 14-26 vs ARI",
+        "recLine": "7 tgt, 5 rec, 82 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 19.2,
+        "event": "401872926"
+      },
+      "2": {
+        "result": "L 14-26 vs LV",
+        "recLine": "3 tgt, 3 rec, 35 yds, 0 TD",
+        "tgt": 3,
+        "rec": 3,
+        "recYds": 35,
+        "recTD": 0,
+        "snaps": 31,
+        "ppr": 6.5,
+        "note": ""
+      },
+      "3": {
+        "result": "L 16-24 at BUF",
+        "recLine": "4 rec, 66 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 10.6
+      },
+      "4": {
+        "result": "L 23-30 at SEA",
+        "recLine": "2 tgt, 0 rec, 0 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 0,
+        "event": "401872977"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "L 6-22 at KC",
+        "recLine": "1 tgt, 1 rec, 17 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 2.7,
+        "event": "401873006"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "L 9-24 at LAR",
+        "recLine": "6 tgt, 4 rec, 86 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 12.6,
+        "event": "401873032"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "basso",
+    "name": "Luke Basso",
+    "pos": "LS",
+    "team": "DEN",
+    "teamName": "Denver Broncos",
+    "league": "NFL",
+    "school": "oregon",
+    "years": null,
+    "draft": "—",
+    "yearsAtSchool": "2021-25",
+    "status": "Practice squad",
+    "jersey": "",
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "practice",
+    "statusLabel": "Practice squad",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {},
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "benson",
+    "name": "Malik Benson",
+    "pos": "WR",
+    "team": "LV",
+    "teamName": "Las Vegas Raiders",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 1,
+    "draft": "2026 · R6 #195",
+    "yearsAtSchool": "2025",
+    "status": "Rookie",
+    "jersey": 19,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Transfer-portal receiver who led Oregon in receiving yards in 2025. Developmental piece in Las Vegas after a sixth-round selection.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 0,
+      "proj": 1.5,
+      "adp": "UDFA",
+      "grade": "Sit"
+    },
+    "weeks": {
+      "1": {
+        "result": "W 27-13 vs MIA",
+        "rush": "1 att, -8 yds",
+        "recLine": "2 tgt, 1 rec, 6 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 0.8,
+        "event": "401872928"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "L 27-30 vs KC",
+        "ret": "1 PR, 4 yds",
+        "snaps": 1,
+        "ppr": 0,
+        "event": "401872976"
+      },
+      "5": {
+        "result": "L 17-45 at NE",
+        "recLine": "4 tgt, 1 rec, 6 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 1.6,
+        "event": "401872986"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "L 21-35 vs LAR",
+        "recLine": "1 tgt, 0 rec, 0 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 0,
+        "event": "401873021"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "mariota",
+    "name": "Marcus Mariota",
+    "pos": "QB",
+    "team": "WAS",
+    "teamName": "Washington Commanders",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 12,
+    "draft": "2015 · R1 #2",
+    "yearsAtSchool": "2011–2014",
+    "status": "Backup",
+    "jersey": 8,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Heisman winner, program icon, and still one of the most trusted backup quarterbacks in the league. Mariota remains the elder statesman of the Oregon QB tree.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 5.3,
+      "proj": 0,
+      "adp": "UDFA",
+      "grade": "Sit"
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "L 20-37 at DAL",
+        "pass": "11/16, 111 yds, 1 TD, 0 INT",
+        "snaps": 1,
+        "ppr": 8.4,
+        "note": ""
+      },
+      "3": {
+        "result": "W 33-31 vs SEA",
+        "pass": "19/31, 183 yds, 3 TD, 0 INT",
+        "rush": "5 att, 11 yds",
+        "snaps": 1,
+        "ppr": 20.4
+      },
+      "4": {
+        "result": "L 13-30 vs IND",
+        "pass": "3/4, 46 yds, 0 TD, 0 INT",
+        "rush": "1 att, 35 yds",
+        "snaps": 1,
+        "ppr": 5.3,
+        "event": "401872965"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "mhj",
+    "name": "Marvin Harrison Jr.",
+    "pos": "WR",
+    "team": "ARI",
+    "teamName": "Arizona Cardinals",
+    "league": "NFL",
+    "school": "ohiostate",
+    "years": 3,
+    "draft": "2024 · R1",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 18,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "Buckeye pipeline.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 6,
+      "recYds": 81,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 14.1,
+      "proj": 15,
+      "adp": "WR",
+      "grade": "B+"
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "stafford",
+    "name": "Matthew Stafford",
+    "pos": "QB",
+    "team": "LAR",
+    "teamName": "Los Angeles Rams",
+    "league": "NFL",
+    "school": "georgia",
+    "years": 18,
+    "draft": "2009 R1 #1",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 9,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 19.8,
+      "proj": 16.8
+    },
+    "weeks": {
+      "1": {
+        "result": "L 7-27 vs SF",
+        "pass": "15/25, 155 yds, 0 TD, 1 INT",
+        "rush": "2 att, -1 yds",
+        "snaps": 1,
+        "ppr": 4.1,
+        "event": "401872657"
+      },
+      "2": {
+        "result": "W 28-6 vs NYG",
+        "pass": "22/31, 327 yds, 4 TD, 1 INT",
+        "snaps": 1,
+        "ppr": 27.1,
+        "note": ""
+      },
+      "3": {
+        "result": "L 26-30 at DEN",
+        "pass": "30/55, 390 yds, 2 TD, 2 INT",
+        "rush": "2 att, 13 yds",
+        "snaps": 1,
+        "ppr": 20.9
+      },
+      "4": {
+        "result": "W 24-20 at PHI",
+        "pass": "32/51, 317 yds, 0 TD, 2 INT",
+        "rush": "3 att, 10 yds",
+        "snaps": 1,
+        "ppr": 9.7,
+        "event": "401872970"
+      },
+      "5": {
+        "result": "L 34-37 vs BUF",
+        "pass": "40/54, 383 yds, 3 TD, 0 INT",
+        "snaps": 1,
+        "ppr": 27.3,
+        "event": "401872994"
+      },
+      "6": {
+        "result": "L 16-18 vs ARI",
+        "pass": "25/33, 222 yds, 2 TD, 0 INT",
+        "snaps": 1,
+        "ppr": 16.9,
+        "event": "401873004"
+      },
+      "7": {
+        "result": "W 35-21 at LV",
+        "pass": "23/29, 195 yds, 3 TD, 1 INT",
+        "rush": "3 att, -3 yds",
+        "snaps": 1,
+        "ppr": 17.5,
+        "event": "401873021"
+      },
+      "8": {
+        "result": "W 24-9 vs LAC",
+        "pass": "17/25, 157 yds, 1 TD, 1 INT",
+        "snaps": 1,
+        "ppr": 8.3,
+        "event": "401873032"
+      },
+      "9": {
+        "result": "W 20-13 at WSH",
+        "pass": "26/43, 228 yds, 1 TD, 1 INT",
+        "rush": "1 att, 1 yds",
+        "snaps": 1,
+        "ppr": 10.1
+      },
+      "10": {
+        "result": "W 34-6 at ARI",
+        "pass": "18/26, 249 yds, 3 TD, 1 INT",
+        "rush": "2 att, -2 yds",
+        "snaps": 1,
+        "ppr": 19.8,
+        "event": "401873061"
+      }
+    }
+  },
+  {
+    "id": "parsons",
+    "name": "Micah Parsons",
+    "pos": "LB",
+    "team": "GB",
+    "teamName": "Green Bay Packers",
+    "league": "NFL",
+    "school": "pennstate",
+    "years": 6,
+    "draft": "2021 · R1",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 1,
+    "featured": true,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "Lion pipeline.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 8,
+      "sacks": 1
+    },
+    "fantasy": {
+      "week1PPR": 0,
+      "proj": 0,
+      "adp": "—",
+      "grade": "—"
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "singleton",
+    "name": "Nicholas Singleton",
+    "pos": "RB",
+    "team": "TEN",
+    "teamName": "Tennessee Titans",
+    "league": "NFL",
+    "school": "pennstate",
+    "years": 1,
+    "draft": "2026",
+    "yearsAtSchool": "",
+    "status": "Rotation",
+    "jersey": 35,
+    "featured": false,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Rotation",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 0.2,
+      "proj": 4
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "L 20-24 vs PHI",
+        "rush": "4 att, 10 yds",
+        "snaps": 6,
+        "ppr": 1,
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "L 18-24 at BAL",
+        "rush": "3 att, 2 yds",
+        "snaps": 1,
+        "ppr": 0.2,
+        "event": "401872973"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "reed",
+    "name": "Nikko Reed",
+    "pos": "DB",
+    "team": "NYG",
+    "teamName": "New York Giants",
+    "league": "NFL",
+    "school": "oregon",
+    "years": null,
+    "draft": "—",
+    "yearsAtSchool": "2023-24",
+    "status": "53-man",
+    "jersey": 35,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {},
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "noahsewell",
+    "name": "Noah Sewell",
+    "pos": "LB",
+    "team": "CHI",
+    "teamName": "Chicago Bears",
+    "league": "NFL",
+    "school": "oregon",
+    "years": null,
+    "draft": "—",
+    "yearsAtSchool": "2020-22",
+    "status": "Reserve/PUP",
+    "jersey": 44,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "pup",
+    "statusLabel": "Reserve/PUP",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {},
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "L 7-31 at GB",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872990"
+      },
+      "6": {
+        "result": "W 31-23 at ATL",
+        "def": "6 tackles, 1 TFL",
+        "tackles": 6,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872999"
+      },
+      "7": {
+        "result": "W 30-24 vs NE",
+        "def": "2 tackles",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873010"
+      },
+      "8": {
+        "result": "W 34-17 at SEA",
+        "def": "3 tackles",
+        "tackles": 3,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873036"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "whittington",
+    "name": "Noah Whittington",
+    "pos": "RB",
+    "team": "HOU",
+    "teamName": "Houston Texans",
+    "league": "NFL",
+    "school": "oregon",
+    "years": null,
+    "draft": "—",
+    "yearsAtSchool": "2022-25",
+    "status": "Practice squad",
+    "jersey": 26,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "practice",
+    "statusLabel": "Practice squad",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {},
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "freiermuth",
+    "name": "Pat Freiermuth",
+    "pos": "TE",
+    "team": "PIT",
+    "teamName": "Pittsburgh Steelers",
+    "league": "NFL",
+    "school": "pennstate",
+    "years": 6,
+    "draft": "2021 R2",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 88,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 11.5,
+      "proj": 8.8
+    },
+    "weeks": {
+      "1": {
+        "result": "W 20-13 vs ATL",
+        "recLine": "5 tgt, 5 rec, 46 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 15.6,
+        "event": "401872658"
+      },
+      "2": {
+        "result": "L 3-20 at NE",
+        "recLine": "4 tgt, 4 rec, 32 yds, 0 TD",
+        "tgt": 4,
+        "rec": 4,
+        "recYds": 32,
+        "recTD": 0,
+        "snaps": 46,
+        "ppr": 7.2,
+        "note": ""
+      },
+      "3": {
+        "result": "W 30-27 vs CIN",
+        "rush": "1 att, 1 yds",
+        "recLine": "2 rec, 30 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 5.1
+      },
+      "4": {
+        "result": "L 24-27 at CLE",
+        "recLine": "5 tgt, 3 rec, 17 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 10.7,
+        "event": "401872964"
+      },
+      "5": {
+        "result": "W 34-22 vs IND",
+        "rush": "1 att, 1 yds",
+        "recLine": "7 tgt, 5 rec, 44 yds, 2 TD",
+        "snaps": 1,
+        "ppr": 21.5,
+        "event": "401872985"
+      },
+      "6": {
+        "result": "W 26-19 at TB",
+        "recLine": "3 tgt, 2 rec, 11 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 3.1,
+        "event": "401873002"
+      },
+      "7": {
+        "result": "W 16-10 at NO",
+        "recLine": "4 tgt, 2 rec, 20 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 4,
+        "event": "401873011"
+      },
+      "8": {
+        "result": "W 27-6 vs CLE",
+        "rush": "1 att, 1 yds, 1 TD",
+        "recLine": "2 tgt, 2 rec, 35 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 11.6,
+        "event": "401873027"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "L 18-38 at CIN",
+        "recLine": "3 tgt, 2 rec, 35 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 11.5,
+        "event": "401873064"
+      }
+    }
+  },
+  {
+    "id": "pherbert",
+    "name": "Patrick Herbert",
+    "pos": "TE",
+    "team": "LAC",
+    "teamName": "Los Angeles Chargers",
+    "league": "NFL",
+    "school": "oregon",
+    "years": null,
+    "draft": "—",
+    "yearsAtSchool": "2019-24",
+    "status": "Practice squad",
+    "jersey": 81,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "practice",
+    "statusLabel": "Practice squad",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {},
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "sewell",
+    "name": "Penei Sewell",
+    "pos": "OT",
+    "team": "DET",
+    "teamName": "Detroit Lions",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 6,
+    "draft": "2021 · R1 #7",
+    "yearsAtSchool": "2018–2020",
+    "status": "Starter",
+    "jersey": 58,
+    "featured": true,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Consensus top-three tackle in football. Left-side anchor in Detroit and the gold standard for Oregon offensive linemen. All-Pro caliber every season.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 0,
+      "proj": 0,
+      "adp": "IDP only",
+      "grade": "—"
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "L 31-41 at BUF",
+        "snaps": 65,
+        "olLine": "65 snaps, - pen",
+        "ppr": "-",
+        "pass": "-",
+        "rush": "-",
+        "recLine": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "brown",
+    "name": "Pharaoh Brown",
+    "pos": "TE",
+    "team": "IND",
+    "teamName": "Indianapolis Colts",
+    "league": "NFL",
+    "school": "oregon",
+    "years": null,
+    "draft": "—",
+    "yearsAtSchool": "2012-16",
+    "status": "Practice squad",
+    "jersey": 49,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "practice",
+    "statusLabel": "Practice squad",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 1.7
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "L 20-26 vs TEN",
+        "recLine": "1 tgt, 1 rec, 7 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 1.7,
+        "event": "401873003"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "judkins",
+    "name": "Quinshon Judkins",
+    "pos": "RB",
+    "team": "CLE",
+    "teamName": "Cleveland Browns",
+    "league": "NFL",
+    "school": "ohiostate",
+    "years": 2,
+    "draft": "2025",
+    "yearsAtSchool": "",
+    "status": "Rotation",
+    "jersey": 10,
+    "featured": false,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Rotation",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 16.1,
+      "proj": 8.2
+    },
+    "weeks": {
+      "1": {
+        "result": "L 10-34 at JAX",
+        "rush": "12 att, 33 yds",
+        "recLine": "2 tgt, 2 rec, 17 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 7,
+        "event": "401872922"
+      },
+      "2": {
+        "result": "W 23-19 at TB",
+        "rush": "12 att, 21 yds",
+        "recLine": "5 tgt, 5 rec, 27 yds, 0 TD",
+        "tgt": 5,
+        "rec": 5,
+        "recYds": 27,
+        "recTD": 0,
+        "snaps": 1,
+        "ppr": 9.8,
+        "note": ""
+      },
+      "3": {
+        "result": "W 21-18 vs CAR",
+        "rush": "18 att, 70 yds",
+        "recLine": "2 rec, 9 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 9.9
+      },
+      "4": {
+        "result": "W 27-24 vs PIT",
+        "rush": "17 att, 53 yds, 1 TD",
+        "recLine": "7 tgt, 6 rec, 43 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 21.6,
+        "event": "401872964"
+      },
+      "5": {
+        "result": "L 12-17 at NYJ",
+        "rush": "14 att, 44 yds",
+        "recLine": "4 tgt, 3 rec, 6 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 8,
+        "event": "401872983"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "W 27-24 at TEN",
+        "rush": "17 att, 96 yds, 2 TD",
+        "recLine": "1 tgt, 1 rec, 8 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 23.4,
+        "event": "401873013"
+      },
+      "8": {
+        "result": "L 6-27 at PIT",
+        "rush": "11 att, 25 yds",
+        "recLine": "2 tgt, 2 rec, 24 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 6.9,
+        "event": "401873027"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "W 27-24 vs HOU",
+        "rush": "10 att, 38 yds, 1 TD",
+        "recLine": "5 tgt, 3 rec, 33 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 16.1,
+        "event": "401873056"
+      }
+    }
+  },
+  {
+    "id": "roquan",
+    "name": "Roquan Smith",
+    "pos": "LB",
+    "team": "BAL",
+    "teamName": "Baltimore Ravens",
+    "league": "NFL",
+    "school": "georgia",
+    "years": 8,
+    "draft": "2018 R1",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 0,
+    "featured": true,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {},
+    "weeks": {
+      "1": {
+        "result": "W 41-23 at IND",
+        "def": "11 tackles, 1 INT, 2 PD",
+        "tackles": 11,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872659"
+      },
+      "2": {
+        "result": "L 17-24 vs NO",
+        "def": "8 tackles",
+        "tackles": 8,
+        "snaps": 68,
+        "note": ""
+      },
+      "3": {
+        "result": "W 34-31 at DAL",
+        "def": "1 sack",
+        "snaps": 1
+      },
+      "4": {
+        "result": "W 24-18 vs TEN",
+        "def": "6 tackles",
+        "tackles": 6,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872973"
+      },
+      "5": {
+        "result": "W 30-23 at ATL",
+        "def": "8 tackles",
+        "tackles": 8,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401872993"
+      },
+      "6": {
+        "result": "L 10-13 at CLE",
+        "def": "5 tackles, 1 sack",
+        "tackles": 5,
+        "sacks": 1,
+        "snaps": 1,
+        "event": "401872997"
+      },
+      "7": {
+        "result": "L 13-35 vs CIN",
+        "def": "8 tackles",
+        "tackles": 8,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873012"
+      },
+      "8": {
+        "result": "L 10-36 at BUF",
+        "def": "11 tackles, 2 PD",
+        "tackles": 11,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873026"
+      },
+      "9": {
+        "result": "L 10-33 vs JAX",
+        "def": "8 tackles",
+        "snaps": 1
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "barkley",
+    "name": "Saquon Barkley",
+    "pos": "RB",
+    "team": "PHI",
+    "teamName": "Philadelphia Eagles",
+    "league": "NFL",
+    "school": "pennstate",
+    "years": 8,
+    "draft": "2018 · R1",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 26,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "Lion pipeline.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 92,
+      "rushTD": 1,
+      "rec": 2,
+      "recYds": 12,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 12.4,
+      "proj": 17,
+      "adp": "RB",
+      "grade": "A"
+    },
+    "weeks": {
+      "1": {
+        "result": "W 24-22 vs WSH",
+        "rush": "15 att, 83 yds",
+        "recLine": "2 tgt, 1 rec, -3 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 9,
+        "event": "401872929"
+      },
+      "2": {
+        "result": "W 24-20 at TEN",
+        "rush": "4 att, 9 yds",
+        "recLine": "2 tgt, 1 rec, 11 yds, 0 TD",
+        "tgt": 2,
+        "rec": 1,
+        "recYds": 11,
+        "recTD": 0,
+        "snaps": 12,
+        "ppr": 3,
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "L 20-24 vs LAR",
+        "rush": "2 att, 8 yds",
+        "recLine": "1 tgt, 1 rec, 2 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 2,
+        "event": "401872970"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "L 21-38 vs DAL",
+        "rush": "7 att, 62 yds, 1 TD",
+        "recLine": "2 tgt, 2 rec, 9 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 15.1,
+        "event": "401873009"
+      },
+      "8": {
+        "result": "L 10-27 at WSH",
+        "rush": "13 att, 30 yds, 1 TD",
+        "recLine": "1 tgt, 1 rec, 24 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 12.4,
+        "event": "401873035"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "sjones",
+    "name": "Steven Jones",
+    "pos": "OL",
+    "team": "PIT",
+    "teamName": "Pittsburgh Steelers",
+    "league": "NFL",
+    "school": "oregon",
+    "years": null,
+    "draft": "—",
+    "yearsAtSchool": "2018-23",
+    "status": "Practice squad",
+    "jersey": 79,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "practice",
+    "statusLabel": "Practice squad",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {},
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "pass": "-",
+        "rush": "-",
+        "recLine": "-",
+        "note": "",
+        "olLine": "0 snaps, - pen"
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "bass",
+    "name": "T.J. Bass",
+    "pos": "OL",
+    "team": "DAL",
+    "teamName": "Dallas Cowboys",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 4,
+    "draft": "2023 · UDFA",
+    "yearsAtSchool": "2018–2022",
+    "status": "Rotation",
+    "jersey": 66,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Undrafted success story. Versatile interior/tackle depth who has carved out a real NFL role in Dallas.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 0,
+      "proj": 0,
+      "adp": "—",
+      "grade": "—"
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "pass": "-",
+        "rush": "-",
+        "recLine": "-",
+        "note": "",
+        "olLine": "0 snaps, - pen"
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "taimani",
+    "name": "Taki Taimani",
+    "pos": "DL",
+    "team": "MIN",
+    "teamName": "Minnesota Vikings",
+    "league": "NFL",
+    "school": "oregon",
+    "years": null,
+    "draft": "—",
+    "yearsAtSchool": "2022-23",
+    "status": "Reserve/Injured",
+    "jersey": 94,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "ir",
+    "statusLabel": "Reserve/Injured",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {},
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "ferguson",
+    "name": "Terrance Ferguson",
+    "pos": "TE",
+    "team": "LAR",
+    "teamName": "Los Angeles Rams",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 2,
+    "draft": "2025 · R2 #46",
+    "yearsAtSchool": "2021–2024",
+    "status": "Rotation",
+    "jersey": 18,
+    "featured": false,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Athletic mismatch tight end drafted to grow in Sean McVay's offense. Year-two leap candidate.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 1,
+      "recYds": 16,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 1.9,
+      "proj": 4.1,
+      "adp": "Waiver",
+      "grade": "Sit"
+    },
+    "weeks": {
+      "1": {
+        "result": "L 7-27 vs SF",
+        "recLine": "1 tgt, 0 rec, 0 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 0,
+        "event": "401872657"
+      },
+      "2": {
+        "result": "W 28-6 vs NYG",
+        "recLine": "9 tgt, 6 rec, 54 yds, 1 TD",
+        "tgt": 9,
+        "rec": 6,
+        "recYds": 54,
+        "recTD": 1,
+        "snaps": 1,
+        "ppr": 17.4,
+        "note": ""
+      },
+      "3": {
+        "result": "L 26-30 at DEN",
+        "recLine": "1 rec, 9 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 1.9
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "mclaurin",
+    "name": "Terry McLaurin",
+    "pos": "WR",
+    "team": "WAS",
+    "teamName": "Washington Commanders",
+    "league": "NFL",
+    "school": "ohiostate",
+    "years": 8,
+    "draft": "2019 R3",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 17,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 3.7,
+      "proj": 12
+    },
+    "weeks": {
+      "1": {
+        "result": "L 22-24 at PHI",
+        "recLine": "4 tgt, 2 rec, 14 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 3.4,
+        "event": "401872929"
+      },
+      "2": {
+        "result": "L 20-37 at DAL",
+        "recLine": "9 tgt, 2 rec, 50 yds, 0 TD",
+        "tgt": 9,
+        "rec": 2,
+        "recYds": 50,
+        "recTD": 0,
+        "snaps": 1,
+        "ppr": 7,
+        "note": ""
+      },
+      "3": {
+        "result": "W 33-31 vs SEA",
+        "recLine": "6 rec, 77 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 19.7
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "T 27-27 vs NYG",
+        "recLine": "4 tgt, 4 rec, 62 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 10.2,
+        "event": "401872988"
+      },
+      "6": {
+        "result": "L 17-23 at SF",
+        "recLine": "1 tgt, 1 rec, 27 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 3.7,
+        "event": "401873008"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "tez",
+    "name": "Tez Johnson",
+    "pos": "WR",
+    "team": "TB",
+    "teamName": "Tampa Bay Buccaneers",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 2,
+    "draft": "2025 · UDFA / mid",
+    "yearsAtSchool": "2023–2024",
+    "status": "Rotation",
+    "jersey": 15,
+    "featured": false,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Shifty slot and return option. Flash plays and a highlight-reel celebration style — the kind of Duck who shows up on every Sunday slate even when the box score is modest.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 2,
+      "recYds": 18,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 0,
+      "proj": 5.2,
+      "adp": "Waiver",
+      "grade": "Sit"
+    },
+    "weeks": {
+      "1": {
+        "result": "L 27-33 at CIN",
+        "rush": "1 att, -4 yds",
+        "recLine": "1 tgt, 0 rec, 0 yds, 0 TD",
+        "snaps": 1,
+        "ppr": -0.4,
+        "event": "401872925"
+      },
+      "2": {
+        "result": "L 19-23 vs CLE",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "L 14-17 vs GB",
+        "rush": "1 att, 10 yds",
+        "recLine": "2 tgt, 2 rec, 17 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 4.7,
+        "event": "401872968"
+      },
+      "5": {
+        "result": "W 24-16 at DAL",
+        "recLine": "1 tgt, 1 rec, 64 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 7.4,
+        "event": "401872980"
+      },
+      "6": {
+        "result": "L 19-26 vs PIT",
+        "recLine": "3 tgt, 2 rec, 7 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 2.7,
+        "event": "401873002"
+      },
+      "7": {
+        "result": "W 43-13 at CAR",
+        "rush": "1 att, 14 yds",
+        "recLine": "2 tgt, 2 rec, 33 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 12.7,
+        "event": "401873018"
+      },
+      "8": {
+        "result": "W 16-0 vs ATL",
+        "ret": "2 PR, 8 yds",
+        "snaps": 1,
+        "ppr": 0,
+        "event": "401873025"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "henderson",
+    "name": "TreVeyon Henderson",
+    "pos": "RB",
+    "team": "NE",
+    "teamName": "New England Patriots",
+    "league": "NFL",
+    "school": "ohiostate",
+    "years": 2,
+    "draft": "2025",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 32,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 4.3,
+      "proj": 11
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "W 20-3 vs PIT",
+        "rush": "16 att, 76 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 13.6,
+        "note": ""
+      },
+      "3": {
+        "result": "L 6-35 at JAX",
+        "rush": "8 att, 23 yds",
+        "recLine": "1 rec, 6 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 3.9
+      },
+      "4": {
+        "result": "W 29-26 at BUF",
+        "rush": "14 att, 42 yds",
+        "recLine": "2 tgt, 0 rec, 0 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 4.2,
+        "event": "401872971"
+      },
+      "5": {
+        "result": "W 45-17 vs LV",
+        "rush": "4 att, 22 yds",
+        "recLine": "1 tgt, 1 rec, 16 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 4.8,
+        "event": "401872986"
+      },
+      "6": {
+        "result": "W 26-19 vs NYJ",
+        "rush": "7 att, 31 yds",
+        "recLine": "1 tgt, 1 rec, 9 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 5,
+        "event": "401873001"
+      },
+      "7": {
+        "result": "L 24-30 at CHI",
+        "rush": "3 att, 9 yds",
+        "recLine": "2 tgt, 2 rec, 14 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 4.3,
+        "event": "401873010"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "dye",
+    "name": "Troy Dye",
+    "pos": "LB",
+    "team": "LAC",
+    "teamName": "Los Angeles Chargers",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 7,
+    "draft": "2020 · R4",
+    "yearsAtSchool": "2016–2019",
+    "status": "Starter",
+    "jersey": 43,
+    "featured": false,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Tackling machine from the Herbert-era defense. Special-teams ace who has grown into a regular defensive role.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 8,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 9,
+      "proj": 7.5,
+      "adp": "IDP LB",
+      "grade": "Start"
+    },
+    "weeks": {
+      "1": {
+        "result": "L 14-26 vs ARI",
+        "def": "5 tackles, 0.5 sack",
+        "tackles": 5,
+        "sacks": 0.5,
+        "snaps": 1,
+        "event": "401872926"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "L 23-30 at SEA",
+        "def": "3 tackles, 1 sack, 1 TFL",
+        "tackles": 3,
+        "sacks": 1,
+        "snaps": 1,
+        "event": "401872977"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "L 6-22 at KC",
+        "def": "4 tackles",
+        "tackles": 4,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873006"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "L 9-24 at LAR",
+        "def": "2 tackles",
+        "tackles": 2,
+        "sacks": 0,
+        "snaps": 1,
+        "event": "401873032"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "franklin",
+    "name": "Troy Franklin",
+    "pos": "WR",
+    "team": "DEN",
+    "teamName": "Denver Broncos",
+    "league": "NFL",
+    "school": "oregon",
+    "years": 3,
+    "draft": "2024 · R4 #102",
+    "yearsAtSchool": "2021–2023",
+    "status": "Rotation",
+    "jersey": 11,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "53-man",
+    "bio": "Deep threat who stretched the field for Nix in Eugene and is still hunting a consistent target share in Denver. Big-play profile, week-to-week volatility.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 2,
+      "recYds": 21,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 6.1,
+      "proj": 8.6,
+      "adp": "WR5/flex",
+      "grade": "C"
+    },
+    "weeks": {
+      "1": {
+        "result": "L 10-31 at KC",
+        "rush": "1 att, 5 yds",
+        "recLine": "1 tgt, 0 rec, 0 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 0.5,
+        "event": "401872931"
+      },
+      "2": {
+        "result": "W 20-13 vs JAX",
+        "recLine": "2 tgt, 1 rec, 27 yds, 0 TD",
+        "tgt": 2,
+        "rec": 1,
+        "recYds": 27,
+        "recTD": 0,
+        "snaps": 1,
+        "ppr": 3.7,
+        "note": ""
+      },
+      "3": {
+        "result": "W 30-26 vs LAR",
+        "recLine": "1 rec, 21 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 3.1
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "W 23-17 at LAC",
+        "recLine": "2 tgt, 2 rec, 16 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 3.6,
+        "event": "401872989"
+      },
+      "6": {
+        "result": "W 17-14 vs SEA",
+        "recLine": "1 tgt, 1 rec, 2 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 1.2,
+        "event": "401872995"
+      },
+      "7": {
+        "result": "W 30-16 at ARI",
+        "recLine": "2 tgt, 0 rec, 0 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 0,
+        "event": "401873019"
+      },
+      "8": {
+        "result": "W 28-24 vs KC",
+        "recLine": "2 tgt, 1 rec, 3 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 1.3,
+        "event": "401873033"
+      },
+      "9": {
+        "result": "W 26-21 at CAR",
+        "recLine": "3 rec, 31 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 6.1
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "warren",
+    "name": "Tyler Warren",
+    "pos": "TE",
+    "team": "IND",
+    "teamName": "Indianapolis Colts",
+    "league": "NFL",
+    "school": "pennstate",
+    "years": 2,
+    "draft": "2025 R1",
+    "yearsAtSchool": "",
+    "status": "Starter",
+    "jersey": 85,
+    "featured": true,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Starter",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 2.4,
+      "proj": 11.5
+    },
+    "weeks": {
+      "1": {
+        "result": "L 23-41 vs BAL",
+        "recLine": "5 tgt, 3 rec, 13 yds, 1 TD",
+        "snaps": 1,
+        "ppr": 10.3,
+        "event": "401872659"
+      },
+      "2": {
+        "result": "L 30-33 OT at KC",
+        "recLine": "6 tgt, 6 rec, 21 yds, 1 TD",
+        "tgt": 6,
+        "rec": 6,
+        "recYds": 21,
+        "recTD": 1,
+        "snaps": 58,
+        "ppr": 14.1,
+        "note": ""
+      },
+      "3": {
+        "result": "W 19-17 vs HOU",
+        "rush": "1 att, 2 yds",
+        "recLine": "9 rec, 55 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 14.7
+      },
+      "4": {
+        "result": "W 30-13 at WSH",
+        "recLine": "5 tgt, 5 rec, 41 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 9.1,
+        "event": "401872965"
+      },
+      "5": {
+        "result": "L 22-34 at PIT",
+        "rush": "1 att, 1 yds, 1 TD",
+        "recLine": "9 tgt, 7 rec, 83 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 21.4,
+        "event": "401872985"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "L 7-42 at JAX",
+        "recLine": "10 tgt, 4 rec, 18 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 5.8,
+        "event": "401873028"
+      },
+      "9": {
+        "result": "L 23-27 vs DAL",
+        "recLine": "4 rec, 44 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 8.4
+      },
+      "10": {
+        "result": "W 24-22 vs MIA",
+        "rush": "1 att, 3 yds",
+        "recLine": "3 tgt, 2 rec, 1 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 2.4,
+        "event": "401873059"
+      }
+    }
+  },
+  {
+    "id": "adams",
+    "name": "Vernon Adams Jr.",
+    "pos": "QB",
+    "team": "BC",
+    "teamName": "BC Lions",
+    "league": "CFL",
+    "school": "oregon",
+    "years": 10,
+    "draft": "CFL free agent",
+    "yearsAtSchool": "2013–2015",
+    "status": "CFL",
+    "jersey": 8,
+    "featured": false,
+    "fantasyRelevant": false,
+    "roster": "cfl",
+    "statusLabel": "CFL",
+    "bio": "Oregon-to-CFL quarterback. Separate board from the NFL Sunday slate.",
+    "espnIds": [],
+    "season": {
+      "passYds": 0,
+      "passTD": 0,
+      "int": 0,
+      "rushYds": 0,
+      "rushTD": 0,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "tackles": 0,
+      "sacks": 0
+    },
+    "fantasy": {
+      "week1PPR": 0,
+      "proj": 0,
+      "adp": "CFL",
+      "grade": "—"
+    },
+    "weeks": {
+      "1": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "2": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-",
+        "note": ""
+      },
+      "3": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "4": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "5": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "6": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "7": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "8": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  },
+  {
+    "id": "zbranch",
+    "name": "Zachariah Branch",
+    "pos": "WR",
+    "team": "ATL",
+    "teamName": "Atlanta Falcons",
+    "league": "NFL",
+    "school": "georgia",
+    "years": 1,
+    "draft": "2026",
+    "yearsAtSchool": "",
+    "status": "Rotation",
+    "jersey": 17,
+    "featured": false,
+    "fantasyRelevant": true,
+    "roster": "active",
+    "statusLabel": "Rotation",
+    "bio": "",
+    "espnIds": [],
+    "season": {},
+    "fantasy": {
+      "week1PPR": 0,
+      "proj": 4.1
+    },
+    "weeks": {
+      "1": {
+        "result": "L 13-20 at PIT",
+        "ret": "1 KR, 30 yds; 3 PR, 33 yds",
+        "snaps": 1,
+        "ppr": 0,
+        "event": "401872658"
+      },
+      "2": {
+        "result": "L 3-34 vs CAR",
+        "recLine": "2 tgt, 2 rec, 14 yds, 0 TD",
+        "tgt": 2,
+        "rec": 2,
+        "recYds": 14,
+        "recTD": 0,
+        "st": "7 yd PR",
+        "snaps": 1,
+        "ppr": 3.4,
+        "note": ""
+      },
+      "3": {
+        "result": "W 35-14 at GB",
+        "recLine": "1 rec, 7 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 1.7
+      },
+      "4": {
+        "result": "W 45-24 at NO",
+        "recLine": "2 tgt, 2 rec, 10 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 3,
+        "event": "401872979"
+      },
+      "5": {
+        "result": "L 23-30 vs BAL",
+        "recLine": "2 tgt, 2 rec, 15 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 3.5,
+        "event": "401872993"
+      },
+      "6": {
+        "result": "L 23-31 vs CHI",
+        "recLine": "2 tgt, 2 rec, 9 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 2.9,
+        "event": "401872999"
+      },
+      "7": {
+        "result": "W 29-20 vs SF",
+        "rush": "1 att, 8 yds",
+        "recLine": "2 tgt, 1 rec, 9 yds, 0 TD",
+        "snaps": 1,
+        "ppr": 2.7,
+        "event": "401873017"
+      },
+      "8": {
+        "result": "L 0-16 at TB",
+        "ret": "3 KR, 69 yds",
+        "def": "1 tackle",
+        "tackles": 1,
+        "sacks": 0,
+        "snaps": 1,
+        "ppr": 0,
+        "event": "401873025"
+      },
+      "9": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      },
+      "10": {
+        "result": "-",
+        "snaps": 0,
+        "ppr": "-"
+      }
+    }
+  }
+]

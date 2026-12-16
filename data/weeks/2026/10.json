@@ -1,0 +1,557 @@
+{
+  "week": 10,
+  "season": 2026,
+  "lastUpdated": "November 15, 2026",
+  "status": "provisional",
+  "source": "espn-hand-stamp",
+  "players": {
+    "herbert": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "nix": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "mariota": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "irving": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "james": {
+      "result": "W 46-40 at DAL",
+      "ret": "5 KR, 101 yds",
+      "snaps": 1,
+      "ppr": 0,
+      "espnId": "4685397",
+      "event": "401873063"
+    },
+    "franklin": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "tez": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "benson": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "sadiq": {
+      "result": "L 12-31 vs BUF",
+      "recLine": "2 tgt, 1 rec, 3 yds, 0 TD",
+      "snaps": 1,
+      "ppr": 1.3,
+      "espnId": "5083315",
+      "event": "401873054"
+    },
+    "juwan": {
+      "result": "L 17-20 vs CAR",
+      "recLine": "3 tgt, 2 rec, 28 yds, 0 TD",
+      "snaps": 1,
+      "ppr": 4.8,
+      "espnId": "3929645",
+      "event": "401873055"
+    },
+    "ferguson": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "mundt": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "sewell": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "jpj": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "bass": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "forsyth": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "conerly": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "pregnon": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "cornelius": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "harkey": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "buckner": {
+      "result": "W 46-40 at DAL",
+      "def": "3 tackles",
+      "tackles": 3,
+      "sacks": 0,
+      "snaps": 1,
+      "espnId": "2971282",
+      "event": "401873063"
+    },
+    "armstead": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "thibodeaux": {
+      "result": "L 21-24 vs WSH",
+      "def": "8 tackles",
+      "tackles": 8,
+      "sacks": 0,
+      "snaps": 1,
+      "espnId": "4426326",
+      "event": "401873052"
+    },
+    "harmon": {
+      "result": "L 18-38 at CIN",
+      "def": "1 tackle",
+      "tackles": 1,
+      "sacks": 0,
+      "snaps": 1,
+      "espnId": "4682980",
+      "event": "401873064"
+    },
+    "dorlus": {
+      "result": "L 13-35 vs KC",
+      "def": "2 tackles, 0.5 sack",
+      "tackles": 2,
+      "sacks": 0.5,
+      "snaps": 1,
+      "espnId": "4427090",
+      "event": "401873058"
+    },
+    "caldwell": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "burch": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "dye": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "bassa": {
+      "result": "W 35-13 at ATL",
+      "def": "2 tackles",
+      "tackles": 2,
+      "sacks": 0,
+      "snaps": 1,
+      "espnId": "4602389",
+      "event": "401873058"
+    },
+    "boettcher": {
+      "result": "W 24-22 vs MIA",
+      "def": "7 tackles",
+      "tackles": 7,
+      "sacks": 0,
+      "snaps": 1,
+      "espnId": "5088571",
+      "event": "401873059"
+    },
+    "gonzalez": {
+      "result": "L 10-35 at DET",
+      "def": "3 tackles, 1 INT, 1 PD",
+      "tackles": 3,
+      "sacks": 0,
+      "snaps": 1,
+      "espnId": "4686772",
+      "event": "401873053"
+    },
+    "holland": {
+      "result": "L 21-24 vs WSH",
+      "def": "3 tackles, 1 INT, 1 PD",
+      "tackles": 3,
+      "sacks": 0,
+      "snaps": 1,
+      "espnId": "4373809",
+      "event": "401873052"
+    },
+    "lenoir": {
+      "result": "W 46-40 at DAL",
+      "def": "5 tackles, 4 PD",
+      "tackles": 5,
+      "sacks": 0,
+      "snaps": 1,
+      "espnId": "4242488",
+      "event": "401873063"
+    },
+    "thieneman": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "canady": {
+      "result": "W 35-13 at ATL",
+      "def": "3 tackles, 1 PD",
+      "tackles": 3,
+      "sacks": 0,
+      "snaps": 1,
+      "espnId": "4710706",
+      "event": "401873058"
+    },
+    "adams": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "addison": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "hurts": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "henry": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "waddle": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "bowers": {
+      "result": "L 13-21 vs SEA",
+      "recLine": "2 tgt, 2 rec, 18 yds, 0 TD",
+      "snaps": 1,
+      "ppr": 3.8,
+      "espnId": "4432665",
+      "event": "401873062"
+    },
+    "milton": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "evanwilliams": {
+      "result": "L 10-30 vs MIN",
+      "def": "8 tackles, 1 PD",
+      "tackles": 8,
+      "sacks": 0,
+      "snaps": 1,
+      "espnId": "4428863",
+      "event": "401873060"
+    },
+    "jamalhill": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "reed": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "brown": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "pherbert": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "sjones": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "muhammad": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "throckmorton": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "whittington": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "basso": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "gabriel": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "taimani": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "riley": {
+      "result": "L 10-30 vs MIN",
+      "def": "1 tackle",
+      "tackles": 1,
+      "sacks": 0,
+      "snaps": 1,
+      "espnId": "4240677",
+      "event": "401873060"
+    },
+    "noahsewell": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "world": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "mhj": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "egbuka": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "parsons": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "barkley": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "young": {
+      "result": "W 20-17 at NO",
+      "pass": "17/30, 200 yds, 0 TD, 0 INT",
+      "rush": "1 att, 1 yds",
+      "snaps": 1,
+      "ppr": 8.1,
+      "espnId": "4685720",
+      "event": "401873055"
+    },
+    "gibbs": {
+      "result": "W 35-10 vs NE",
+      "rush": "22 att, 153 yds, 2 TD",
+      "recLine": "8 tgt, 7 rec, 99 yds, 0 TD",
+      "snaps": 1,
+      "ppr": 44.2,
+      "espnId": "4429795",
+      "event": "401873053"
+    },
+    "dsmith": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "jwilliams": {
+      "result": "W 35-10 vs NE",
+      "recLine": "7 tgt, 4 rec, 50 yds, 0 TD",
+      "snaps": 1,
+      "ppr": 9,
+      "espnId": "4426388",
+      "event": "401873053"
+    },
+    "stroud": {
+      "result": "L 24-27 at CLE",
+      "pass": "20/38, 211 yds, 3 TD, 1 INT",
+      "rush": "3 att, 20 yds",
+      "snaps": 1,
+      "ppr": 20.4,
+      "espnId": "4432577",
+      "event": "401873056"
+    },
+    "olave": {
+      "result": "L 17-20 vs CAR",
+      "recLine": "4 tgt, 3 rec, 30 yds, 0 TD",
+      "snaps": 1,
+      "ppr": 6,
+      "espnId": "4361370",
+      "event": "401873055"
+    },
+    "gwilson": {
+      "result": "L 12-31 vs BUF",
+      "recLine": "14 tgt, 7 rec, 106 yds, 0 TD",
+      "snaps": 1,
+      "ppr": 17.6,
+      "espnId": "4569618",
+      "event": "401873054"
+    },
+    "jsn": {
+      "result": "W 21-13 at LV",
+      "recLine": "10 tgt, 8 rec, 171 yds, 1 TD",
+      "snaps": 1,
+      "ppr": 31.1,
+      "espnId": "4430878",
+      "event": "401873062"
+    },
+    "mclaurin": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "judkins": {
+      "result": "W 27-24 vs HOU",
+      "rush": "10 att, 38 yds, 1 TD",
+      "recLine": "5 tgt, 3 rec, 33 yds, 0 TD",
+      "snaps": 1,
+      "ppr": 16.1,
+      "espnId": "4685702",
+      "event": "401873056"
+    },
+    "henderson": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "stafford": {
+      "result": "W 34-6 at ARI",
+      "pass": "18/26, 249 yds, 3 TD, 1 INT",
+      "rush": "2 att, -2 yds",
+      "snaps": 1,
+      "ppr": 19.8,
+      "espnId": "12483",
+      "event": "401873061"
+    },
+    "jcook": {
+      "result": "W 31-12 at NYJ",
+      "rush": "18 att, 157 yds, 1 TD",
+      "recLine": "1 tgt, 0 rec, 0 yds, 0 TD",
+      "snaps": 1,
+      "ppr": 21.7,
+      "espnId": "4379399",
+      "event": "401873054"
+    },
+    "swift": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "mcconkey": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "zbranch": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "pickens": {
+      "result": "L 40-46 vs SF",
+      "recLine": "18 tgt, 11 rec, 145 yds, 3 TD",
+      "snaps": 1,
+      "ppr": 43.5,
+      "espnId": "4426354",
+      "event": "401873063"
+    },
+    "roquan": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "allar": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "kallen": {
+      "result": "L 22-24 at IND",
+      "rush": "1 att, 0 yds",
+      "recLine": "1 tgt, 1 rec, -4 yds, 0 TD",
+      "snaps": 1,
+      "ppr": 0.6,
+      "espnId": "4685246",
+      "event": "401873059"
+    },
+    "freiermuth": {
+      "result": "L 18-38 at CIN",
+      "recLine": "3 tgt, 2 rec, 35 yds, 1 TD",
+      "snaps": 1,
+      "ppr": 11.5,
+      "espnId": "4361411",
+      "event": "401873064"
+    },
+    "singleton": {
+      "result": "-",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "warren": {
+      "result": "W 24-22 vs MIA",
+      "rush": "1 att, 3 yds",
+      "recLine": "3 tgt, 2 rec, 1 yds, 0 TD",
+      "snaps": 1,
+      "ppr": 2.4,
+      "espnId": "4431459",
+      "event": "401873059"
+    },
+    "acarter": {
+      "result": "L 21-24 vs WSH",
+      "def": "3 tackles, 1 TFL",
+      "tackles": 3,
+      "sacks": 0,
+      "snaps": 1,
+      "espnId": "4725996",
+      "event": "401873052"
+    },
+    "jbrisker": {
+      "result": "L 18-38 at CIN",
+      "def": "10 tackles",
+      "tackles": 10,
+      "sacks": 0,
+      "snaps": 1,
+      "espnId": "4570044",
+      "event": "401873064"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "alums-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "The Alums — whose alumni won Sunday?",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "check-data": "node scripts/check-data.mjs",
+    "extract": "node scripts/extract-legacy.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "next": "^15.5.31",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.7",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^15.5.31",
+    "sharp": "^0.35.6",
+    "typescript": "^6.0.3"
+  }
+}

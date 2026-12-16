@@ -1,0 +1,121 @@
+import { dash, hasSnap, isDef, isOl, pprValue } from "./scoring";
+import type { Player, WeekBox } from "./types";
+
+export function teamScore(box: WeekBox | undefined): string {
+  if (box?.teamScore) return box.teamScore;
+  const m = String(box?.result || "").match(/[WL]\s+\d+[–\-]\d+/);
+  return m ? m[0] : "—";
+}
+
+export function statLine(player: Player, box: WeekBox | undefined): string {
+  if (!hasSnap(box)) return "—";
+  if (isOl(player.pos)) return box?.olLine || "—";
+  if (player.pos === "QB") return box?.pass && box.pass !== "-" ? box.pass : "—";
+  if (player.pos === "RB") {
+    const rush = box?.rush && box.rush !== "-" ? box.rush : "";
+    const rec = box?.recLine && box.recLine !== "-" ? box.recLine : "";
+    return [rush, rec].filter(Boolean).join(" | ") || "—";
+  }
+  if (player.pos === "WR" || player.pos === "TE") {
+    return box?.recLine && box.recLine !== "-" ? box.recLine : "—";
+  }
+  if (player.pos === "K") return box?.kick && box.kick !== "-" ? box.kick : "—";
+  if (isDef(player.pos)) {
+    const def = box?.def && box.def !== "-" ? box.def : "";
+    const st = box?.st ? `ST ${box.st}` : "";
+    return [def, st].filter(Boolean).join(" | ") || "—";
+  }
+  return box?.note || "—";
+}
+
+export function pprCell(player: Player, box: WeekBox | undefined): string {
+  if (isDef(player.pos) || !player.fantasyRelevant) {
+    return `${teamScore(box)}*`;
+  }
+  if (box?.ppr != null && box.ppr !== "") return String(box.ppr);
+  return "—";
+}
+
+export function tickerLine(player: Player, box: WeekBox | undefined): string {
+  const tag = `${player.name} · ${player.pos} ${player.team}`;
+  if ((player.league || "NFL") === "CFL") {
+    return `${tag} · CFL · ${box?.result || box?.note || "—"}`;
+  }
+  if (player.pos === "QB") return `${tag} · ${box?.pass || "—"} · ${pprValue(box)} PPR`;
+  if (player.pos === "RB") {
+    const rush = box?.rush && box.rush !== "—" ? box.rush : box?.note || "—";
+    return `${tag} · ${rush} · ${pprValue(box)} PPR`;
+  }
+  if (player.pos === "WR" || player.pos === "TE") {
+    return `${tag} · ${box?.recLine || box?.note || "—"} · ${pprValue(box)} PPR`;
+  }
+  if (player.pos === "K") return `${tag} · ${box?.kick || box?.note || "—"} · ${pprValue(box)} PPR`;
+  if (isDef(player.pos)) {
+    const def = box?.def || box?.note || "—";
+    const st = box?.st ? ` · ST ${box.st}` : "";
+    return `${tag} · ${def}${st} · team ${teamScore(box)}*`;
+  }
+  return `${tag} · ${box?.note || box?.result || "—"}`;
+}
+
+export function parseBox(box: WeekBox | undefined, pos: string) {
+  const pass = String(box?.pass || "");
+  const cmpm = pass.match(/(\d+)\s*\/\s*(\d+)/);
+  const yds = pass.match(/(\d+)\s*yds/i);
+  const td = pass.match(/(\d+)\s*TD/i);
+  const ints = pass.match(/(\d+)\s*INT/i);
+  const rush = String(box?.rush || "");
+  const ratt = rush.match(/(\d+)\s*att/i);
+  const ryds = rush.match(/(\d+)\s*yds/i);
+  const rtd = rush.match(/(\d+)\s*TD/i);
+  const recLine = String(box?.recLine || "");
+  const recm = recLine.match(/(\d+)\s*rec/i);
+  const passer = pos === "QB";
+  return {
+    cmp: passer && cmpm ? cmpm[1] : "—",
+    att: passer && cmpm ? cmpm[2] : "—",
+    pyds: passer ? (yds ? yds[1] : "—") : "—",
+    ptd: passer ? (td ? td[1] : "—") : "—",
+    pint: passer ? (ints ? ints[1] : "—") : "—",
+    ratt: ratt ? ratt[1] : "—",
+    ryds: ryds ? ryds[1] : "—",
+    rtd: rtd ? rtd[1] : box?.rushTD != null ? String(box.rushTD) : "—",
+    rec: recm ? recm[1] : box?.rec != null ? String(box.rec) : "—",
+    recy: box?.recYds != null ? String(box.recYds) : "—",
+    rectd: box?.recTD != null ? String(box.recTD) : "—",
+    tack: box?.tackles != null ? String(box.tackles) : "—",
+    sack: box?.sacks != null ? String(box.sacks) : "—",
+  };
+}
+
+export function pct(a: string, b: string): string {
+  const x = Number(a);
+  const y = Number(b);
+  if (!y || Number.isNaN(x) || Number.isNaN(y)) return "—";
+  return ((x / y) * 100).toFixed(1);
+}
+
+export function avg(yds: string, att: string): string {
+  const x = Number(yds);
+  const y = Number(att);
+  if (!y || Number.isNaN(x) || Number.isNaN(y)) return "—";
+  return (x / y).toFixed(1);
+}
+
+export function newsHref(item: { href?: string; title: string }): string {
+  return item.href || `https://www.espn.com/search/_/q/${encodeURIComponent(item.title)}`;
+}
+
+export function roleLabel(player: Player): string {
+  if (player.roster === "practice") return "Practice squad";
+  if (player.roster === "ir") return "IR";
+  if (player.roster === "pup") return "PUP";
+  const s = String(player.status || player.statusLabel || "").toLowerCase();
+  if (/start/.test(s)) return "Starter";
+  if (/practice/.test(s)) return "Practice squad";
+  if (/backup|depth|rookie|limited/.test(s)) return "Rotation";
+  if (/rotation/.test(s)) return "Rotation";
+  return player.roster === "active" ? "Rotation" : player.statusLabel || player.status || "Rotation";
+}
+
+export { dash };
