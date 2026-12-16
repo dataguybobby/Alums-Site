@@ -142,7 +142,7 @@ footer {
   gap: 40px;
   padding: 10px 0;
   white-space: nowrap;
-  animation: tick 130s linear infinite;
+  animation: tick 260s linear infinite;
   width: max-content;
 }
 .ticker:hover .ticker-track {
