@@ -13,6 +13,7 @@ const config = [
       ".next/**",
       "node_modules/**",
       "scripts/extract-legacy.mjs",
+      "scripts/snapshot-week.mjs",
       "js/**",
       "worker/**",
       "next-env.d.ts",

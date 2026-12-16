@@ -22,11 +22,11 @@ npm run check-data
 npm run build
 ```
 
-No environment variables are required. Box scores come from ESPN's public site API (`site.api.espn.com`). Do not add API keys.
+No environment variables are required. Do not add API keys.
 
 ## How data updates
 
-Hand-stamped weeks live in `data/weeks/2026/NN.json` (weeks 1–10 today). Player bios, desks, news, prospects, and shop copy live as JSON next to them (`data/players.json`, `data/desks.json`, `data/news.json`, `data/season.json`).
+Completed weeks are **files in git**, not a live ESPN call. Player bios, desks, news, prospects, and shop copy live in `data/*.json`. Roster rows include nflverse `gsisId` and `espnIds`.
 
 `data/season.json` holds `defaultWeek` as a fallback. On the live site the default week is **not hardcoded in the templates**. It comes from:
 
@@ -38,15 +38,17 @@ Headings such as "Week N board" and "N Weeks in the book" are derived from that 
 
 The five desks share one dynamic route (`app/[desk]/…`). Player pages work for every school at `/{desk}/player/{id}/`.
 
-### ESPN refresh (no secrets)
+### Snapshots (nflverse, then ESPN)
 
-- Server pages fetch `https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard` and per-game summaries, then match names / ESPN athlete ids from the roster.
-- Static week files win when they have a real line. ESPN **fills gaps** (empty stubs, pending Monday-night games, and weeks after the last stamp).
-- ISR: pages revalidate about every hour (`revalidate = 3600`). ESPN fetches use `next.revalidate` (5 minutes for the current week, 24 hours for finished weeks) and the cache tag `espn`.
-- Vercel Cron (`vercel.json`): `0 11 * * 1,2,5` (04:00 Pacific Fri/Mon/Tue) hits `/api/cron/refresh/`, which revalidates the `espn` tag and the desk routes.
-- Manual check: `GET /api/health/` (includes the ESPN status code) and `GET /api/week/14/`. Trailing slashes match the App Router config.
+- Primary source for a finished week: nflverse [stats_player](https://github.com/nflverse/nflverse-data/releases/tag/stats_player) weekly CSV (`stats_player_week_2026.csv.gz`), plus schedules and snap counts. Open license, no key.
+- `npm run snapshot -- --week N` writes `data/weeks/2026/NN.json` (`status`, `source`, `pulledAt`). `--latest` stamps the last week nflverse has.
+- If nflverse has no rows for that week yet, the script falls back to `site.api.espn.com`.
+- GitHub Action (Tue/Fri 08:00 Pacific) runs `--latest` and opens or updates a `data/snapshots` PR. Merge it; the merge is what Vercel deploys. `GITHUB_TOKEN` only. No Vercel Blob, no extra env vars.
+- **At request time:** committed JSON first. ESPN is fetched only for the current or in-progress week (same ISR / Data Cache as before: `revalidate = 3600` on pages, 5 minutes for the live scoreboard, 24 hours for finished ESPN pulls, cache tag `espn`). Past weeks never hit ESPN.
+- Vercel Cron (`vercel.json`) still revalidates the live ESPN tag for the in-progress week.
+- Manual check: `GET /api/health/` and `GET /api/week/14/` (`source` should be `nflverse` for a snapshotted week).
 
-If you stamp a new week by hand, add `data/weeks/2026/11.json` (copy an existing file), bump `defaultWeek` in `data/season.json` if you want a fallback, and open a PR. You do not have to stamp weeks for the board to move — the cron + ESPN fill will.
+See `data/README.md` for the file map.
 
 ## Deploy on Vercel (Bobby)
 

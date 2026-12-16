@@ -1,0 +1,789 @@
+{
+  "week": 11,
+  "season": 2026,
+  "lastUpdated": "2026-12-16",
+  "pulledAt": "2026-12-16T15:20:51.591Z",
+  "status": "final",
+  "source": "nflverse",
+  "players": {
+    "acarter": {
+      "result": "W 23-18 vs JAX",
+      "snaps": 55,
+      "ppr": 0,
+      "event": "401873069",
+      "espnId": "4725996",
+      "def": "4 tackles, 2 sack, 2 TFL",
+      "tackles": 4,
+      "sacks": 2,
+      "source": "nflverse"
+    },
+    "cornelius": {
+      "result": "W 51-30 vs TEN",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873073",
+      "espnId": "4696203"
+    },
+    "forsyth": {
+      "result": "W 38-24 vs LV",
+      "snaps": 6,
+      "ppr": 0,
+      "event": "401873075",
+      "espnId": "4242503"
+    },
+    "harkey": {
+      "result": "L 24-27 vs NYJ",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873074",
+      "espnId": "5082660"
+    },
+    "armstead": {
+      "result": "L 18-23 at NYG",
+      "snaps": 46,
+      "ppr": 0,
+      "event": "401873069",
+      "espnId": "2971275",
+      "def": "2 tackles, 1 PD",
+      "tackles": 2,
+      "sacks": 0,
+      "source": "nflverse"
+    },
+    "nix": {
+      "result": "W 38-24 vs LV",
+      "snaps": 73,
+      "ppr": 11.5,
+      "event": "401873075",
+      "espnId": "4426338",
+      "pass": "19/35, 225 yds, 1 TD, 1 INT",
+      "rush": "6 att, 5 yds",
+      "source": "nflverse"
+    },
+    "dorlus": {
+      "result": "BYE",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "bowers": {
+      "result": "L 24-38 at DEN",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873075",
+      "espnId": "4432665"
+    },
+    "boettcher": {
+      "result": "L 3-26 at HOU",
+      "snaps": 54,
+      "ppr": 0,
+      "event": "401873066",
+      "espnId": "5088571",
+      "def": "6 tackles, 1 TFL",
+      "tackles": 6,
+      "sacks": 0,
+      "source": "nflverse"
+    },
+    "young": {
+      "result": "W 35-33 vs BAL",
+      "snaps": 71,
+      "ppr": 16,
+      "event": "401873068",
+      "espnId": "4685720",
+      "pass": "22/30, 254 yds, 2 TD, 1 INT",
+      "rush": "2 att, -2 yds",
+      "source": "nflverse"
+    },
+    "irving": {
+      "result": "L 21-31 at DET",
+      "snaps": 47,
+      "ppr": 19,
+      "event": "401873072",
+      "espnId": "4596448",
+      "rush": "18 att, 68 yds, 1 TD",
+      "rushTD": 1,
+      "tgt": 4,
+      "rec": 3,
+      "recYds": 32,
+      "recTD": 0,
+      "recLine": "4 tgt, 3 rec, 32 yds, 0 TD",
+      "source": "nflverse"
+    },
+    "stroud": {
+      "result": "W 26-3 vs IND",
+      "snaps": 66,
+      "ppr": 20.5,
+      "event": "401873066",
+      "espnId": "4432577",
+      "pass": "21/27, 194 yds, 3 TD, 1 INT",
+      "rush": "6 att, 27 yds",
+      "source": "nflverse"
+    },
+    "throckmorton": {
+      "result": "W 38-24 vs LV",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873075",
+      "espnId": "3915147"
+    },
+    "olave": {
+      "result": "L 13-21 at CHI",
+      "snaps": 62,
+      "ppr": 19.2,
+      "event": "401873071",
+      "espnId": "4361370",
+      "tgt": 15,
+      "rec": 9,
+      "recYds": 102,
+      "recTD": 0,
+      "recLine": "15 tgt, 9 rec, 102 yds, 0 TD",
+      "def": "1 tackles",
+      "tackles": 1,
+      "sacks": 0,
+      "source": "nflverse"
+    },
+    "gonzalez": {
+      "result": "BYE",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "swift": {
+      "result": "W 21-13 vs NO",
+      "snaps": 28,
+      "ppr": 13.9,
+      "event": "401873071",
+      "espnId": "4259545",
+      "rush": "13 att, 51 yds",
+      "tgt": 2,
+      "rec": 2,
+      "recYds": 8,
+      "recTD": 1,
+      "recLine": "2 tgt, 2 rec, 8 yds, 1 TD",
+      "source": "nflverse"
+    },
+    "buckner": {
+      "result": "W 35-10 vs MIN",
+      "snaps": 37,
+      "ppr": 0,
+      "event": "401873077",
+      "espnId": "2971282",
+      "def": "2 tackles, 0.5 sack, 1 TFL",
+      "tackles": 2,
+      "sacks": 0.5,
+      "source": "nflverse"
+    },
+    "lenoir": {
+      "result": "W 35-10 vs MIN",
+      "snaps": 54,
+      "ppr": 0,
+      "event": "401873077",
+      "espnId": "4242488",
+      "def": "3 tackles, 2 PD",
+      "tackles": 3,
+      "sacks": 0,
+      "source": "nflverse"
+    },
+    "harmon": {
+      "result": "L 16-19 at PHI",
+      "snaps": 17,
+      "ppr": 0,
+      "event": "401873076",
+      "espnId": "4682980"
+    },
+    "henry": {
+      "result": "L 33-35 at CAR",
+      "snaps": 32,
+      "ppr": 21.1,
+      "event": "401873068",
+      "espnId": "3043078",
+      "rush": "13 att, 94 yds, 1 TD",
+      "rushTD": 1,
+      "tgt": 5,
+      "rec": 4,
+      "recYds": 17,
+      "recTD": 0,
+      "recLine": "5 tgt, 4 rec, 17 yds, 0 TD",
+      "source": "nflverse"
+    },
+    "dsmith": {
+      "result": "W 19-16 vs PIT",
+      "snaps": 43,
+      "ppr": 9.1,
+      "event": "401873076",
+      "espnId": "4241478",
+      "tgt": 12,
+      "rec": 5,
+      "recYds": 41,
+      "recTD": 0,
+      "recLine": "12 tgt, 5 rec, 41 yds, 0 TD",
+      "source": "nflverse"
+    },
+    "gabriel": {
+      "result": "BYE",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "thieneman": {
+      "result": "W 21-13 vs NO",
+      "snaps": 72,
+      "ppr": 0,
+      "event": "401873071",
+      "espnId": "4954445",
+      "def": "7 tackles, 1 TFL, 1 PD, 1 INT",
+      "tackles": 7,
+      "sacks": 0,
+      "source": "nflverse"
+    },
+    "allar": {
+      "result": "L 16-19 at PHI",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873076",
+      "espnId": "4714771"
+    },
+    "egbuka": {
+      "result": "L 21-31 at DET",
+      "snaps": 49,
+      "ppr": 3.8,
+      "event": "401873072",
+      "espnId": "4567750",
+      "tgt": 5,
+      "rec": 2,
+      "recYds": 18,
+      "recTD": 0,
+      "recLine": "5 tgt, 2 rec, 18 yds, 0 TD",
+      "source": "nflverse"
+    },
+    "pregnon": {
+      "result": "L 18-23 at NYG",
+      "snaps": 72,
+      "ppr": 0,
+      "event": "401873069",
+      "espnId": "4608929",
+      "olLine": "72 snaps"
+    },
+    "evanwilliams": {
+      "result": "BYE",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "gwilson": {
+      "result": "W 27-24 at LAC",
+      "snaps": 54,
+      "ppr": 6.9,
+      "event": "401873074",
+      "espnId": "4569618",
+      "tgt": 5,
+      "rec": 3,
+      "recYds": 39,
+      "recTD": 0,
+      "recLine": "5 tgt, 3 rec, 39 yds, 0 TD",
+      "source": "nflverse"
+    },
+    "pickens": {
+      "result": "W 51-30 vs TEN",
+      "snaps": 49,
+      "ppr": 23.8,
+      "event": "401873073",
+      "espnId": "4426354",
+      "rush": "1 att, 6 yds",
+      "tgt": 10,
+      "rec": 7,
+      "recYds": 102,
+      "recTD": 1,
+      "recLine": "10 tgt, 7 rec, 102 yds, 1 TD",
+      "source": "nflverse"
+    },
+    "world": {
+      "result": "L 24-27 vs NYJ",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873074",
+      "espnId": "5084965"
+    },
+    "muhammad": {
+      "result": "L 18-23 at NYG",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873069",
+      "espnId": "4432440"
+    },
+    "jpj": {
+      "result": "L 24-38 at DEN",
+      "snaps": 4,
+      "ppr": 0,
+      "event": "401873075",
+      "espnId": "4875295"
+    },
+    "canady": {
+      "result": "W 34-7 vs ARI",
+      "snaps": 5,
+      "ppr": 0,
+      "event": "401873067",
+      "espnId": "4710706",
+      "def": "3 tackles",
+      "tackles": 3,
+      "sacks": 0,
+      "source": "nflverse"
+    },
+    "gibbs": {
+      "result": "W 31-21 vs TB",
+      "snaps": 43,
+      "ppr": 27.8,
+      "event": "401873072",
+      "espnId": "4429795",
+      "rush": "23 att, 98 yds, 2 TD",
+      "rushTD": 2,
+      "tgt": 5,
+      "rec": 4,
+      "recYds": 20,
+      "recTD": 0,
+      "recLine": "5 tgt, 4 rec, 20 yds, 0 TD",
+      "source": "nflverse"
+    },
+    "hurts": {
+      "result": "W 19-16 vs PIT",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873076",
+      "espnId": "4040715"
+    },
+    "jamalhill": {
+      "result": "W 26-3 vs IND",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873066",
+      "espnId": "4427479"
+    },
+    "caldwell": {
+      "result": "L 24-27 vs NYJ",
+      "snaps": 33,
+      "ppr": 0,
+      "event": "401873074",
+      "espnId": "5089178",
+      "def": "6 tackles",
+      "tackles": 6,
+      "sacks": 0,
+      "source": "nflverse"
+    },
+    "jcook": {
+      "result": "W 26-9 vs MIA",
+      "snaps": 41,
+      "ppr": 17.2,
+      "event": "401873070",
+      "espnId": "4379399",
+      "rush": "22 att, 89 yds, 1 TD",
+      "rushTD": 1,
+      "tgt": 2,
+      "rec": 2,
+      "recYds": 3,
+      "recTD": 0,
+      "recLine": "2 tgt, 2 rec, 3 yds, 0 TD",
+      "source": "nflverse"
+    },
+    "jwilliams": {
+      "result": "W 31-21 vs TB",
+      "snaps": 45,
+      "ppr": 19.3,
+      "event": "401873072",
+      "espnId": "4426388",
+      "tgt": 4,
+      "rec": 4,
+      "recYds": 93,
+      "recTD": 1,
+      "recLine": "4 tgt, 4 rec, 93 yds, 1 TD",
+      "source": "nflverse"
+    },
+    "jbrisker": {
+      "result": "L 16-19 at PHI",
+      "snaps": 39,
+      "ppr": 0,
+      "event": "401873076",
+      "espnId": "4570044",
+      "def": "4 tackles",
+      "tackles": 4,
+      "sacks": 0,
+      "source": "nflverse"
+    },
+    "jsn": {
+      "result": "BYE",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "waddle": {
+      "result": "W 38-24 vs LV",
+      "snaps": 39,
+      "ppr": 9.1,
+      "event": "401873075",
+      "espnId": "4372016",
+      "tgt": 6,
+      "rec": 3,
+      "recYds": 61,
+      "recTD": 0,
+      "recLine": "6 tgt, 3 rec, 61 yds, 0 TD",
+      "source": "nflverse"
+    },
+    "bassa": {
+      "result": "W 34-7 vs ARI",
+      "snaps": 17,
+      "ppr": 0,
+      "event": "401873067",
+      "espnId": "4602389",
+      "def": "3 tackles",
+      "tackles": 3,
+      "sacks": 0,
+      "source": "nflverse"
+    },
+    "holland": {
+      "result": "W 23-18 vs JAX",
+      "snaps": 72,
+      "ppr": 0,
+      "event": "401873069",
+      "espnId": "4373809",
+      "def": "9 tackles, 1 PD",
+      "tackles": 9,
+      "sacks": 0,
+      "source": "nflverse"
+    },
+    "mundt": {
+      "result": "W 19-16 vs PIT",
+      "snaps": 8,
+      "ppr": 0,
+      "event": "401873076",
+      "espnId": "3052096",
+      "olLine": "8 snaps"
+    },
+    "burch": {
+      "result": "L 7-34 at KC",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873067",
+      "espnId": "4428996"
+    },
+    "james": {
+      "result": "W 35-10 vs MIN",
+      "snaps": 5,
+      "ppr": 0.7,
+      "event": "401873077",
+      "espnId": "4685397",
+      "rush": "2 att, 7 yds",
+      "source": "nflverse"
+    },
+    "riley": {
+      "result": "BYE",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "conerly": {
+      "result": "W 22-20 vs CIN",
+      "snaps": 68,
+      "ppr": 0,
+      "event": "401873078",
+      "espnId": "4685326",
+      "source": "nflverse",
+      "olLine": "68 snaps"
+    },
+    "herbert": {
+      "result": "L 24-27 vs NYJ",
+      "snaps": 60,
+      "ppr": 22.4,
+      "event": "401873074",
+      "espnId": "4038941",
+      "pass": "15/21, 131 yds, 2 TD",
+      "rush": "8 att, 32 yds, 1 TD",
+      "rushTD": 1,
+      "source": "nflverse"
+    },
+    "juwan": {
+      "result": "L 13-21 at CHI",
+      "snaps": 27,
+      "ppr": 0,
+      "event": "401873071",
+      "espnId": "3929645",
+      "tgt": 1,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "recLine": "1 tgt, 0 rec, 0 yds, 0 TD",
+      "source": "nflverse"
+    },
+    "kallen": {
+      "result": "L 9-26 at BUF",
+      "snaps": 16,
+      "ppr": 0,
+      "event": "401873070",
+      "espnId": "4685246",
+      "ret": "3 KR, 80 yds",
+      "source": "nflverse"
+    },
+    "thibodeaux": {
+      "result": "W 23-18 vs JAX",
+      "snaps": 52,
+      "ppr": 0,
+      "event": "401873069",
+      "espnId": "4426326",
+      "def": "3 tackles",
+      "tackles": 3,
+      "sacks": 0,
+      "source": "nflverse"
+    },
+    "milton": {
+      "result": "W 19-16 vs PIT",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873076",
+      "espnId": "4429012"
+    },
+    "sadiq": {
+      "result": "W 27-24 at LAC",
+      "snaps": 35,
+      "ppr": 6,
+      "event": "401873074",
+      "espnId": "5083315",
+      "tgt": 3,
+      "rec": 3,
+      "recYds": 30,
+      "recTD": 0,
+      "recLine": "3 tgt, 3 rec, 30 yds, 0 TD",
+      "source": "nflverse"
+    },
+    "mcconkey": {
+      "result": "L 24-27 vs NYJ",
+      "snaps": 47,
+      "ppr": 20.7,
+      "event": "401873074",
+      "espnId": "4612826",
+      "tgt": 8,
+      "rec": 5,
+      "recYds": 37,
+      "recTD": 2,
+      "recLine": "8 tgt, 5 rec, 37 yds, 2 TD",
+      "source": "nflverse"
+    },
+    "basso": {
+      "result": "W 38-24 vs LV",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873075",
+      "espnId": "4875296"
+    },
+    "benson": {
+      "result": "L 24-38 at DEN",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873075",
+      "espnId": "5150247"
+    },
+    "mariota": {
+      "result": "W 22-20 vs CIN",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873078",
+      "espnId": "2576980"
+    },
+    "mhj": {
+      "result": "L 7-34 at KC",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873067",
+      "espnId": "4432708"
+    },
+    "stafford": {
+      "result": "BYE",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "parsons": {
+      "result": "BYE",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "singleton": {
+      "result": "L 30-51 at DAL",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873073",
+      "espnId": "4685555"
+    },
+    "reed": {
+      "result": "W 23-18 vs JAX",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873069",
+      "espnId": "4691043"
+    },
+    "noahsewell": {
+      "result": "W 21-13 vs NO",
+      "snaps": 18,
+      "ppr": 0,
+      "event": "401873071",
+      "espnId": "4430822",
+      "def": "5 tackles",
+      "tackles": 5,
+      "sacks": 0,
+      "source": "nflverse"
+    },
+    "whittington": {
+      "result": "W 26-3 vs IND",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873066",
+      "espnId": "4432631"
+    },
+    "freiermuth": {
+      "result": "L 16-19 at PHI",
+      "snaps": 41,
+      "ppr": 9,
+      "event": "401873076",
+      "espnId": "4361411",
+      "rush": "1 att, 1 yds",
+      "tgt": 5,
+      "rec": 5,
+      "recYds": 39,
+      "recTD": 0,
+      "recLine": "5 tgt, 5 rec, 39 yds, 0 TD",
+      "source": "nflverse"
+    },
+    "pherbert": {
+      "result": "L 24-27 vs NYJ",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873074",
+      "espnId": "4429811"
+    },
+    "sewell": {
+      "result": "W 31-21 vs TB",
+      "snaps": 57,
+      "ppr": 0,
+      "event": "401873072",
+      "espnId": "4373825",
+      "olLine": "57 snaps"
+    },
+    "brown": {
+      "result": "L 3-26 at HOU",
+      "snaps": 8,
+      "ppr": 0,
+      "event": "401873066",
+      "espnId": "2971281",
+      "olLine": "8 snaps"
+    },
+    "judkins": {
+      "result": "BYE",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "roquan": {
+      "result": "L 33-35 at CAR",
+      "snaps": 71,
+      "ppr": 0,
+      "event": "401873068",
+      "espnId": "3915189",
+      "def": "9 tackles",
+      "tackles": 9,
+      "sacks": 0,
+      "source": "nflverse"
+    },
+    "barkley": {
+      "result": "W 19-16 vs PIT",
+      "snaps": 34,
+      "ppr": 13.5,
+      "event": "401873076",
+      "espnId": "3929630",
+      "rush": "17 att, 75 yds, 1 TD",
+      "rushTD": 1,
+      "source": "nflverse"
+    },
+    "sjones": {
+      "result": "L 16-19 at PHI",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873076",
+      "espnId": "4373830"
+    },
+    "bass": {
+      "result": "W 51-30 vs TEN",
+      "snaps": 65,
+      "ppr": 0,
+      "event": "401873073",
+      "espnId": "4685120",
+      "olLine": "65 snaps"
+    },
+    "taimani": {
+      "result": "L 10-35 at SF",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873077",
+      "espnId": "4361114"
+    },
+    "ferguson": {
+      "result": "BYE",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "mclaurin": {
+      "result": "W 22-20 vs CIN",
+      "snaps": 0,
+      "ppr": "-",
+      "event": "401873078",
+      "espnId": "3121422"
+    },
+    "tez": {
+      "result": "L 21-31 at DET",
+      "snaps": 20,
+      "ppr": 3.7,
+      "event": "401873072",
+      "espnId": "4608810",
+      "tgt": 3,
+      "rec": 2,
+      "recYds": 17,
+      "recTD": 0,
+      "recLine": "3 tgt, 2 rec, 17 yds, 0 TD",
+      "source": "nflverse"
+    },
+    "henderson": {
+      "result": "BYE",
+      "snaps": 0,
+      "ppr": "-"
+    },
+    "dye": {
+      "result": "L 24-27 vs NYJ",
+      "snaps": 30,
+      "ppr": 0,
+      "event": "401873074",
+      "espnId": "4038946",
+      "def": "4 tackles, 1 sack",
+      "tackles": 4,
+      "sacks": 1,
+      "source": "nflverse"
+    },
+    "franklin": {
+      "result": "W 38-24 vs LV",
+      "snaps": 24,
+      "ppr": 0,
+      "event": "401873075",
+      "espnId": "4431280",
+      "tgt": 2,
+      "rec": 0,
+      "recYds": 0,
+      "recTD": 0,
+      "recLine": "2 tgt, 0 rec, 0 yds, 0 TD",
+      "source": "nflverse"
+    },
+    "warren": {
+      "result": "L 3-26 at HOU",
+      "snaps": 38,
+      "ppr": 3.2,
+      "event": "401873066",
+      "espnId": "4431459",
+      "tgt": 5,
+      "rec": 1,
+      "recYds": 22,
+      "recTD": 0,
+      "recLine": "5 tgt, 1 rec, 22 yds, 0 TD",
+      "source": "nflverse"
+    },
+    "zbranch": {
+      "result": "BYE",
+      "snaps": 0,
+      "ppr": "-"
+    }
+  }
+}

@@ -17,7 +17,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4725996"
+    ],
     "season": {},
     "fantasy": {},
     "weeks": {
@@ -92,7 +94,8 @@
         "snaps": 1,
         "event": "401873052"
       }
-    }
+    },
+    "gsisId": "00-0040677"
   },
   {
     "id": "cornelius",
@@ -112,7 +115,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Tackle/guard swing who followed the Oregon OL factory into Dallas.",
-    "espnIds": [],
+    "espnIds": [
+      "4696203"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -187,7 +192,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0040017"
   },
   {
     "id": "forsyth",
@@ -207,7 +213,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Center/guard who stayed in the same city as Nix. Reliable depth with starting experience.",
-    "espnIds": [],
+    "espnIds": [
+      "4242503"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -282,7 +290,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0038649"
   },
   {
     "id": "harkey",
@@ -302,7 +311,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Sixth-round interior lineman joining Herbert in Los Angeles.",
-    "espnIds": [],
+    "espnIds": [
+      "5082660"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -377,7 +388,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0041107"
   },
   {
     "id": "armstead",
@@ -397,7 +409,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Twelve-year veteran still starting on the interior. Sacramento-to-Eugene-to-the-league path that defined a generation of Duck linemen.",
-    "espnIds": [],
+    "espnIds": [
+      "2971275"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -480,7 +494,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0032164"
   },
   {
     "id": "nix",
@@ -500,7 +515,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Transferred from Auburn and remade himself in Eugene. Nix led Oregon to the College Football Playoff and has settled in as Denver's starter — a high-volume passer with enough legs to stay fantasy-relevant.",
-    "espnIds": [],
+    "espnIds": [
+      "4426338"
+    ],
     "season": {
       "passYds": 176,
       "passTD": 1,
@@ -595,7 +612,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0039732"
   },
   {
     "id": "addison",
@@ -706,7 +724,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Long-armed interior/edge hybrid. Rotational piece in Atlanta.",
-    "espnIds": [],
+    "espnIds": [
+      "4427090"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -798,7 +818,8 @@
         "snaps": 1,
         "event": "401873058"
       }
-    }
+    },
+    "gsisId": "00-0039859"
   },
   {
     "id": "bowers",
@@ -818,7 +839,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "Preview row for Dawgs.",
-    "espnIds": [],
+    "espnIds": [
+      "4432665"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -903,7 +926,8 @@
         "ppr": 3.8,
         "event": "401873062"
       }
-    }
+    },
+    "gsisId": "00-0039338"
   },
   {
     "id": "boettcher",
@@ -923,7 +947,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Local product and tackling machine. Seven tackles in his NFL debut — instant impact as a rookie linebacker in Indianapolis.",
-    "espnIds": [],
+    "espnIds": [
+      "5088571"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -1009,7 +1035,8 @@
         "snaps": 1,
         "event": "401873059"
       }
-    }
+    },
+    "gsisId": "00-0041518"
   },
   {
     "id": "young",
@@ -1029,7 +1056,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4685720"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 8.1,
@@ -1111,7 +1140,8 @@
         "ppr": 8.1,
         "event": "401873055"
       }
-    }
+    },
+    "gsisId": "00-0039150"
   },
   {
     "id": "irving",
@@ -1131,7 +1161,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "A compact, decisive runner who turned a mid-round draft slot into a featured role in Tampa. Irving is the most valuable Oregon skill player in fantasy formats right now.",
-    "espnIds": [],
+    "espnIds": [
+      "4596448"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -1224,7 +1256,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0039361"
   },
   {
     "id": "stroud",
@@ -1244,7 +1277,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4432577"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 20.4,
@@ -1326,7 +1361,8 @@
         "ppr": 20.4,
         "event": "401873056"
       }
-    }
+    },
+    "gsisId": "00-0039163"
   },
   {
     "id": "throckmorton",
@@ -1346,7 +1382,9 @@
     "roster": "practice",
     "statusLabel": "Practice squad",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "3915147"
+    ],
     "season": {},
     "fantasy": {},
     "weeks": {
@@ -1405,7 +1443,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0035764"
   },
   {
     "id": "olave",
@@ -1425,7 +1464,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4361370"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 6,
@@ -1505,7 +1546,8 @@
         "ppr": 6,
         "event": "401873055"
       }
-    }
+    },
+    "gsisId": "00-0037239"
   },
   {
     "id": "gonzalez",
@@ -1525,7 +1567,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Cover corner on a Super Bowl trajectory. One of the highest-paid-corner conversations in football after anchoring New England's defense.",
-    "espnIds": [],
+    "espnIds": [
+      "4686772"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -1612,7 +1656,8 @@
         "snaps": 1,
         "event": "401873053"
       }
-    }
+    },
+    "gsisId": "00-0039147"
   },
   {
     "id": "swift",
@@ -1632,7 +1677,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4259545"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 27.9,
@@ -1714,7 +1761,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0036275"
   },
   {
     "id": "buckner",
@@ -1734,7 +1782,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Still a wrecking-ball three-technique more than a decade in. The senior voice of the Duck defensive line tree.",
-    "espnIds": [],
+    "espnIds": [
+      "2971282"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -1825,7 +1875,8 @@
         "snaps": 1,
         "event": "401873063"
       }
-    }
+    },
+    "gsisId": "00-0032378"
   },
   {
     "id": "lenoir",
@@ -1845,7 +1896,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Fifth-round steal who became a full-time starter in San Francisco's secondary. Physical, smart, and rarely off the field.",
-    "espnIds": [],
+    "espnIds": [
+      "4242488"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -1934,7 +1987,8 @@
         "snaps": 1,
         "event": "401873063"
       }
-    }
+    },
+    "gsisId": "00-0036563"
   },
   {
     "id": "harmon",
@@ -1954,7 +2008,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "First-round interior defender now in Pittsburgh's always-physical front. Year-two starter with IDP upside.",
-    "espnIds": [],
+    "espnIds": [
+      "4682980"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -2031,7 +2087,8 @@
         "snaps": 1,
         "event": "401873064"
       }
-    }
+    },
+    "gsisId": "00-0040678"
   },
   {
     "id": "henry",
@@ -2051,7 +2108,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "Preview row for ProTide.",
-    "espnIds": [],
+    "espnIds": [
+      "3043078"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -2149,7 +2208,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0032764"
   },
   {
     "id": "dsmith",
@@ -2169,7 +2229,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4241478"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 20.5,
@@ -2236,7 +2298,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0036912"
   },
   {
     "id": "gabriel",
@@ -2256,7 +2319,9 @@
     "roster": "ir",
     "statusLabel": "Reserve/Injured",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4427238"
+    ],
     "season": {},
     "fantasy": {},
     "weeks": {
@@ -2311,7 +2376,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0040704"
   },
   {
     "id": "thieneman",
@@ -2331,7 +2397,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "First-round safety after one year in Eugene (via Purdue). Earned a game ball in his NFL debut — the defensive headline of Week 1 for the Flock.",
-    "espnIds": [],
+    "espnIds": [
+      "4954445"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -2421,7 +2489,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0041538"
   },
   {
     "id": "allar",
@@ -2441,7 +2510,9 @@
     "roster": "active",
     "statusLabel": "Backup",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4714771"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 0,
@@ -2499,7 +2570,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0041565"
   },
   {
     "id": "egbuka",
@@ -2519,7 +2591,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "Buckeye pipeline.",
-    "espnIds": [],
+    "espnIds": [
+      "4567750"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -2605,7 +2679,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0040129"
   },
   {
     "id": "pregnon",
@@ -2625,7 +2700,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Third-round guard from the 2026 draft. Physical interior prospect who made Jacksonville's 53 as a rookie.",
-    "espnIds": [],
+    "espnIds": [
+      "4608929"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -2700,7 +2777,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0041050"
   },
   {
     "id": "evanwilliams",
@@ -2720,7 +2798,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Physical safety who earned a starting job in Green Bay. Another mid-round Duck who outplayed his draft slot.",
-    "espnIds": [],
+    "espnIds": [
+      "4428863"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -2813,7 +2893,8 @@
         "snaps": 1,
         "event": "401873060"
       }
-    }
+    },
+    "gsisId": "00-0039813"
   },
   {
     "id": "gwilson",
@@ -2833,7 +2914,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4569618"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 17.6,
@@ -2911,7 +2994,8 @@
         "ppr": 17.6,
         "event": "401873054"
       }
-    }
+    },
+    "gsisId": "00-0037740"
   },
   {
     "id": "pickens",
@@ -2931,7 +3015,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4426354"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 43.5,
@@ -3012,7 +3098,8 @@
         "ppr": 43.5,
         "event": "401873063"
       }
-    }
+    },
+    "gsisId": "00-0037247"
   },
   {
     "id": "world",
@@ -3032,7 +3119,9 @@
     "roster": "pup",
     "statusLabel": "Reserve/PUP",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "5084965"
+    ],
     "season": {},
     "fantasy": {},
     "weeks": {
@@ -3091,7 +3180,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0041387"
   },
   {
     "id": "muhammad",
@@ -3111,7 +3201,9 @@
     "roster": "practice",
     "statusLabel": "Practice squad",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4432440"
+    ],
     "season": {},
     "fantasy": {},
     "weeks": {
@@ -3166,7 +3258,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0040336"
   },
   {
     "id": "jpj",
@@ -3186,7 +3279,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Rimington-level interior lineman who can play guard or center. Already a Raiders building block on the interior.",
-    "espnIds": [],
+    "espnIds": [
+      "4875295"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -3264,7 +3359,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0039735"
   },
   {
     "id": "canady",
@@ -3284,7 +3380,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Ole Miss transfer who started 13 games for Oregon in 2025. Fourth-round pick into Kansas City's secondary.",
-    "espnIds": [],
+    "espnIds": [
+      "4710706"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -3361,7 +3459,8 @@
         "snaps": 1,
         "event": "401873058"
       }
-    }
+    },
+    "gsisId": "00-0041497"
   },
   {
     "id": "gibbs",
@@ -3381,7 +3480,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4429795"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 44.2,
@@ -3466,7 +3567,8 @@
         "ppr": 44.2,
         "event": "401873053"
       }
-    }
+    },
+    "gsisId": "00-0039139"
   },
   {
     "id": "hurts",
@@ -3486,7 +3588,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "Preview row for ProTide until the Alabama channel is live.",
-    "espnIds": [],
+    "espnIds": [
+      "4040715"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -3568,7 +3672,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0036389"
   },
   {
     "id": "jamalhill",
@@ -3588,7 +3693,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4427479"
+    ],
     "season": {},
     "fantasy": {},
     "weeks": {
@@ -3646,7 +3753,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0039395"
   },
   {
     "id": "caldwell",
@@ -3666,7 +3774,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Transfer nose who joined Herbert's Chargers after one year in Eugene.",
-    "espnIds": [],
+    "espnIds": [
+      "5089178"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -3749,7 +3859,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0040144"
   },
   {
     "id": "jcook",
@@ -3769,7 +3880,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4379399"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 21.7,
@@ -3846,7 +3959,8 @@
         "ppr": 21.7,
         "event": "401873054"
       }
-    }
+    },
+    "gsisId": "00-0037248"
   },
   {
     "id": "jwilliams",
@@ -3866,7 +3980,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4426388"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 9,
@@ -3940,7 +4056,8 @@
         "ppr": 9,
         "event": "401873053"
       }
-    }
+    },
+    "gsisId": "00-0037240"
   },
   {
     "id": "jbrisker",
@@ -3960,7 +4077,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4570044"
+    ],
     "season": {},
     "fantasy": {},
     "weeks": {
@@ -4037,7 +4156,8 @@
         "snaps": 1,
         "event": "401873064"
       }
-    }
+    },
+    "gsisId": "00-0038135"
   },
   {
     "id": "jsn",
@@ -4057,7 +4177,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4430878"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 31.1,
@@ -4138,7 +4260,8 @@
         "ppr": 31.1,
         "event": "401873062"
       }
-    }
+    },
+    "gsisId": "00-0038543"
   },
   {
     "id": "waddle",
@@ -4158,7 +4281,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "Preview row for ProTide.",
-    "espnIds": [],
+    "espnIds": [
+      "4372016"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -4249,7 +4374,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0036613"
   },
   {
     "id": "bassa",
@@ -4269,7 +4395,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Physical linebacker now in Kansas City's always-loaded front seven.",
-    "espnIds": [],
+    "espnIds": [
+      "4602389"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -4358,7 +4486,8 @@
         "snaps": 1,
         "event": "401873058"
       }
-    }
+    },
+    "gsisId": "00-0040072"
   },
   {
     "id": "holland",
@@ -4378,7 +4507,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Rangy free safety with ball skills. Now paired with Thibodeaux in New York — an all-Oregon defensive backfield look on some snaps.",
-    "espnIds": [],
+    "espnIds": [
+      "4373809"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -4465,7 +4596,8 @@
         "snaps": 1,
         "event": "401873052"
       }
-    }
+    },
+    "gsisId": "00-0036998"
   },
   {
     "id": "mundt",
@@ -4485,7 +4617,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Blocking specialist and special-teams veteran. One of the quieter, longer Oregon careers in the league.",
-    "espnIds": [],
+    "espnIds": [
+      "3052096"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -4560,7 +4694,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0033246"
   },
   {
     "id": "burch",
@@ -4580,7 +4715,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Long edge who transferred in and left as a mid-round pick. Developing pass-rush piece in Arizona.",
-    "espnIds": [],
+    "espnIds": [
+      "4428996"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -4669,7 +4806,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0040137"
   },
   {
     "id": "james",
@@ -4689,7 +4827,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Power runner out of the Oregon backfield now in a crowded San Francisco room. Depth-chart climber with weekly dart-throw appeal if injuries hit.",
-    "espnIds": [],
+    "espnIds": [
+      "4685397"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -4772,7 +4912,8 @@
         "ppr": 0,
         "event": "401873063"
       }
-    }
+    },
+    "gsisId": "00-0040177"
   },
   {
     "id": "riley",
@@ -4792,7 +4933,9 @@
     "roster": "pup",
     "statusLabel": "Reserve/PUP",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4240677"
+    ],
     "season": {},
     "fantasy": {},
     "weeks": {
@@ -4853,7 +4996,8 @@
         "snaps": 1,
         "event": "401873060"
       }
-    }
+    },
+    "gsisId": "00-0038506"
   },
   {
     "id": "conerly",
@@ -4873,7 +5017,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "First-round tackle out of the 2025 class. Immediate starter in Washington's rebuilt line — the next Sewell-track Duck.",
-    "espnIds": [],
+    "espnIds": [
+      "4685326"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -4951,7 +5097,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0040686"
   },
   {
     "id": "herbert",
@@ -4971,7 +5118,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "The face of the modern Oregon pipeline. Herbert left Eugene as a dual-threat Heisman finalist and has become one of the NFL's most complete quarterbacks — a 6-foot-6 processor with a cannon and surprising mobility.",
-    "espnIds": [],
+    "espnIds": [
+      "4038941"
+    ],
     "season": {
       "passYds": 209,
       "passTD": 1,
@@ -5067,7 +5216,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0036355"
   },
   {
     "id": "juwan",
@@ -5087,7 +5237,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Converted receiver who became a Saints tight end staple. Reliable red-zone target and one of the longer-tenured Ducks still producing on offense.",
-    "espnIds": [],
+    "espnIds": [
+      "3929645"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -5172,7 +5324,8 @@
         "ppr": 4.8,
         "event": "401873055"
       }
-    }
+    },
+    "gsisId": "00-0036040"
   },
   {
     "id": "kallen",
@@ -5192,7 +5345,9 @@
     "roster": "active",
     "statusLabel": "Rotation",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4685246"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 0.6,
@@ -5261,7 +5416,8 @@
         "ppr": 0.6,
         "event": "401873059"
       }
-    }
+    },
+    "gsisId": "00-0041096"
   },
   {
     "id": "thibodeaux",
@@ -5281,7 +5437,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Edge rusher with first-round pedigree and a flair for the moment. Still hunting a true breakout year in New York.",
-    "espnIds": [],
+    "espnIds": [
+      "4426326"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -5370,7 +5528,8 @@
         "snaps": 1,
         "event": "401873052"
       }
-    }
+    },
+    "gsisId": "00-0037611"
   },
   {
     "id": "milton",
@@ -5390,7 +5549,9 @@
     "roster": "active",
     "statusLabel": "Depth",
     "bio": "Preview row for Dawgs.",
-    "espnIds": [],
+    "espnIds": [
+      "4429012"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -5461,7 +5622,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0039266"
   },
   {
     "id": "sadiq",
@@ -5481,7 +5643,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "First-round tight end who announced himself immediately — a rushing touchdown in the first five minutes of his NFL career. Big Ten TE of the Year in 2025. The rookie to watch.",
-    "espnIds": [],
+    "espnIds": [
+      "5083315"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -5568,7 +5732,8 @@
         "ppr": 1.3,
         "event": "401873054"
       }
-    }
+    },
+    "gsisId": "00-0041032"
   },
   {
     "id": "mcconkey",
@@ -5588,7 +5753,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4612826"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 12.6,
@@ -5660,7 +5827,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0039915"
   },
   {
     "id": "basso",
@@ -5680,7 +5848,9 @@
     "roster": "practice",
     "statusLabel": "Practice squad",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4875296"
+    ],
     "season": {},
     "fantasy": {},
     "weeks": {
@@ -5735,7 +5905,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0041290"
   },
   {
     "id": "benson",
@@ -5755,7 +5926,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Transfer-portal receiver who led Oregon in receiving yards in 2025. Developmental piece in Las Vegas after a sixth-round selection.",
-    "espnIds": [],
+    "espnIds": [
+      "5150247"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -5835,7 +6008,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0040894"
   },
   {
     "id": "mariota",
@@ -5855,7 +6029,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Heisman winner, program icon, and still one of the most trusted backup quarterbacks in the league. Mariota remains the elder statesman of the Oregon QB tree.",
-    "espnIds": [],
+    "espnIds": [
+      "2576980"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -5932,7 +6108,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0032268"
   },
   {
     "id": "mhj",
@@ -5952,7 +6129,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "Buckeye pipeline.",
-    "espnIds": [],
+    "espnIds": [
+      "4432708"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -6023,7 +6202,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0039849"
   },
   {
     "id": "stafford",
@@ -6043,7 +6223,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "12483"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 19.8,
@@ -6124,7 +6306,8 @@
         "ppr": 19.8,
         "event": "401873061"
       }
-    }
+    },
+    "gsisId": "00-0026498"
   },
   {
     "id": "parsons",
@@ -6144,7 +6327,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "Lion pipeline.",
-    "espnIds": [],
+    "espnIds": [
+      "4361423"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -6215,7 +6400,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0036932"
   },
   {
     "id": "singleton",
@@ -6235,7 +6421,9 @@
     "roster": "active",
     "statusLabel": "Rotation",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4685555"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 0.2,
@@ -6296,7 +6484,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0040886"
   },
   {
     "id": "reed",
@@ -6316,7 +6505,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4691043"
+    ],
     "season": {},
     "fantasy": {},
     "weeks": {
@@ -6371,7 +6562,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0040471"
   },
   {
     "id": "noahsewell",
@@ -6391,7 +6583,9 @@
     "roster": "pup",
     "statusLabel": "Reserve/PUP",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4430822"
+    ],
     "season": {},
     "fantasy": {},
     "weeks": {
@@ -6458,7 +6652,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0038390"
   },
   {
     "id": "whittington",
@@ -6478,7 +6673,9 @@
     "roster": "practice",
     "statusLabel": "Practice squad",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4432631"
+    ],
     "season": {},
     "fantasy": {},
     "weeks": {
@@ -6533,7 +6730,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0041312"
   },
   {
     "id": "freiermuth",
@@ -6553,7 +6751,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4361411"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 11.5,
@@ -6634,7 +6834,8 @@
         "ppr": 11.5,
         "event": "401873064"
       }
-    }
+    },
+    "gsisId": "00-0036894"
   },
   {
     "id": "pherbert",
@@ -6654,7 +6855,9 @@
     "roster": "practice",
     "statusLabel": "Practice squad",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4429811"
+    ],
     "season": {},
     "fantasy": {},
     "weeks": {
@@ -6709,7 +6912,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0040331"
   },
   {
     "id": "sewell",
@@ -6729,7 +6933,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Consensus top-three tackle in football. Left-side anchor in Detroit and the gold standard for Oregon offensive linemen. All-Pro caliber every season.",
-    "espnIds": [],
+    "espnIds": [
+      "4373825"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -6804,7 +7010,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0036880"
   },
   {
     "id": "brown",
@@ -6824,7 +7031,9 @@
     "roster": "practice",
     "statusLabel": "Practice squad",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "2971281"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 1.7
@@ -6883,7 +7092,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0033439"
   },
   {
     "id": "judkins",
@@ -6903,7 +7113,9 @@
     "roster": "active",
     "statusLabel": "Rotation",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4685702"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 16.1,
@@ -6987,7 +7199,8 @@
         "ppr": 16.1,
         "event": "401873056"
       }
-    }
+    },
+    "gsisId": "00-0040784"
   },
   {
     "id": "roquan",
@@ -7007,7 +7220,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "3915189"
+    ],
     "season": {},
     "fantasy": {},
     "weeks": {
@@ -7081,7 +7296,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0034874"
   },
   {
     "id": "barkley",
@@ -7101,7 +7317,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "Lion pipeline.",
-    "espnIds": [],
+    "espnIds": [
+      "3929630"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -7190,7 +7408,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0034844"
   },
   {
     "id": "sjones",
@@ -7210,7 +7429,9 @@
     "roster": "practice",
     "statusLabel": "Practice squad",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4373830"
+    ],
     "season": {},
     "fantasy": {},
     "weeks": {
@@ -7269,7 +7490,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0039555"
   },
   {
     "id": "bass",
@@ -7289,7 +7511,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Undrafted success story. Versatile interior/tackle depth who has carved out a real NFL role in Dallas.",
-    "espnIds": [],
+    "espnIds": [
+      "4685120"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -7364,7 +7588,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0038731"
   },
   {
     "id": "taimani",
@@ -7384,7 +7609,9 @@
     "roster": "ir",
     "statusLabel": "Reserve/Injured",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4361114"
+    ],
     "season": {},
     "fantasy": {},
     "weeks": {
@@ -7439,7 +7666,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0039720"
   },
   {
     "id": "ferguson",
@@ -7459,7 +7687,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Athletic mismatch tight end drafted to grow in Sean McVay's offense. Year-two leap candidate.",
-    "espnIds": [],
+    "espnIds": [
+      "4570037"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -7538,7 +7768,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0040737"
   },
   {
     "id": "mclaurin",
@@ -7558,7 +7789,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "3121422"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 3.7,
@@ -7628,7 +7861,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0035659"
   },
   {
     "id": "tez",
@@ -7648,7 +7882,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Shifty slot and return option. Flash plays and a highlight-reel celebration style — the kind of Duck who shows up on every Sunday slate even when the box score is modest.",
-    "espnIds": [],
+    "espnIds": [
+      "4608810"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -7734,7 +7970,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0040237"
   },
   {
     "id": "henderson",
@@ -7754,7 +7991,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4432710"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 4.3,
@@ -7827,7 +8066,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0040734"
   },
   {
     "id": "dye",
@@ -7847,7 +8087,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Tackling machine from the Herbert-era defense. Special-teams ace who has grown into a regular defensive role.",
-    "espnIds": [],
+    "espnIds": [
+      "4038946"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -7930,7 +8172,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0036338"
   },
   {
     "id": "franklin",
@@ -7950,7 +8193,9 @@
     "roster": "active",
     "statusLabel": "53-man",
     "bio": "Deep threat who stretched the field for Nix in Eugene and is still hunting a consistent target share in Denver. Big-play profile, week-to-week volatility.",
-    "espnIds": [],
+    "espnIds": [
+      "4431280"
+    ],
     "season": {
       "passYds": 0,
       "passTD": 0,
@@ -8039,7 +8284,8 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0039868"
   },
   {
     "id": "warren",
@@ -8059,7 +8305,9 @@
     "roster": "active",
     "statusLabel": "Starter",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4431459"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 2.4,
@@ -8137,7 +8385,8 @@
         "ppr": 2.4,
         "event": "401873059"
       }
-    }
+    },
+    "gsisId": "00-0040128"
   },
   {
     "id": "adams",
@@ -8248,7 +8497,9 @@
     "roster": "active",
     "statusLabel": "Rotation",
     "bio": "",
-    "espnIds": [],
+    "espnIds": [
+      "4870612"
+    ],
     "season": {},
     "fantasy": {
       "week1PPR": 0,
@@ -8329,6 +8580,7 @@
         "snaps": 0,
         "ppr": "-"
       }
-    }
+    },
+    "gsisId": "00-0041044"
   }
 ]

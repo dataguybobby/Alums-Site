@@ -10,6 +10,7 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "check-data": "node scripts/check-data.mjs",
+    "snapshot": "node scripts/snapshot-week.mjs",
     "extract": "node scripts/extract-legacy.mjs"
   },
   "engines": {

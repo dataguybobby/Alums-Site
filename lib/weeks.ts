@@ -1,32 +1,11 @@
+import fs from "node:fs";
+import path from "node:path";
 import seasonJson from "@/data/season.json";
-import w01 from "@/data/weeks/2026/01.json";
-import w02 from "@/data/weeks/2026/02.json";
-import w03 from "@/data/weeks/2026/03.json";
-import w04 from "@/data/weeks/2026/04.json";
-import w05 from "@/data/weeks/2026/05.json";
-import w06 from "@/data/weeks/2026/06.json";
-import w07 from "@/data/weeks/2026/07.json";
-import w08 from "@/data/weeks/2026/08.json";
-import w09 from "@/data/weeks/2026/09.json";
-import w10 from "@/data/weeks/2026/10.json";
 import { buildEspnWeek, clampWeek, getCurrentWeekInfo } from "./espn";
+import { allPlayers } from "./players";
 import { isStubBox } from "./scoring";
 import { MAX_WEEK, MIN_WEEK, SEASON_YEAR } from "./site";
 import type { EspnWeekPayload, Player, WeekBox, WeekFile } from "./types";
-import { allPlayers } from "./players";
-
-const STATIC_WEEKS: WeekFile[] = [
-  w01,
-  w02,
-  w03,
-  w04,
-  w05,
-  w06,
-  w07,
-  w08,
-  w09,
-  w10,
-] as WeekFile[];
 
 export const seasonMeta = seasonJson as {
   year: number;
@@ -37,16 +16,39 @@ export const seasonMeta = seasonJson as {
   lastUpdated: string | null;
 };
 
+function weeksDir(): string {
+  return path.join(process.cwd(), "data", "weeks", String(SEASON_YEAR));
+}
+
+let snapshotCache: WeekFile[] | null = null;
+
+function loadSnapshots(): WeekFile[] {
+  if (snapshotCache && process.env.NODE_ENV === "production") return snapshotCache;
+  const dir = weeksDir();
+  if (!fs.existsSync(dir)) return [];
+  const weeks = fs
+    .readdirSync(dir)
+    .filter((name) => /^\d{2}\.json$/.test(name))
+    .map((name) => {
+      const raw = fs.readFileSync(path.join(dir, name), "utf8");
+      return JSON.parse(raw) as WeekFile;
+    })
+    .sort((a, b) => a.week - b.week);
+  snapshotCache = weeks;
+  return weeks;
+}
+
 export function staticWeekNumbers(): number[] {
-  return STATIC_WEEKS.map((w) => w.week).sort((a, b) => a - b);
+  return loadSnapshots().map((w) => w.week);
 }
 
 export function getStaticWeek(week: number): WeekFile | undefined {
-  return STATIC_WEEKS.find((w) => w.week === week);
+  return loadSnapshots().find((w) => w.week === week);
 }
 
 export function latestStaticWeek(): number {
-  return Math.max(...staticWeekNumbers());
+  const nums = staticWeekNumbers();
+  return nums.length ? Math.max(...nums) : seasonMeta.defaultWeek || MIN_WEEK;
 }
 
 export async function resolveDefaultWeek(): Promise<{ week: number; source: "espn" | "static"; status: string }> {
@@ -57,7 +59,7 @@ export async function resolveDefaultWeek(): Promise<{ week: number; source: "esp
       return { week: live.week, source: "espn", status: live.status };
     }
   } catch {
-    // ESPN is optional; stamped weeks still render.
+    // ESPN is optional; committed snapshots still render.
   }
   return { week: fallback, source: "static", status: "final" };
 }
@@ -69,7 +71,7 @@ export async function availableWeeks(): Promise<number[]> {
     const live = await getCurrentWeekInfo();
     if (live.ok) max = Math.max(max, live.week);
   } catch {
-    // keep static
+    // keep snapshots
   }
   const out: number[] = [];
   for (let n = MIN_WEEK; n <= max; n++) out.push(n);
@@ -99,6 +101,16 @@ export function mergeBox(stamped: WeekBox | undefined, live: WeekBox | undefined
   return stamped || { result: "—", snaps: 0, ppr: "—" };
 }
 
+function espnForWeek(
+  week: number,
+  live: { ok: boolean; week: number; status: string },
+  stamped: WeekFile | undefined,
+): boolean {
+  if (!live.ok || week !== live.week) return false;
+  if (live.status === "in_progress" || live.status === "scheduled") return true;
+  return !stamped;
+}
+
 export async function boxesForWeek(week: number): Promise<{
   week: number;
   season: number;
@@ -106,10 +118,18 @@ export async function boxesForWeek(week: number): Promise<{
   lastUpdated: string | null;
   boxes: Record<string, WeekBox>;
   live: boolean;
+  source: string;
 }> {
   const stamped = getStaticWeek(week);
-  const needsLive = !stamped || stamped.status === "provisional" || week > latestStaticWeek();
-  const live = needsLive ? await getLiveWeek(week) : null;
+  let liveInfo = { ok: false, week: 0, status: "error" };
+  try {
+    liveInfo = await getCurrentWeekInfo();
+  } catch {
+    liveInfo = { ok: false, week: 0, status: "error" };
+  }
+
+  const needEspn = espnForWeek(week, liveInfo, stamped);
+  const live = needEspn ? await getLiveWeek(week) : null;
   const boxes: Record<string, WeekBox> = { ...(stamped?.players || {}) };
   if (live) {
     for (const [id, box] of Object.entries(live.players)) {
@@ -123,6 +143,7 @@ export async function boxesForWeek(week: number): Promise<{
     lastUpdated: live?.pulledAt || stamped?.lastUpdated || seasonMeta.lastUpdated,
     boxes,
     live: !!live,
+    source: live ? "espn" : stamped?.source || "snapshot",
   };
 }
 

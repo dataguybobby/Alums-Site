@@ -1,6 +1,5 @@
 import { NextResponse } from "next/server";
-import { allPlayers } from "@/lib/players";
-import { clampWeek, buildEspnWeek } from "@/lib/espn";
+import { clampWeek } from "@/lib/espn";
 import { boxesForWeek } from "@/lib/weeks";
 
 export const dynamic = "force-dynamic";
@@ -12,22 +11,23 @@ export async function GET(_request: Request, { params }: { params: Promise<{ wee
     return NextResponse.json({ error: "week must be 1–18" }, { status: 400 });
   }
   try {
-    const live = await buildEspnWeek(week, allPlayers);
     const merged = await boxesForWeek(week);
     return NextResponse.json(
       {
         week,
-        season: live.season,
-        pulledAt: live.pulledAt,
-        games: live.games,
-        matched: Object.keys(merged.boxes).filter((id) => merged.boxes[id]?.snaps).length,
-        missedGames: live.missedGames,
+        season: merged.season,
+        pulledAt: merged.lastUpdated,
+        matched: Object.keys(merged.boxes).filter((id) => Number(merged.boxes[id]?.snaps) > 0).length,
         status: merged.status,
+        live: merged.live,
+        source: merged.source,
         players: merged.boxes,
       },
       {
         headers: {
-          "cache-control": "public, s-maxage=300, stale-while-revalidate=3600",
+          "cache-control": merged.live
+            ? "public, s-maxage=300, stale-while-revalidate=3600"
+            : "public, s-maxage=3600, stale-while-revalidate=86400",
         },
       },
     );

@@ -73,6 +73,7 @@ export type Player = {
   statusLabel: string;
   bio: string;
   espnIds: string[];
+  gsisId?: string;
   season: Record<string, number | string | undefined>;
   fantasy: {
     week1PPR?: number;
@@ -140,6 +141,7 @@ export type WeekFile = {
   week: number;
   season: number;
   lastUpdated: string | null;
+  pulledAt?: string;
   status: WeekStatus | string;
   source: string;
   players: Record<string, WeekBox>;

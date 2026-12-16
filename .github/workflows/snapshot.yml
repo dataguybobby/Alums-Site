@@ -1,0 +1,61 @@
+name: Snapshot completed week
+
+on:
+  schedule:
+    # Tuesday and Friday 08:00 Pacific (16:00 UTC in PST, 15:00 UTC in PDT).
+    - cron: "0 16 * * 2,5"
+  workflow_dispatch:
+    inputs:
+      week:
+        description: "Week number to snapshot (blank = latest completed)"
+        required: false
+
+concurrency:
+  group: nflverse-snapshot
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Snapshot week
+        run: |
+          if [ -n "${{ github.event.inputs.week }}" ]; then
+            node scripts/snapshot-week.mjs --week "${{ github.event.inputs.week }}"
+          else
+            node scripts/snapshot-week.mjs --latest
+          fi
+
+      - name: Open or update data/snapshots PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/weeks data/players.json data/season.json
+          if git diff --cached --quiet; then
+            echo "No snapshot changes"
+            exit 0
+          fi
+          git fetch origin main
+          git checkout -B data/snapshots
+          git commit -m "Snapshot completed NFL week from nflverse"
+          git push -u origin data/snapshots --force
+          existing=$(gh pr list --base main --head data/snapshots --json number --jq '.[0].number // empty')
+          if [ -z "$existing" ]; then
+            gh pr create --base main --head data/snapshots \
+              --title "Snapshot completed NFL week" \
+              --body "Automated nflverse snapshot of the latest completed week. Merge to store the boxes in git and trigger the Vercel production deploy. Past weeks are served from these files; ESPN is not used for them at request time."
+          fi
