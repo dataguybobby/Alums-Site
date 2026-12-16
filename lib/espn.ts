@@ -244,7 +244,7 @@ function mergePlayer(
     source: "espn",
     espnId: row.espnId,
     event: game.id,
-    ppr: 0,
+    ppr: "-",
   };
   const m = row.map;
   const cat = String(row.category || "").toLowerCase();
@@ -284,14 +284,19 @@ function mergePlayer(
     const sacks = takeStat(m, ["sacks", "sack"]);
     const pd = takeStat(m, ["passesDefended", "pd", "pdef"]);
     const tfl = takeStat(m, ["tacklesForLoss", "tfl"]);
+    const ints = takeStat(m, ["interceptions", "int"]);
     const bits: string[] = [];
     if (num(tot)) bits.push(`${tot} tackles`);
     if (num(sacks)) bits.push(`${sacks} sack`);
     if (num(tfl)) bits.push(`${tfl} TFL`);
     if (num(pd)) bits.push(`${pd} PD`);
+    if (num(ints)) bits.push(`${ints} INT`);
     existing.def = bits.join(", ") || existing.def || "played";
     existing.tackles = num(tot);
     existing.sacks = num(sacks);
+    existing.tfl = num(tfl);
+    existing.pd = num(pd);
+    existing.defInt = num(ints);
   }
   if (cat.includes("intercept")) {
     const ints = takeStat(m, ["interceptions", "int"]);
@@ -299,6 +304,7 @@ function mergePlayer(
       const bits = (existing.def && existing.def !== "played" ? existing.def.split(", ") : []).filter(Boolean);
       bits.push(`${ints} INT`);
       existing.def = bits.join(", ");
+      existing.defInt = num(ints);
     }
   }
   bucket[id] = existing;

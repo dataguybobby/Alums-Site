@@ -1,13 +1,15 @@
 import { notFound } from "next/navigation";
-import Link from "next/link";
+import { DeskHero } from "@/components/DeskHero";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
-import { Seal } from "@/components/Seal";
+import { JsonLd } from "@/components/JsonLd";
 import { StatsBoards } from "@/components/StatsBoards";
+import { StatsUpdated } from "@/components/StatsUpdated";
 import { Ticker } from "@/components/Ticker";
 import { deskHref, isDeskSlug, requireDesk } from "@/lib/desks";
 import { tickerItem } from "@/lib/format";
 import { playersForSchool } from "@/lib/players";
+import { deskBreadcrumb, deskStatsH1, deskStatsTitle, pageMetadata } from "@/lib/seo";
 import { availableWeeks, boxesForWeek, parseWeekParam, resolveDefaultWeek } from "@/lib/weeks";
 import type { DeskSlug } from "@/lib/types";
 import type { Metadata } from "next";
@@ -22,11 +24,11 @@ export async function generateMetadata({
   const { desk: slug } = await params;
   if (!isDeskSlug(slug)) return {};
   const desk = requireDesk(slug);
-  return {
-    title: `Stats · ${desk.channel}`,
-    description: `Week-by-week box scores for ${desk.name} alumni.`,
-    alternates: { canonical: deskHref(desk.slug as DeskSlug, "stats") },
-  };
+  return pageMetadata(
+    deskStatsTitle(desk),
+    `Week-by-week box scores for ${desk.name} alumni in the NFL.`,
+    deskHref(desk.slug as DeskSlug, "stats"),
+  );
 }
 
 export default async function StatsPage({
@@ -45,7 +47,7 @@ export default async function StatsPage({
   const fallback = await resolveDefaultWeek();
   const selectedWeek = parseWeekParam(query.week, fallback.week, weeks);
   const players = playersForSchool(desk.id);
-  const { boxes } = await boxesForWeek(selectedWeek);
+  const { boxes, lastUpdated } = await boxesForWeek(selectedWeek);
   const ticker = players
     .filter((p) => p.featured || boxes[p.id])
     .map((p) => tickerItem(p, boxes[p.id]));
@@ -53,24 +55,17 @@ export default async function StatsPage({
   return (
     <div className={`page ${desk.bodyClass}`}>
       <Header variant="desk" desk={desk} active="stats" />
+      <JsonLd data={deskBreadcrumb(desk, { name: "Stats", path: deskHref(deskSlug, "stats") })} />
       <Ticker items={ticker} />
       <main>
-        <section className="hero slim">
-          <div className="wrap hero-title">
-            <Link href={desk.href}>
-              <Seal src={desk.seal} alt={desk.channel} size={72} className="hero-seal" />
-            </Link>
-            <h1>
-              <Link href={desk.href}>{desk.channel}</Link>
-            </h1>
-          </div>
-        </section>
+        <DeskHero desk={desk} h1={deskStatsH1(desk)} />
         <section className="section">
           <div className="wrap">
             <div className="section-head">
               <div>
                 <h2>Stats</h2>
-                <p>Pick a week, then a position. PPR sits on every line. Next-week projection is the last column.</p>
+                <p>Pick a week, then a position. PPR is skill-position scoring only. No projections.</p>
+                <StatsUpdated iso={lastUpdated} />
               </div>
             </div>
             <StatsBoards

@@ -5,7 +5,7 @@ import { useMemo, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { avg, parseBox, pct, pprCell, statLine } from "@/lib/format";
 import { deskHref, playerHref } from "@/lib/desks";
-import { dash, hasSnap, isDef, pprValue } from "@/lib/scoring";
+import { dash, hasSnap, isDef, isOl, pprValue } from "@/lib/scoring";
 import type { DeskSlug, Player, WeekBox } from "@/lib/types";
 
 const POS = [
@@ -15,6 +15,7 @@ const POS = [
   ["WR", "WR"],
   ["TE", "TE"],
   ["DEF", "Defense"],
+  ["OL", "OL"],
   ["ST", "ST"],
 ] as const;
 
@@ -29,6 +30,7 @@ type Props = {
 function posMatch(p: Player, filter: string, box: WeekBox | undefined): boolean {
   if (filter === "all") return true;
   if (filter === "DEF") return isDef(p.pos);
+  if (filter === "OL") return isOl(p.pos);
   if (filter === "ST") return p.pos === "K" || !!box?.st || !!box?.ret;
   if (filter === "CFL") return (p.league || "NFL") === "CFL";
   return p.pos === filter;
@@ -67,7 +69,6 @@ function Table({
 export function StatsBoards({ players, boxes, weeks, selectedWeek, deskSlug }: Props) {
   const week = selectedWeek;
   const [filter, setFilter] = useState<(typeof POS)[number][0]>("all");
-  const next = week + 1;
 
   const nfl = useMemo(() => {
     return players.filter((p) => {
@@ -95,6 +96,15 @@ export function StatsBoards({ players, boxes, weeks, selectedWeek, deskSlug }: P
       </>
     );
   }
+
+  const passing = sorted.filter((p) => p.pos === "QB");
+  const rushing = sorted.filter((p) => {
+    const b = parseBox(boxes[p.id], p.pos);
+    return p.pos === "RB" || (p.pos === "QB" && b.ratt !== "—");
+  });
+  const receiving = sorted.filter((p) => p.pos === "WR" || p.pos === "TE");
+  const defense = sorted.filter((p) => isDef(p.pos));
+  const line = sorted.filter((p) => isOl(p.pos));
 
   return (
     <>
@@ -124,10 +134,10 @@ export function StatsBoards({ players, boxes, weeks, selectedWeek, deskSlug }: P
       </div>
       <Table
         title={`Week ${week} board`}
-        heads={["Rank", "Player", "Pos", "Pro team", "Result", "Line", "PPR", `Wk ${next} proj`]}
+        heads={["Rank", "Player", "Pos", "Pro team", "Result", "Line", "PPR"]}
         rows={sorted.map((p, i) => (
           <tr key={p.id}>
-            <td>{i + 1}</td>
+            <th scope="row">{i + 1}</th>
             <td>
               <Link href={playerHref(deskSlug, p.id)}>{p.name}</Link>
             </td>
@@ -136,21 +146,19 @@ export function StatsBoards({ players, boxes, weeks, selectedWeek, deskSlug }: P
             <td>{boxes[p.id]?.result || "—"}</td>
             <td>{statLine(p, boxes[p.id])}</td>
             <td>{pprCell(p, boxes[p.id])}</td>
-            <td>{isDef(p.pos) ? "—" : p.fantasy?.proj ?? "—"}</td>
           </tr>
         ))}
       />
+      {passing.length ? (
       <Table
         title="Passing"
-        heads={["Player", "Pos", "Team", "GP", "CMP", "ATT", "CMP%", "YDS", "AVG", "TD", "INT", "PPR", `Wk ${next} proj`]}
-        rows={sorted
-          .filter((p) => p.pos === "QB")
+        heads={["Player", "Pos", "Team", "CMP", "ATT", "CMP%", "YDS", "AVG", "TD", "INT", "PPR"]}
+        rows={passing
           .map((p) => {
             const b = parseBox(boxes[p.id], p.pos);
             return (
               <tr key={p.id}>
                 {nameCells(p)}
-                <td>1</td>
                 <td>{dash(b.cmp)}</td>
                 <td>{dash(b.att)}</td>
                 <td>{pct(b.cmp, b.att)}</td>
@@ -159,61 +167,56 @@ export function StatsBoards({ players, boxes, weeks, selectedWeek, deskSlug }: P
                 <td>{dash(b.ptd)}</td>
                 <td>{dash(b.pint)}</td>
                 <td>{pprCell(p, boxes[p.id])}</td>
-                <td>{p.fantasy?.proj ?? "—"}</td>
               </tr>
             );
           })}
       />
+      ) : null}
+      {rushing.length ? (
       <Table
         title="Rushing"
-        heads={["Player", "Pos", "Team", "GP", "ATT", "YDS", "AVG", "TD", "PPR", `Wk ${next} proj`]}
-        rows={sorted
-          .filter((p) => {
-            const b = parseBox(boxes[p.id], p.pos);
-            return p.pos === "RB" || (p.pos === "QB" && b.ratt !== "—");
-          })
+        heads={["Player", "Pos", "Team", "ATT", "YDS", "AVG", "TD", "PPR"]}
+        rows={rushing
           .map((p) => {
             const b = parseBox(boxes[p.id], p.pos);
             return (
               <tr key={p.id}>
                 {nameCells(p)}
-                <td>1</td>
                 <td>{dash(b.ratt)}</td>
                 <td>{dash(b.ryds)}</td>
                 <td>{avg(b.ryds, b.ratt)}</td>
                 <td>{dash(b.rtd)}</td>
                 <td>{pprCell(p, boxes[p.id])}</td>
-                <td>{isDef(p.pos) ? "—" : p.fantasy?.proj ?? "—"}</td>
               </tr>
             );
           })}
       />
+      ) : null}
+      {receiving.length ? (
       <Table
         title="Receiving"
-        heads={["Player", "Pos", "Team", "GP", "TGT", "REC", "YDS", "TD", "PPR", `Wk ${next} proj`]}
-        rows={sorted
-          .filter((p) => p.pos === "WR" || p.pos === "TE")
+        heads={["Player", "Pos", "Team", "TGT", "REC", "YDS", "TD", "PPR"]}
+        rows={receiving
           .map((p) => {
             const w = boxes[p.id];
             return (
               <tr key={p.id}>
                 {nameCells(p)}
-                <td>1</td>
                 <td>{dash(w?.tgt)}</td>
                 <td>{dash(w?.rec)}</td>
                 <td>{dash(w?.recYds)}</td>
                 <td>{dash(w?.recTD)}</td>
                 <td>{pprCell(p, boxes[p.id])}</td>
-                <td>{p.fantasy?.proj ?? "—"}</td>
               </tr>
             );
           })}
       />
+      ) : null}
+      {defense.length ? (
       <Table
         title="Defense"
-        heads={["Player", "Pos", "Team", "Result", "Line", "Tackles", "Sacks", "PPR"]}
-        rows={sorted
-          .filter((p) => isDef(p.pos))
+        heads={["Player", "Pos", "Team", "Result", "Line", "Tackles", "Sacks", "TFL", "PD", "INT", "FF"]}
+        rows={defense
           .map((p) => {
             const w = boxes[p.id];
             return (
@@ -223,14 +226,37 @@ export function StatsBoards({ players, boxes, weeks, selectedWeek, deskSlug }: P
                 <td>{statLine(p, w)}</td>
                 <td>{dash(w?.tackles)}</td>
                 <td>{dash(w?.sacks)}</td>
-                <td>{pprCell(p, w)}</td>
+                <td>{dash(w?.tfl)}</td>
+                <td>{dash(w?.pd)}</td>
+                <td>{dash(w?.defInt)}</td>
+                <td>{dash(w?.ff)}</td>
               </tr>
             );
           })}
       />
+      ) : null}
+      {line.length ? (
+      <Table
+        title="Offensive line"
+        heads={["Player", "Pos", "Team", "Result", "Snaps", "Line"]}
+        rows={line
+          .map((p) => {
+            const w = boxes[p.id];
+            return (
+              <tr key={p.id}>
+                {nameCells(p)}
+                <td>{w?.result || "—"}</td>
+                <td>{dash(w?.snaps)}</td>
+                <td>{dash(w?.olLine)}</td>
+              </tr>
+            );
+          })}
+      />
+      ) : null}
       <p className="footnote">
-        Projected PPR is next week&apos;s number (Week {next}). * Defense PPR uses the NFL club
-        result, not individual IDP scoring. Blank lines mean no cited box score yet.
+        PPR is offensive scoring only (reception = 1). Defense and offensive line are not given a PPR
+        number. DNP means the club played and this snapshot has no snap or box. BYE is the club bye.
+        Blank lines mean no cited box in the snapshot.
       </p>
     </>
   );

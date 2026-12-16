@@ -5,6 +5,8 @@
  *   npm run snapshot -- --week 14
  *   npm run snapshot -- --week 11 --week 12 --week 13 --week 14
  *   npm run snapshot -- --latest
+ *   npm run snapshot -- --all
+ *   npm run snapshot -- --audit-only
  *   npm run snapshot -- --map-ids
  *
  * No API keys. Writes data/weeks/YYYY/NN.json and updates gsis/espn ids on players.json.
@@ -25,6 +27,8 @@ const NFLVERSE = {
   players: "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv.gz",
   games: "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
   snaps: `https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_${SEASON}.csv.gz`,
+  rosterWeekly: `https://github.com/nflverse/nflverse-data/releases/download/weekly_rosters/roster_weekly_${SEASON}.csv`,
+  rosterWeeklyGz: `https://github.com/nflverse/nflverse-data/releases/download/weekly_rosters/roster_weekly_${SEASON}.csv.gz`,
 };
 
 const ESPN_SCOREBOARD = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard";
@@ -75,7 +79,22 @@ function displayTeam(abbr) {
   return TEAM_ABBR[abbr] || abbr;
 }
 
+function skillPos(pos) {
+  return pos === "QB" || pos === "RB" || pos === "WR" || pos === "TE";
+}
+
+function boxPlayed(box) {
+  if (!box) return false;
+  if (box.result && /^BYE\b/i.test(box.result)) return false;
+  if (box.dnp) return false;
+  if (num(box.snaps) > 0) return true;
+  if (box.pass || box.rush || box.recLine || box.olLine || box.kick) return true;
+  if (box.def && box.def !== "-" && box.def !== "—" && box.def !== "played") return true;
+  return false;
+}
+
 function parseCsv(text) {
+  if (!text || !String(text).trim()) return [];
   const rows = [];
   let row = [];
   let cur = "";
@@ -125,18 +144,31 @@ async function download(url) {
   return text;
 }
 
+async function downloadOptional(url) {
+  try {
+    return await download(url);
+  } catch (err) {
+    console.warn(`skip ${url}: ${err.message}`);
+    return "";
+  }
+}
+
 async function loadNflverse() {
-  const [statsText, playersText, gamesText, snapsText] = await Promise.all([
+  const [statsText, playersText, gamesText, snapsText, rosterText, rosterGz] = await Promise.all([
     download(NFLVERSE.stats),
     download(NFLVERSE.players),
     download(NFLVERSE.games),
     download(NFLVERSE.snaps),
+    downloadOptional(NFLVERSE.rosterWeekly),
+    downloadOptional(NFLVERSE.rosterWeeklyGz),
   ]);
+  const rosterRaw = rosterText || rosterGz;
   return {
     stats: parseCsv(statsText),
     nflPlayers: parseCsv(playersText),
     games: parseCsv(gamesText).filter((g) => Number(g.season) === SEASON),
     snaps: parseCsv(snapsText),
+    rosterWeekly: parseCsv(rosterRaw).filter((r) => !r.season || Number(r.season) === SEASON),
   };
 }
 
@@ -311,10 +343,10 @@ function buildNflverseWeek(week, sitePlayers, mapping, bundle) {
     const recTD = num(row.receiving_tds);
     const solo = num(row.def_tackles_solo);
     const ast = num(row.def_tackle_assists);
-    const tackles = solo + ast;
+    const tackles = num(row.def_tackles) || solo + ast;
     const sacks = num(row.def_sacks);
-    const tfl = num(row.def_tackles_for_loss);
-    const pd = num(row.def_pass_defended);
+    const tfl = num(row.def_tackles_for_loss) || num(row.def_tfl);
+    const pd = num(row.def_pass_defended) || num(row.def_passes_defended);
     const ints = num(row.def_interceptions);
     const kr = num(row.kickoff_returns);
     const kry = num(row.kickoff_return_yards);
@@ -339,16 +371,25 @@ function buildNflverseWeek(week, sitePlayers, mapping, bundle) {
       existing.recTD = recTD;
       existing.recLine = `${tgt} tgt, ${rec} rec, ${recYds} yds, ${recTD} TD`;
     }
-    if (tackles || sacks || tfl || pd || ints) {
+    const ff = num(row.def_forced_fumbles);
+    const qbHits = num(row.def_qb_hits ?? row.def_qbhit ?? row.def_hurries);
+    if (tackles || sacks || tfl || pd || ints || ff || qbHits) {
       const bits = [];
       if (tackles) bits.push(`${tackles} tackles`);
       if (sacks) bits.push(`${sacks} sack`);
       if (tfl) bits.push(`${tfl} TFL`);
       if (pd) bits.push(`${pd} PD`);
       if (ints) bits.push(`${ints} INT`);
+      if (ff) bits.push(`${ff} FF`);
+      if (qbHits) bits.push(`${qbHits} QBH`);
       existing.def = bits.join(", ");
       existing.tackles = tackles;
       existing.sacks = sacks;
+      existing.tfl = tfl;
+      existing.pd = pd;
+      existing.defInt = ints;
+      existing.ff = ff;
+      existing.qbHits = qbHits;
     }
     if (kr || pr) {
       const bits = [];
@@ -358,10 +399,14 @@ function buildNflverseWeek(week, sitePlayers, mapping, bundle) {
     }
     if (fgAtt || patAtt) {
       existing.kick = `${fgMade}/${fgAtt} FG, ${patMade}/${patAtt} XP`;
+      existing.fgMade = fgMade;
+      existing.fgAtt = fgAtt;
+      existing.xpMade = patMade;
+      existing.xpAtt = patAtt;
     }
 
-    const ppr = +(pprPass(pyds, ptd, pint) + pprRushRec(ryds, rtd, rec, recYds, recTD)).toFixed(1);
-    existing.ppr = ppr;
+    const skillPpr = +(pprPass(pyds, ptd, pint) + pprRushRec(ryds, rtd, rec, recYds, recTD)).toFixed(1);
+    if (att || pyds || ratt || rec || tgt) existing.ppr = skillPpr;
     existing.source = "nflverse";
     boxes[id] = existing;
   }
@@ -372,22 +417,36 @@ function buildNflverseWeek(week, sitePlayers, mapping, bundle) {
     else if (existing.pass || existing.rush || existing.recLine || existing.def || existing.kick || existing.ret) {
       existing.snaps = existing.snaps || 1;
     }
-    if (snaps.off > 0 && !existing.pass && !existing.rush && !existing.recLine && !existing.def) {
+    if (snaps.off > 0 && !existing.pass && !existing.rush && !existing.recLine) {
       existing.olLine = `${snaps.off} snaps`;
-      if (existing.ppr === "-") existing.ppr = 0;
     }
-    if (snaps.total > 0 && existing.ppr === "-") existing.ppr = 0;
     boxes[id] = existing;
   }
 
+  const bySite = new Map(sitePlayers.map((p) => [p.id, p]));
   for (const id of Object.keys(boxes)) {
     const box = boxes[id];
+    const player = bySite.get(id);
     if ((box.pass || box.rush || box.recLine || box.def || box.kick || box.ret) && !num(box.snaps)) {
       box.snaps = 1;
     }
+    const bye = Boolean(box.result && /^BYE\b/i.test(box.result));
+    const played = boxPlayed({ ...box, dnp: false });
+    if (bye) {
+      box.dnp = false;
+      box.ppr = "-";
+    } else if (!played) {
+      box.dnp = true;
+      box.ppr = "-";
+    } else {
+      box.dnp = false;
+      if (!skillPos(player?.pos)) box.ppr = "-";
+      else if (!(box.pass || box.rush || box.recLine)) box.ppr = "-";
+      else if (box.ppr === "-" || box.ppr == null || box.ppr === "") box.ppr = 0;
+    }
   }
 
-  const matched = Object.values(boxes).filter((b) => num(b.snaps) > 0 || (b.result && b.result !== "-" && b.result !== "BYE")).length;
+  const matched = Object.values(boxes).filter((b) => boxPlayed(b)).length;
   return {
     ok: true,
     source: "nflverse",
@@ -480,7 +539,7 @@ async function buildEspnWeek(week, sitePlayers, mapping) {
             source: "espn",
             espnId,
             event: game.id,
-            ppr: 0,
+            ppr: "-",
           };
           const cname = String(cat.name || cat.abbreviation || "").toLowerCase();
           if (cname.includes("pass")) {
@@ -517,14 +576,19 @@ async function buildEspnWeek(week, sitePlayers, mapping) {
             const sacks = takeStat(map, ["sacks", "sack"]);
             const pd = takeStat(map, ["passesDefended", "pd", "pdef"]);
             const tfl = takeStat(map, ["tacklesForLoss", "tfl"]);
+            const ints = takeStat(map, ["interceptions", "int"]);
             const bits = [];
             if (num(tot)) bits.push(`${tot} tackles`);
             if (num(sacks)) bits.push(`${sacks} sack`);
             if (num(tfl)) bits.push(`${tfl} TFL`);
             if (num(pd)) bits.push(`${pd} PD`);
+            if (num(ints)) bits.push(`${ints} INT`);
             existing.def = bits.join(", ") || existing.def || "played";
             existing.tackles = num(tot);
             existing.sacks = num(sacks);
+            existing.tfl = num(tfl);
+            existing.pd = num(pd);
+            existing.defInt = num(ints);
           }
           bucket[id] = existing;
         }
@@ -540,6 +604,18 @@ async function buildEspnWeek(week, sitePlayers, mapping) {
   for (const p of sitePlayers) {
     if (p.league === "CFL") continue;
     if (!bucket[p.id]) bucket[p.id] = stub();
+    const box = bucket[p.id];
+    const bye = Boolean(box.result && /^BYE\b/i.test(box.result));
+    const played = boxPlayed({ ...box, dnp: false });
+    if (bye) {
+      box.dnp = false;
+      box.ppr = "-";
+    } else if (!played) {
+      box.dnp = true;
+      box.ppr = "-";
+    } else if (!skillPos(p.pos)) {
+      box.ppr = "-";
+    }
   }
   return {
     ok: true,
@@ -592,10 +668,102 @@ function writeWeekFile(built) {
   return { file, wrote: true };
 }
 
+function stripStale(sitePlayers) {
+  let n = 0;
+  for (const p of sitePlayers) {
+    const seasonKeys = p.season && typeof p.season === "object" ? Object.keys(p.season).length : 0;
+    const fantasyKeys = p.fantasy && typeof p.fantasy === "object" ? Object.keys(p.fantasy).length : 0;
+    const weekKeys = p.weeks && typeof p.weeks === "object" ? Object.keys(p.weeks).length : 0;
+    if (seasonKeys || fantasyKeys || weekKeys) n++;
+    p.season = {};
+    p.fantasy = {};
+    delete p.weeks;
+  }
+  return n;
+}
+
+function auditGaps(sitePlayers, mapping, bundle, weekDir) {
+  const files = fs.existsSync(weekDir)
+    ? fs.readdirSync(weekDir).filter((f) => /^\d{2}\.json$/.test(f)).sort()
+    : [];
+  const byGsis = new Map();
+  for (const [id, m] of mapping) if (m.gsisId) byGsis.set(m.gsisId, id);
+  const nfl = sitePlayers.filter((p) => (p.league || "NFL") !== "CFL");
+  let snapshotMissingPlayer = 0;
+  let statsMissingFromSnapshot = 0;
+  let rosterActMissingKey = 0;
+  let emptyStub = 0;
+  const examples = {
+    snapshotMissingPlayer: [],
+    statsMissingFromSnapshot: [],
+    rosterActMissingKey: [],
+    emptyStub: [],
+  };
+  const pushEx = (bucket, item) => {
+    if (examples[bucket].length < 16) examples[bucket].push(item);
+  };
+
+  for (const file of files) {
+    const week = JSON.parse(fs.readFileSync(path.join(weekDir, file), "utf8"));
+    const n = week.week;
+    const weekStats = bundle.stats.filter(
+      (r) => Number(r.week) === n && String(r.season_type || "REG").toUpperCase() === "REG",
+    );
+    const statsIds = new Set();
+    for (const row of weekStats) {
+      const id = byGsis.get(row.player_id);
+      if (id) statsIds.add(id);
+    }
+    const rosterAct = new Set();
+    for (const row of bundle.rosterWeekly || []) {
+      if (Number(row.week) !== n) continue;
+      if (String(row.status || "").toUpperCase() !== "ACT") continue;
+      const id = byGsis.get(row.player_id || row.gsis_id);
+      if (id) rosterAct.add(id);
+    }
+    for (const p of nfl) {
+      const box = week.players?.[p.id];
+      if (!box) {
+        snapshotMissingPlayer++;
+        pushEx("snapshotMissingPlayer", `${p.id} w${n}`);
+        if (rosterAct.has(p.id)) {
+          rosterActMissingKey++;
+          pushEx("rosterActMissingKey", `${p.id} w${n}`);
+        }
+        continue;
+      }
+      const bye = Boolean(box.result && /^BYE\b/i.test(box.result));
+      const played = boxPlayed(box);
+      const stub = !played && !bye && (box.result === "-" || box.result === "—" || !box.result);
+      if (stub) {
+        emptyStub++;
+        pushEx("emptyStub", `${p.id} w${n}`);
+      }
+      if (statsIds.has(p.id) && !played && !bye) {
+        statsMissingFromSnapshot++;
+        pushEx("statsMissingFromSnapshot", `${p.id} w${n}`);
+      }
+    }
+  }
+
+  return {
+    weekFiles: files.length,
+    nflPlayers: nfl.length,
+    rosterWeeklyRows: (bundle.rosterWeekly || []).length,
+    snapshotMissingPlayer,
+    statsMissingFromSnapshot,
+    rosterActMissingKey,
+    emptyStub,
+    examples,
+  };
+}
+
 function parseArgs(argv) {
   const weeks = [];
   let latest = false;
   let mapOnly = false;
+  let all = false;
+  let auditOnly = false;
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--week" && argv[i + 1]) {
@@ -604,8 +772,16 @@ function parseArgs(argv) {
       weeks.push(Number(a.slice(7)));
     } else if (a === "--latest") latest = true;
     else if (a === "--map-ids") mapOnly = true;
+    else if (a === "--all") all = true;
+    else if (a === "--audit-only") auditOnly = true;
   }
-  return { weeks: weeks.filter((n) => Number.isInteger(n) && n >= MIN_WEEK && n <= MAX_WEEK), latest, mapOnly };
+  return {
+    weeks: weeks.filter((n) => Number.isInteger(n) && n >= MIN_WEEK && n <= MAX_WEEK),
+    latest,
+    mapOnly,
+    all,
+    auditOnly,
+  };
 }
 
 async function main() {
@@ -630,9 +806,25 @@ async function main() {
 
   if (args.mapOnly) return;
 
+  const weekDir = path.join(root, "data", "weeks", String(SEASON));
+  if (args.auditOnly) {
+    const before = auditGaps(sitePlayers, byId, bundle, weekDir);
+    console.log("Gap audit (current files):", JSON.stringify(before, null, 2));
+    return;
+  }
+
   let weeks = [...args.weeks];
+  const nflMax = Math.max(
+    0,
+    ...bundle.stats
+      .filter((r) => String(r.season_type || "REG").toUpperCase() === "REG")
+      .map((r) => Number(r.week) || 0),
+  );
+  if (args.all) {
+    weeks = [];
+    for (let n = MIN_WEEK; n <= nflMax; n++) weeks.push(n);
+  }
   if (args.latest || !weeks.length) {
-    const nflMax = Math.max(0, ...bundle.stats.map((r) => Number(r.week) || 0));
     let latestWeek = nflMax;
     try {
       const espnWeek = await espnCurrentWeek();
@@ -645,8 +837,11 @@ async function main() {
       process.exit(1);
     }
     weeks = args.latest && args.weeks.length ? [...new Set([...args.weeks, latestWeek])] : [latestWeek];
-    if (!args.weeks.length) weeks = [latestWeek];
+    if (!args.weeks.length && !args.all) weeks = [latestWeek];
   }
+
+  const before = auditGaps(sitePlayers, byId, bundle, weekDir);
+  console.log("Gap audit before:", JSON.stringify(before, null, 2));
 
   let wroteAny = false;
   for (const week of weeks) {
@@ -665,6 +860,14 @@ async function main() {
     console.log(
       `Week ${week}: source=${built.source} status=${built.status} games=${built.games} matched=${built.matched}${out.wrote ? "" : " (unchanged)"} → ${path.relative(root, out.file)}`,
     );
+  }
+
+  const after = auditGaps(sitePlayers, byId, bundle, weekDir);
+  console.log("Gap audit after:", JSON.stringify(after, null, 2));
+  const stripped = stripStale(sitePlayers);
+  if (stripped || idChanges) {
+    fs.writeFileSync(playersPath, JSON.stringify(sitePlayers, null, 2) + "\n");
+    console.log(`players.json: stripped stale season/fantasy/weeks on ${stripped} rows`);
   }
 
   const existing = fs

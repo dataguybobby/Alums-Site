@@ -1,14 +1,16 @@
 import Link from "next/link";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { JsonLd } from "@/components/JsonLd";
 import { Ticker } from "@/components/Ticker";
 import { WeekToggle } from "@/components/WeekToggle";
 import { Seal } from "@/components/Seal";
-import { bestAtPos, cupStandings, sundayKings } from "@/lib/board";
+import { bestAtPos, cupStandings, playerPath, sundayKings } from "@/lib/board";
 import { desks } from "@/lib/desks";
 import { allPlayers } from "@/lib/players";
 import { pprValue } from "@/lib/scoring";
 import { tickerItem } from "@/lib/format";
+import { websiteJsonLd } from "@/lib/seo";
 import { SITE_DESCRIPTION } from "@/lib/site";
 import { SKILL_POSITIONS } from "@/lib/types";
 import { availableWeeks, boxesForWeek, parseWeekParam, resolveDefaultWeek } from "@/lib/weeks";
@@ -41,6 +43,7 @@ export default async function HomePage({
   return (
     <div className="page network">
       <Header variant="network" active="network" />
+      <JsonLd data={websiteJsonLd()} />
       <Ticker items={ticker} />
       <main>
         <section className="hero">
@@ -63,7 +66,7 @@ export default async function HomePage({
             <div className="section-head">
               <div>
                 <h2>The cup</h2>
-                <p>Each school scores its top QB, top RB, top WR, and top TE. Four names, one total.</p>
+                <p>Each school scores its top QB, top RB, top WR, and top TE. Four names, one total. Defense is not scored.</p>
               </div>
             </div>
             <div className="table-wrap">
@@ -80,16 +83,21 @@ export default async function HomePage({
                 <tbody>
                   {cup.map((s, i) => (
                     <tr key={s.slug}>
-                      <td>{i + 1}</td>
+                      <th scope="row">{i + 1}</th>
                       <td>
                         <Link href={s.href}>{s.channel}</Link>
                       </td>
                       <td>{s.name}</td>
                       <td>{s.total.toFixed(1)}</td>
                       <td>
-                        {s.top
-                          .map((row) => `${row.pos} ${row.player?.name || "-"} ${row.ppr == null ? "-" : row.ppr}`)
-                          .join(" / ")}
+                        {s.top.map((row, idx) => (
+                          <span key={row.pos}>
+                            {idx ? " / " : ""}
+                            {row.pos}{" "}
+                            {row.player ? <Link href={playerPath(row.player)}>{row.player.name}</Link> : "-"}{" "}
+                            {row.ppr == null ? "-" : row.ppr}
+                          </span>
+                        ))}
                       </td>
                     </tr>
                   ))}
@@ -131,8 +139,10 @@ export default async function HomePage({
                         <tbody>
                           {rows.map((p, i) => (
                             <tr key={p.id}>
-                              <td>{i + 1}</td>
-                              <td>{p.name}</td>
+                              <th scope="row">{i + 1}</th>
+                              <td>
+                                <Link href={playerPath(p)}>{p.name}</Link>
+                              </td>
                               <td>{schoolName(p.school || "oregon")}</td>
                               <td>{p.team}</td>
                               <td>{boxes[p.id]?.ppr != null ? boxes[p.id].ppr : "-"}</td>
@@ -173,8 +183,10 @@ export default async function HomePage({
                     const desk = desks.find((d) => d.id === p.school);
                     return (
                       <tr key={p.id}>
-                        <td>{i + 1}</td>
-                        <td>{p.name}</td>
+                        <th scope="row">{i + 1}</th>
+                        <td>
+                          <Link href={playerPath(p)}>{p.name}</Link>
+                        </td>
                         <td>{p.pos}</td>
                         <td>
                           <Link href={desk?.href || "/"}>{schoolName(p.school || "oregon")}</Link>

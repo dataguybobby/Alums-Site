@@ -1,5 +1,5 @@
 import { getDeskBySchool } from "./desks";
-import { dash, hasSnap, isDef, isOl, pprValue } from "./scoring";
+import { dash, hasSnap, isDef, isOl, isSkill } from "./scoring";
 import type { DeskSlug, Player, WeekBox } from "./types";
 
 export type TickerItem = {
@@ -17,7 +17,12 @@ export function teamScore(box: WeekBox | undefined): string {
 
 export function statLine(player: Player, box: WeekBox | undefined): string {
   if (!hasSnap(box)) return "—";
-  if (isOl(player.pos)) return box?.olLine || "—";
+  if (isOl(player.pos)) {
+    if (box?.olLine && box.olLine !== "-" && box.olLine !== "—") return box.olLine;
+    const snaps = Number(box?.snaps);
+    if (Number.isFinite(snaps) && snaps > 0) return `${snaps} snaps`;
+    return "—";
+  }
   if (player.pos === "QB") return box?.pass && box.pass !== "-" ? box.pass : "—";
   if (player.pos === "RB") {
     const rush = box?.rush && box.rush !== "-" ? box.rush : "";
@@ -37,11 +42,14 @@ export function statLine(player: Player, box: WeekBox | undefined): string {
 }
 
 export function pprCell(player: Player, box: WeekBox | undefined): string {
-  if (isDef(player.pos) || !player.fantasyRelevant) {
-    return `${teamScore(box)}*`;
-  }
-  if (box?.ppr != null && box.ppr !== "") return String(box.ppr);
-  return "—";
+  if (!isSkill(player.pos)) return "—";
+  if (!box || box.ppr == null || box.ppr === "" || box.ppr === "-" || box.ppr === "—") return "—";
+  return String(box.ppr);
+}
+
+function tickerPpr(box: WeekBox | undefined): string {
+  if (!box || box.ppr == null || box.ppr === "" || box.ppr === "-" || box.ppr === "—") return "";
+  return ` · ${box.ppr} PPR`;
 }
 
 function tickerRest(player: Player, box: WeekBox | undefined): string {
@@ -49,19 +57,22 @@ function tickerRest(player: Player, box: WeekBox | undefined): string {
   if ((player.league || "NFL") === "CFL") {
     return `${tag} · CFL · ${box?.result || box?.note || "—"}`;
   }
-  if (player.pos === "QB") return `${tag} · ${box?.pass || "—"} · ${pprValue(box)} PPR`;
+  if (player.pos === "QB") return `${tag} · ${box?.pass || "—"}` + tickerPpr(box);
   if (player.pos === "RB") {
     const rush = box?.rush && box.rush !== "—" ? box.rush : box?.note || "—";
-    return `${tag} · ${rush} · ${pprValue(box)} PPR`;
+    return `${tag} · ${rush}` + tickerPpr(box);
   }
   if (player.pos === "WR" || player.pos === "TE") {
-    return `${tag} · ${box?.recLine || box?.note || "—"} · ${pprValue(box)} PPR`;
+    return `${tag} · ${box?.recLine || box?.note || "—"}` + tickerPpr(box);
   }
-  if (player.pos === "K") return `${tag} · ${box?.kick || box?.note || "—"} · ${pprValue(box)} PPR`;
+  if (player.pos === "K") return `${tag} · ${box?.kick || box?.note || "—"}`;
   if (isDef(player.pos)) {
     const def = box?.def || box?.note || "—";
     const st = box?.st ? ` · ST ${box.st}` : "";
-    return `${tag} · ${def}${st} · team ${teamScore(box)}*`;
+    return `${tag} · ${def}${st}`;
+  }
+  if (isOl(player.pos)) {
+    return `${tag} · ${box?.olLine || box?.result || "—"}`;
   }
   return `${tag} · ${box?.note || box?.result || "—"}`;
 }
@@ -119,10 +130,6 @@ export function avg(yds: string, att: string): string {
   const y = Number(att);
   if (!y || Number.isNaN(x) || Number.isNaN(y)) return "—";
   return (x / y).toFixed(1);
-}
-
-export function newsHref(item: { href?: string; title: string }): string {
-  return item.href || `https://www.espn.com/search/_/q/${encodeURIComponent(item.title)}`;
 }
 
 export function roleLabel(player: Player): string {
