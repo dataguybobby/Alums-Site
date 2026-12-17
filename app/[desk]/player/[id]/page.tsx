@@ -13,6 +13,7 @@ import {
   getAnyPlayer,
   getHistoryPlayer,
   isFormerPlayer,
+  lastTeamOnFile,
   playerSeasonRows,
 } from "@/lib/history";
 import { newsArticleHref, newsForPlayerDesk } from "@/lib/news";
@@ -29,7 +30,7 @@ import {
   playerPageDescription,
   playerPageTitle,
 } from "@/lib/seo";
-import { canonicalTeam } from "@/lib/teams";
+import { canonicalTeam, nflTeamName } from "@/lib/teams";
 import { SEASON_YEAR } from "@/lib/site";
 import type { DeskSlug } from "@/lib/types";
 import { availableWeeks, boxesForWeek, resolveDefaultWeek } from "@/lib/weeks";
@@ -69,7 +70,13 @@ export default async function PlayerPage({
   const isCfl = (player.league || "NFL") === "CFL";
   const deskSlug = desk.slug as DeskSlug;
   const years = experienceYears(player);
-  const kickerBits = [player.teamName || canonicalTeam(player.team)].filter(Boolean);
+  const lastTeam = lastTeamOnFile(player.id);
+  const kickerTeam = former
+    ? lastTeam
+      ? nflTeamName(lastTeam.team, lastTeam.year)
+      : ""
+    : player.teamName || canonicalTeam(player.team);
+  const kickerBits = [kickerTeam].filter(Boolean);
   if (hasValue(player.jersey)) kickerBits.push(`#${player.jersey}`);
   if (former) kickerBits.push("former");
 

@@ -1,7 +1,7 @@
 import { deskHref, playerHref, schoolTree, weekHref } from "./desks";
 import { experienceYears } from "./experience";
 import { article, countNoun, hasValue } from "./grammar";
-import { getHistoryPlayer } from "./history";
+import { lastTeamOnFile } from "./history";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL, SEASON_YEAR } from "./site";
 import { canonicalTeam, formerPlayerBio } from "./teams";
 import type { Desk, DeskSlug, Player } from "./types";
@@ -224,13 +224,12 @@ export function factualBio(player: Player, schoolName: string): string | null {
 }
 
 function formerBio(player: Player, schoolName: string): string {
-  const last = getHistoryPlayer(player.id)?.seasons.at(-1);
+  const last = lastTeamOnFile(player.id);
   if (!last || !player.pos) {
     const bits = [`${player.name} was ${article(player.pos)} ${player.pos}.`, `Played at ${schoolName}.`];
     return bits.join(" ");
   }
-  const team = last.teams[last.teams.length - 1] || "";
-  return formerPlayerBio(player.name, player.pos, schoolName, last.year, team);
+  return formerPlayerBio(player.name, player.pos, schoolName, last.year, last.team);
 }
 
 export function moreAlumni(players: Player[], current: Player, n = 8): Player[] {

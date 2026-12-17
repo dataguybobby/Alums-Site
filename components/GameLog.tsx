@@ -1,5 +1,6 @@
 import { parseBox } from "@/lib/format";
 import { dash, isDef, isOl, stored } from "@/lib/scoring";
+import { canonicalizeTeamsInText } from "@/lib/teams";
 import { weekLabel } from "@/lib/season";
 import type { Player, WeekBox } from "@/lib/types";
 import type { WeekRow } from "@/lib/season";
@@ -20,7 +21,7 @@ export function gameResult(box: WeekBox | undefined, blankMissing = false): stri
   if (label === "BYE") return "BYE";
   if (label === "DNP") {
     const result = box?.result && box.result !== "-" && box.result !== "—" ? box.result : "";
-    if (result) return `DNP · ${result}`;
+    if (result) return `DNP · ${canonicalizeTeamsInText(result)}`;
     return "DNP";
   }
   return cell(box?.result, blankMissing);

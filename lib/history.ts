@@ -55,6 +55,15 @@ export function getHistoryPlayer(id: string): HistoryPlayer | undefined {
   return historyIndex().get(id);
 }
 
+/** Last regular-season team on file — same code the former-player bio uses. */
+export function lastTeamOnFile(id: string): { year: number; team: string } | undefined {
+  const last = getHistoryPlayer(id)?.seasons.at(-1);
+  if (!last) return undefined;
+  const team = last.teams[last.teams.length - 1] || "";
+  if (!team) return undefined;
+  return { year: last.year, team };
+}
+
 export function parseSeasonYear(raw: string): number | null {
   const year = Number(raw);
   if (!Number.isInteger(year) || year < HISTORY_START_YEAR || year > SEASON_YEAR) return null;

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { rankPerformers } from "@/lib/board";
 import { playerHref } from "@/lib/desks";
 import { pprCell, statLine } from "@/lib/format";
+import { canonicalizeTeamsInText } from "@/lib/teams";
 import type { DeskSlug, Player, WeekBox } from "@/lib/types";
 
 type Props = {
@@ -29,7 +30,9 @@ export function WeekBoard({ players, boxes, deskSlug, blankMissing = false }: Pr
           </tr>
         </thead>
         <tbody>
-          {performers.map((player, i) => (
+          {performers.map((player, i) => {
+            const result = boxes[player.id]?.result;
+            return (
             <tr key={player.id}>
               <th scope="row">{i + 1}</th>
               <td>
@@ -37,11 +40,12 @@ export function WeekBoard({ players, boxes, deskSlug, blankMissing = false }: Pr
               </td>
               <td>{player.pos}</td>
               <td>{player.team}</td>
-              <td>{boxes[player.id]?.result || empty}</td>
+              <td>{result ? canonicalizeTeamsInText(result) : empty}</td>
               <td>{statLine(player, boxes[player.id])}</td>
               <td>{pprCell(player, boxes[player.id])}</td>
             </tr>
-          ))}
+            );
+          })}
         </tbody>
       </table>
     </div>

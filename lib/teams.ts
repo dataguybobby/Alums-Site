@@ -3,6 +3,7 @@ import { article, fixCountNouns } from "./grammar";
 const TEAM_CANON: Record<string, string> = {
   WAS: "WSH",
   JAC: "JAX",
+  LA: "LAR",
 };
 
 const TEAM_NAMES: Record<string, string> = {
@@ -90,7 +91,7 @@ export function formerPlayerBio(
 }
 
 export function canonicalizeTeamsInText(text: string): string {
-  return text.replace(/\bWAS\b/g, "WSH").replace(/\bJAC\b/g, "JAX");
+  return text.replace(/\bWAS\b/g, "WSH").replace(/\bJAC\b/g, "JAX").replace(/\bLA\b/g, "LAR");
 }
 
 export function formatStatText(value: unknown): string {
