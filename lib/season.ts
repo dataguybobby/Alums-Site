@@ -1,4 +1,4 @@
-import { isDef, isOl, isSkill, num, pprValue } from "./scoring";
+import { isDef, isOl, isSkill, num, pprValue, signedYds } from "./scoring";
 import type { Player, WeekBox } from "./types";
 
 export type WeekRow = { week: number; box: WeekBox | undefined };
@@ -53,13 +53,12 @@ export function weekLabel(box: WeekBox | undefined): "BYE" | "DNP" | "played" | 
 function parsePass(box: WeekBox | undefined) {
   const pass = String(box?.pass || "");
   const cmpm = pass.match(/(\d+)\s*\/\s*(\d+)/);
-  const yds = pass.match(/(\d+)\s*yds/i);
   const td = pass.match(/(\d+)\s*TD/i);
   const ints = pass.match(/(\d+)\s*INT/i);
   return {
     cmp: cmpm ? num(cmpm[1]) : 0,
     att: cmpm ? num(cmpm[2]) : 0,
-    passYds: yds ? num(yds[1]) : 0,
+    passYds: signedYds(pass),
     passTd: td ? num(td[1]) : 0,
     ints: ints ? num(ints[1]) : 0,
   };
@@ -68,11 +67,10 @@ function parsePass(box: WeekBox | undefined) {
 function parseRush(box: WeekBox | undefined) {
   const rush = String(box?.rush || "");
   const att = rush.match(/(\d+)\s*att/i);
-  const yds = rush.match(/(\d+)\s*yds/i);
   const td = rush.match(/(\d+)\s*TD/i);
   return {
     rushAtt: att ? num(att[1]) : 0,
-    rushYds: yds ? num(yds[1]) : 0,
+    rushYds: signedYds(rush),
     rushTd: td ? num(td[1]) : num(box?.rushTD),
   };
 }

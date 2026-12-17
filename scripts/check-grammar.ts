@@ -6,6 +6,7 @@ if (article("OT") !== "an") errors.push("OT should take an");
 if (article("OLB") !== "an") errors.push("OLB should take an");
 if (article("QB") !== "a") errors.push("QB should take a");
 if (article("WR") !== "a") errors.push("WR should take a");
+if (article("RB") !== "an") errors.push("RB should take an");
 if (countNoun(1, "season") !== "1 season") errors.push("1 season");
 if (countNoun(2, "season") !== "2 seasons") errors.push("2 seasons");
 if (countNoun(1, "tackle") !== "1 tackle") errors.push("1 tackle");

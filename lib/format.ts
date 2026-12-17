@@ -1,6 +1,6 @@
 import { getDeskBySchool } from "./desks";
 import { countNoun } from "./grammar";
-import { dash, hasSnap, isDef, isOl, isSkill, stored } from "./scoring";
+import { dash, hasSnap, isDef, isOl, isSkill, signedYdsToken, stored } from "./scoring";
 import { canonicalTeam, formatStatText } from "./teams";
 import type { DeskSlug, Player, WeekBox } from "./types";
 
@@ -93,27 +93,28 @@ export function tickerItem(player: Player, box: WeekBox | undefined): TickerItem
 export function parseBox(box: WeekBox | undefined, pos: string) {
   const pass = String(box?.pass || "");
   const cmpm = pass.match(/(\d+)\s*\/\s*(\d+)/);
-  const yds = pass.match(/(\d+)\s*yds/i);
+  const yds = signedYdsToken(pass);
   const td = pass.match(/(\d+)\s*TD/i);
   const ints = pass.match(/(\d+)\s*INT/i);
   const rush = String(box?.rush || "");
   const ratt = rush.match(/(\d+)\s*att/i);
-  const ryds = rush.match(/(\d+)\s*yds/i);
+  const ryds = signedYdsToken(rush);
   const rtd = rush.match(/(\d+)\s*TD/i);
   const recLine = String(box?.recLine || "");
   const recm = recLine.match(/(\d+)\s*rec/i);
+  const recYdsToken = signedYdsToken(recLine);
   const passer = pos === "QB";
   return {
     cmp: passer && cmpm ? cmpm[1] : "—",
     att: passer && cmpm ? cmpm[2] : "—",
-    pyds: passer ? (yds ? yds[1] : "—") : "—",
+    pyds: passer ? (yds ?? "—") : "—",
     ptd: passer ? (td ? td[1] : "—") : "—",
     pint: passer ? (ints ? ints[1] : "—") : "—",
     ratt: ratt ? ratt[1] : "—",
-    ryds: ryds ? ryds[1] : "—",
+    ryds: ryds ?? "—",
     rtd: rtd ? rtd[1] : box?.rushTD != null ? String(box.rushTD) : "—",
     rec: recm ? recm[1] : box?.rec != null ? String(box.rec) : "—",
-    recy: box?.recYds != null ? String(box.recYds) : "—",
+    recy: box?.recYds != null ? String(box.recYds) : recYdsToken ?? "—",
     rectd: box?.recTD != null ? String(box.recTD) : "—",
     tack: box?.tackles != null ? String(box.tackles) : "—",
     sack: box?.sacks != null ? String(box.sacks) : "—",

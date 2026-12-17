@@ -1,8 +1,9 @@
 import { deskHref, playerHref, schoolTree, weekHref } from "./desks";
 import { experienceYears } from "./experience";
 import { article, countNoun, hasValue } from "./grammar";
+import { getHistoryPlayer } from "./history";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL, SEASON_YEAR } from "./site";
-import { canonicalTeam } from "./teams";
+import { canonicalTeam, formerPlayerBio } from "./teams";
 import type { Desk, DeskSlug, Player } from "./types";
 import type { Metadata } from "next";
 
@@ -196,6 +197,7 @@ export function personJsonLd(player: Player, desk: Desk) {
 }
 
 export function factualBio(player: Player, schoolName: string): string | null {
+  if (player.roster === "former") return formerBio(player, schoolName);
   const bits: string[] = [];
   const team =
     player.teamName && player.teamName !== "—"
@@ -219,6 +221,16 @@ export function factualBio(player: Player, schoolName: string): string | null {
     bits.push(`${countNoun(years, "season")} in the ${league}.`);
   }
   return bits.length ? bits.join(" ") : null;
+}
+
+function formerBio(player: Player, schoolName: string): string {
+  const last = getHistoryPlayer(player.id)?.seasons.at(-1);
+  if (!last || !player.pos) {
+    const bits = [`${player.name} was ${article(player.pos)} ${player.pos}.`, `Played at ${schoolName}.`];
+    return bits.join(" ");
+  }
+  const team = last.teams[last.teams.length - 1] || "";
+  return formerPlayerBio(player.name, player.pos, schoolName, last.year, team);
 }
 
 export function moreAlumni(players: Player[], current: Player, n = 8): Player[] {

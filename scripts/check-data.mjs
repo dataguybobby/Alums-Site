@@ -55,9 +55,38 @@ for (let n = 1; n <= Math.max(0, ...weekNums); n++) {
   weeks.push(week);
 }
 
-function passYds(box) {
-  const m = String(box?.pass || "").match(/(\d+)\s*yds/i);
+function signedYds(text) {
+  const m = String(text || "").match(/(-?\d+)\s*yds/i);
   return m ? Number(m[1]) : 0;
+}
+
+function unsignedYds(text) {
+  const m = String(text || "").match(/(\d+)\s*yds/i);
+  return m ? Number(m[1]) : 0;
+}
+
+function passYds(box) {
+  return signedYds(box?.pass);
+}
+
+function loadYearWeeks(year) {
+  const dir = path.join(data, "weeks", String(year));
+  if (!fs.existsSync(dir)) return [];
+  return fs
+    .readdirSync(dir)
+    .filter((name) => /^\d{2}\.json$/.test(name))
+    .sort()
+    .map((name) => JSON.parse(fs.readFileSync(path.join(dir, name), "utf8")));
+}
+
+function rushYdsSum(playerId, year) {
+  let total = 0;
+  for (const week of loadYearWeeks(year)) {
+    const box = week.players?.[playerId];
+    if (!weekPlayed(box)) continue;
+    total += signedYds(box?.rush);
+  }
+  return total;
 }
 
 function weekPlayed(box) {
@@ -194,6 +223,59 @@ if (!fs.existsSync(historyPath)) {
   console.log(
     `ok: history ${histPlayers.length} players, seasons 2012–2025, ${snapshotGames} stored games`,
   );
+}
+
+const rushExpect = [
+  ["benson", 2026, -8],
+  ["tez-johnson", 2026, 11],
+  ["kaytron-allen", 2026, 115],
+  ["herbert", 2020, 234],
+  ["legarrette-blount", 2012, 151],
+];
+for (const [id, year, want] of rushExpect) {
+  const got = rushYdsSum(id, year);
+  if (got !== want) errors.push(`${id} ${year} rush yds ${got}, expected ${want}`);
+}
+
+let flippedNegatives = 0;
+for (let year = 2012; year <= 2026; year++) {
+  for (const week of loadYearWeeks(year)) {
+    for (const [pid, box] of Object.entries(week.players || {})) {
+      for (const field of ["pass", "rush", "recLine", "ret"]) {
+        const text = String(box?.[field] || "");
+        if (!text) continue;
+        const tokens = text.match(/-?\d+\s*yds/gi) || [];
+        for (const token of tokens) {
+          if (!token.startsWith("-")) continue;
+          flippedNegatives += 1;
+          const parsed = signedYds(token);
+          if (parsed >= 0) {
+            errors.push(`${year} w${week.week} ${pid} ${field} "${token}" negative yards summed as ${parsed}`);
+          }
+          if (unsignedYds(token) > 0 && parsed >= 0) {
+            errors.push(`${year} w${week.week} ${pid} ${field} "${token}" lost its minus`);
+          }
+        }
+      }
+    }
+  }
+}
+if (flippedNegatives < 1) errors.push("expected stored negative yardage in week boxes");
+
+const historyPlayers = fs.existsSync(historyPath)
+  ? JSON.parse(fs.readFileSync(historyPath, "utf8")).players || []
+  : [];
+function lastSeason(id) {
+  const row = historyPlayers.find((p) => p.id === id);
+  return row?.seasons?.[row.seasons.length - 1];
+}
+const snyderLast = lastSeason("adam-snyder");
+if (!snyderLast || snyderLast.year !== 2014 || snyderLast.teams[snyderLast.teams.length - 1] !== "NYG") {
+  errors.push(`adam-snyder last season ${JSON.stringify(snyderLast)}`);
+}
+const blountLast = lastSeason("legarrette-blount");
+if (!blountLast || blountLast.year !== 2018 || blountLast.teams[blountLast.teams.length - 1] !== "DET") {
+  errors.push(`legarrette-blount last season ${JSON.stringify(blountLast)}`);
 }
 
 if (errors.length) {

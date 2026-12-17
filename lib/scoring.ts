@@ -18,6 +18,17 @@ export function num(v: unknown): number {
   return Number.isFinite(n) ? n : 0;
 }
 
+/** Keep a leading minus. `/(\d+)\s*yds/` would turn "-8 yds" into 8. */
+export function signedYds(text: string | undefined | null): number {
+  const match = String(text || "").match(/(-?\d+)\s*yds/i);
+  return match ? num(match[1]) : 0;
+}
+
+export function signedYdsToken(text: string | undefined | null): string | null {
+  const match = String(text || "").match(/(-?\d+)\s*yds/i);
+  return match ? match[1] : null;
+}
+
 export function pprPass(yds: number, td: number, ints: number): number {
   return +(yds / 25 + td * 4 - ints * 2).toFixed(1);
 }
