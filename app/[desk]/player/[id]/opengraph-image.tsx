@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { OgCard } from "@/components/OgCard";
 import { isDeskSlug, requireDesk } from "@/lib/desks";
-import { getPlayer } from "@/lib/players";
+import { getAnyPlayer } from "@/lib/history";
 import { playerPageTitle } from "@/lib/seo";
 import { canonicalTeam } from "@/lib/teams";
 
@@ -10,7 +10,7 @@ export const contentType = "image/png";
 
 export default async function PlayerOgImage({ params }: { params: Promise<{ desk: string; id: string }> }) {
   const { desk: slug, id } = await params;
-  const player = getPlayer(id);
+  const player = getAnyPlayer(id);
   if (!isDeskSlug(slug) || !player) {
     return new ImageResponse(<OgCard kicker="The Alums" title="The Alums" background="#111111" />, size);
   }

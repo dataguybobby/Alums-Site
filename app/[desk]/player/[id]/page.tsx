@@ -1,11 +1,20 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { CareerTable, fieldsPresent, type CareerRow } from "@/components/CareerTable";
+import { GameLog } from "@/components/GameLog";
 import { JsonLd } from "@/components/JsonLd";
 import { StatsUpdated } from "@/components/StatsUpdated";
 import { playerSeasonSummary } from "@/lib/board";
 import { isDeskSlug, playerHref, requireDesk, schoolLabel } from "@/lib/desks";
-import { parseBox } from "@/lib/format";
 import { dash, isDef, isOl } from "@/lib/scoring";
+import {
+  allPlayerPageParams,
+  careerYearsFor,
+  getAnyPlayer,
+  getHistoryPlayer,
+  isFormerPlayer,
+  playerSeasonRows,
+} from "@/lib/history";
 import { newsArticleHref, newsForPlayerDesk } from "@/lib/news";
 import { getPlayer, playersForSchool } from "@/lib/players";
 import { seasonTiles, showsPpr, sumSeason, weekLabel } from "@/lib/season";
@@ -28,13 +37,17 @@ import type { Metadata } from "next";
 
 export const revalidate = 3600;
 
+export function generateStaticParams() {
+  return allPlayerPageParams();
+}
+
 export async function generateMetadata({
   params,
 }: {
   params: Promise<{ desk: string; id: string }>;
 }): Promise<Metadata> {
   const { desk: slug, id } = await params;
-  const player = getPlayer(id);
+  const player = getAnyPlayer(id);
   if (!isDeskSlug(slug) || !player) return { title: "Player not found" };
   const desk = requireDesk(slug);
   const title = playerPageTitle(player, desk);
@@ -49,37 +62,54 @@ export default async function PlayerPage({
   const { desk: slug, id } = await params;
   if (!isDeskSlug(slug)) notFound();
   const desk = requireDesk(slug);
-  const player = getPlayer(id);
+  const player = getAnyPlayer(id);
   if (!player || player.school !== desk.id) notFound();
 
-  const weeks = await availableWeeks();
-  const fallback = await resolveDefaultWeek();
-  const current = await boxesForWeek(fallback.week);
-  const weekRows = await Promise.all(
-    weeks.map(async (n) => {
-      const packed = await boxesForWeek(n);
-      return { week: n, box: packed.boxes[player.id] };
-    }),
-  );
-  const box = current.boxes[player.id];
-  const related = newsForPlayerDesk(player);
-  const schoolmates = playersForSchool(desk.id);
-  const relatedPlayers = moreAlumni(schoolmates, player);
-  const bio = factualBio(player, desk.name);
-  const summary = playerSeasonSummary(player, weekRows);
-  const totals = sumSeason(weekRows);
-  const tiles = seasonTiles(player, totals);
-  const pprOk = showsPpr(player);
-  const def = isDef(player.pos);
-  const ol = isOl(player.pos);
+  const former = isFormerPlayer(player);
   const isCfl = (player.league || "NFL") === "CFL";
+  const deskSlug = desk.slug as DeskSlug;
   const years = experienceYears(player);
   const kickerBits = [player.teamName || canonicalTeam(player.team)].filter(Boolean);
   if (hasValue(player.jersey)) kickerBits.push(`#${player.jersey}`);
+  if (former) kickerBits.push("former");
+
+  const related = getPlayer(player.id) ? newsForPlayerDesk(player) : [];
+  const schoolmates = playersForSchool(desk.id);
+  const relatedPlayers = moreAlumni(schoolmates, player);
+  const bio = factualBio(player, desk.name);
+  const pprOk = showsPpr(player);
+  const def = isDef(player.pos);
+  const ol = isOl(player.pos);
+
+  let weekRows = playerSeasonRows(player.id, SEASON_YEAR);
+  let fallbackWeek = 0;
+  let currentBox: Awaited<ReturnType<typeof boxesForWeek>> | null = null;
+  if (!former && !isCfl) {
+    const weeks = await availableWeeks();
+    const fallback = await resolveDefaultWeek();
+    fallbackWeek = fallback.week;
+    currentBox = await boxesForWeek(fallback.week);
+    weekRows = await Promise.all(
+      weeks.map(async (n) => {
+        const packed = await boxesForWeek(n);
+        return { week: n, box: packed.boxes[player.id] };
+      }),
+    );
+  }
+
+  const box = currentBox?.boxes[player.id];
+  const summary = former
+    ? formerSummary(player)
+    : isCfl
+      ? `${player.name} plays in the CFL. The Alums stores NFL week boxes only, so CFL stats are not tracked here.`
+      : playerSeasonSummary(player, weekRows);
+  const totals = sumSeason(weekRows);
+  const tiles = seasonTiles(player, totals);
+  const career = buildCareerRows(player, former || isCfl ? undefined : weekRows);
 
   return (
     <>
-      <JsonLd data={deskBreadcrumb(desk, { name: player.name, path: playerHref(desk.slug as DeskSlug, player.id) })} />
+      <JsonLd data={deskBreadcrumb(desk, { name: player.name, path: playerHref(deskSlug, player.id) })} />
       <JsonLd data={personJsonLd(player, desk)} />
       <main>
         <section className="section">
@@ -88,15 +118,12 @@ export default async function PlayerPage({
               <div>
                 {kickerBits.length ? <div className="kicker">{kickerBits.join(" · ")}</div> : null}
                 <h1>{player.name}</h1>
-                <p className="lede-summary">
-                  {isCfl
-                    ? `${player.name} plays in the CFL. The Alums stores NFL week boxes only, so CFL stats are not tracked here.`
-                    : summary}
-                </p>
-                {isCfl ? null : <StatsUpdated iso={current.lastUpdated} />}
+                <p className="lede-summary">{summary}</p>
+                {former || isCfl ? null : <StatsUpdated iso={currentBox?.lastUpdated ?? null} />}
                 <div className="chips" style={{ marginTop: 12, display: "flex", gap: 6, flexWrap: "wrap" }}>
                   <span className="chip gold">{player.pos}</span>
-                  {hasValue(player.status) ? <span className="chip">{player.status}</span> : null}
+                  {former ? <span className="chip">No longer on an NFL roster</span> : null}
+                  {!former && hasValue(player.status) ? <span className="chip">{player.status}</span> : null}
                   {hasValue(player.draft) && !/^CFL/i.test(String(player.draft)) ? (
                     <span className="chip">{player.draft}</span>
                   ) : isCfl ? (
@@ -108,12 +135,12 @@ export default async function PlayerPage({
                   ) : null}
                 </div>
               </div>
-              {isCfl ? null : (
+              {isCfl || former ? null : (
                 <div style={{ textAlign: "right" }}>
                   {pprOk ? (
                     <div className="stat">
                       <b>{dash(box?.ppr)}</b>
-                      <span>Week {fallback.week} PPR</span>
+                      <span>Week {fallbackWeek} PPR</span>
                     </div>
                   ) : (
                     <div className="stat">
@@ -126,310 +153,171 @@ export default async function PlayerPage({
             </div>
             {bio ? <p style={{ margin: "22px 0", maxWidth: "70ch", color: "#c5d1ca" }}>{bio}</p> : null}
             {isCfl ? null : (
-            <>
-            <div className="stat-grid">
-              {tiles.map((tile) => (
-                <div className="stat-box" key={tile.label}>
-                  <b>{tile.value}</b>
-                  <span>{tile.label}</span>
-                </div>
-              ))}
-            </div>
-            <div className="grid-2" style={{ marginTop: 22 }}>
-              <div className="card pad">
-                <h2 style={{ marginBottom: 10, textTransform: "uppercase" }}>Week {fallback.week} line</h2>
-                <p>
-                  <b>Result:</b> {dash(box?.result)}
-                </p>
-                {player.pos === "QB" ? (
+              <>
+                {former ? null : (
                   <>
-                    <p>
-                      <b>Passing:</b> {dash(box?.pass)}
-                    </p>
-                    <p>
-                      <b>Rushing:</b> {dash(box?.rush)}
-                    </p>
+                    <div className="stat-grid">
+                      {tiles.map((tile) => (
+                        <div className="stat-box" key={tile.label}>
+                          <b>{tile.value}</b>
+                          <span>{tile.label}</span>
+                        </div>
+                      ))}
+                    </div>
+                    <div className="grid-2" style={{ marginTop: 22 }}>
+                      <div className="card pad">
+                        <h2 style={{ marginBottom: 10, textTransform: "uppercase" }}>Week {fallbackWeek} line</h2>
+                        <p>
+                          <b>Result:</b> {dash(box?.result)}
+                        </p>
+                        {player.pos === "QB" ? (
+                          <>
+                            <p>
+                              <b>Passing:</b> {dash(box?.pass)}
+                            </p>
+                            <p>
+                              <b>Rushing:</b> {dash(box?.rush)}
+                            </p>
+                          </>
+                        ) : null}
+                        {player.pos === "RB" || player.pos === "WR" || player.pos === "TE" ? (
+                          <>
+                            <p>
+                              <b>Rushing:</b> {dash(box?.rush)}
+                            </p>
+                            <p>
+                              <b>Receiving:</b> {dash(box?.recLine)}
+                            </p>
+                          </>
+                        ) : null}
+                        {def ? (
+                          <p>
+                            <b>Defense:</b> {dash(box?.def)}
+                          </p>
+                        ) : null}
+                        {ol ? (
+                          <p>
+                            <b>Snaps:</b> {weekLabel(box) === "played" ? dash(box?.olLine || box?.snaps) : "—"}
+                          </p>
+                        ) : null}
+                        {player.pos === "K" ? (
+                          <p>
+                            <b>Kicking:</b> {dash(box?.kick)}
+                          </p>
+                        ) : null}
+                      </div>
+                      <div className="card pad">
+                        <h2 style={{ marginBottom: 10, textTransform: "uppercase" }}>Fantasy</h2>
+                        {pprOk ? (
+                          <>
+                            <p>
+                              <b>Week PPR:</b> {dash(box?.ppr)}
+                            </p>
+                            <p>
+                              <b>Season PPR:</b> {totals.games ? totals.ppr : "—"}
+                            </p>
+                            <p className="footnote">
+                              PPR is reception = 1, pass yards/25, rush/rec yards/10, TD bonuses. No projections.
+                            </p>
+                          </>
+                        ) : (
+                          <p>
+                            Individual PPR is not applied to {def ? "defenders" : "this position"}. The week line is the
+                            stored box, not a fantasy score.
+                          </p>
+                        )}
+                      </div>
+                    </div>
                   </>
-                ) : null}
-                {player.pos === "RB" || player.pos === "WR" || player.pos === "TE" ? (
-                  <>
-                    <p>
-                      <b>Rushing:</b> {dash(box?.rush)}
-                    </p>
-                    <p>
-                      <b>Receiving:</b> {dash(box?.recLine)}
-                    </p>
-                  </>
-                ) : null}
-                {def ? (
-                  <p>
-                    <b>Defense:</b> {dash(box?.def)}
-                  </p>
-                ) : null}
-                {ol ? (
-                  <p>
-                    <b>Snaps:</b> {weekLabel(box) === "played" ? dash(box?.olLine || box?.snaps) : "—"}
-                  </p>
-                ) : null}
-                {player.pos === "K" ? (
-                  <p>
-                    <b>Kicking:</b> {dash(box?.kick)}
-                  </p>
-                ) : null}
-              </div>
-              <div className="card pad">
-                <h2 style={{ marginBottom: 10, textTransform: "uppercase" }}>Fantasy</h2>
-                {pprOk ? (
-                  <>
-                    <p>
-                      <b>Week PPR:</b> {dash(box?.ppr)}
-                    </p>
-                    <p>
-                      <b>Season PPR:</b> {totals.games ? totals.ppr : "—"}
-                    </p>
-                    <p className="footnote">PPR is reception = 1, pass yards/25, rush/rec yards/10, TD bonuses. No projections.</p>
-                  </>
-                ) : (
-                  <p>
-                    Individual PPR is not applied to {def ? "defenders" : "this position"}. The week line is the stored
-                    box, not a fantasy score.
-                  </p>
                 )}
-              </div>
-            </div>
-            <div className="section" style={{ paddingLeft: 0, paddingRight: 0 }}>
-              <div className="section-head">
-                <h2>{SEASON_YEAR} game log</h2>
-              </div>
-              <div className="table-wrap">
-                {player.pos === "QB" ? (
-                  <table className="box-grid">
-                    <thead>
-                      <tr>
-                        <th scope="col">Wk</th>
-                        <th scope="col">Result</th>
-                        <th scope="col">C/A</th>
-                        <th scope="col">Pass</th>
-                        <th scope="col">pTD</th>
-                        <th scope="col">INT</th>
-                        <th scope="col">Rush</th>
-                        <th scope="col">PPR</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {weekRows.map((row) => {
-                        const parsed = parseBox(row.box, "QB");
-                        return (
-                          <tr key={row.week}>
-                            <th scope="row">{row.week}</th>
-                            <td>{gameResult(row.box)}</td>
-                            <td>{parsed.cmp === "—" && parsed.att === "—" ? "—" : `${parsed.cmp}/${parsed.att}`}</td>
-                            <td>{parsed.pyds}</td>
-                            <td>{parsed.ptd}</td>
-                            <td>{parsed.pint}</td>
-                            <td>{dash(row.box?.rush)}</td>
-                            <td>{pprOk ? dash(row.box?.ppr) : "—"}</td>
-                          </tr>
-                        );
-                      })}
-                    </tbody>
-                  </table>
-                ) : null}
-                {player.pos === "RB" || player.pos === "WR" || player.pos === "TE" ? (
-                  <table className="box-grid">
-                    <thead>
-                      <tr>
-                        <th scope="col">Wk</th>
-                        <th scope="col">Result</th>
-                        <th scope="col">Rush</th>
-                        <th scope="col">Tgt</th>
-                        <th scope="col">Rec</th>
-                        <th scope="col">Rec yds</th>
-                        <th scope="col">Rec TD</th>
-                        <th scope="col">PPR</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {weekRows.map((row) => (
-                        <tr key={row.week}>
-                          <th scope="row">{row.week}</th>
-                          <td>{gameResult(row.box)}</td>
-                          <td>{dash(row.box?.rush)}</td>
-                          <td>{dash(row.box?.tgt)}</td>
-                          <td>{dash(row.box?.rec)}</td>
-                          <td>{dash(row.box?.recYds)}</td>
-                          <td>{dash(row.box?.recTD)}</td>
-                          <td>{dash(row.box?.ppr)}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                ) : null}
-                {def ? (
-                  <table className="box-grid">
-                    <thead>
-                      <tr>
-                        <th scope="col">Wk</th>
-                        <th scope="col">Result</th>
-                        <th scope="col">Line</th>
-                        <th scope="col">Tkl</th>
-                        <th scope="col">Sk</th>
-                        <th scope="col">TFL</th>
-                        <th scope="col">PD</th>
-                        <th scope="col">INT</th>
-                        <th scope="col">FF</th>
-                        <th scope="col">QBH</th>
-                        <th scope="col">Snaps</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {weekRows.map((row) => {
-                        const idle = weekLabel(row.box) !== "played";
-                        return (
-                          <tr key={row.week}>
-                            <th scope="row">{row.week}</th>
-                            <td>{gameResult(row.box)}</td>
-                            <td>{idle ? "—" : dash(row.box?.def)}</td>
-                            <td>{idle ? "—" : dash(row.box?.tackles)}</td>
-                            <td>{idle ? "—" : dash(row.box?.sacks)}</td>
-                            <td>{idle ? "—" : dash(row.box?.tfl)}</td>
-                            <td>{idle ? "—" : dash(row.box?.pd)}</td>
-                            <td>{idle ? "—" : dash(row.box?.defInt)}</td>
-                            <td>{idle ? "—" : dash(row.box?.ff)}</td>
-                            <td>{idle ? "—" : dash(row.box?.qbHits)}</td>
-                            <td>{idle ? "—" : dash(row.box?.snaps)}</td>
-                          </tr>
-                        );
-                      })}
-                    </tbody>
-                  </table>
-                ) : null}
-                {ol ? (
-                  <table className="box-grid">
-                    <thead>
-                      <tr>
-                        <th scope="col">Wk</th>
-                        <th scope="col">Result</th>
-                        <th scope="col">Snaps</th>
-                        <th scope="col">Line</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {weekRows.map((row) => {
-                        const idle = weekLabel(row.box) !== "played";
-                        return (
-                          <tr key={row.week}>
-                            <th scope="row">{row.week}</th>
-                            <td>{gameResult(row.box)}</td>
-                            <td>{idle ? "—" : dash(row.box?.snaps)}</td>
-                            <td>{idle ? "—" : dash(row.box?.olLine)}</td>
-                          </tr>
-                        );
-                      })}
-                    </tbody>
-                  </table>
-                ) : null}
-                {!["QB", "RB", "WR", "TE", "K"].includes(player.pos) && !def && !ol ? (
-                  <table className="box-grid">
-                    <thead>
-                      <tr>
-                        <th scope="col">Wk</th>
-                        <th scope="col">Result</th>
-                        <th scope="col">Line</th>
-                        <th scope="col">Snaps</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {weekRows.map((row) => (
-                        <tr key={row.week}>
-                          <th scope="row">{row.week}</th>
-                          <td>{gameResult(row.box)}</td>
-                          <td>{dash(row.box?.note || row.box?.kick || row.box?.olLine || row.box?.def)}</td>
-                          <td>{dash(row.box?.snaps)}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                ) : null}
-                {player.pos === "K" ? (
-                  <table className="box-grid">
-                    <thead>
-                      <tr>
-                        <th scope="col">Wk</th>
-                        <th scope="col">Result</th>
-                        <th scope="col">Kick</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {weekRows.map((row) => (
-                        <tr key={row.week}>
-                          <th scope="row">{row.week}</th>
-                          <td>{gameResult(row.box)}</td>
-                          <td>{dash(row.box?.kick)}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                ) : null}
-              </div>
-              <p className="footnote">
-                Totals are the sum of completed-week snapshots. DNP means the club played and this file has no snap or
-                box for the player. BYE is the club bye. PPR is skill-position scoring only.
-              </p>
-            </div>
-            </>
+                <CareerTable player={player} deskSlug={deskSlug} rows={career} />
+                {former ? null : (
+                  <div className="section" style={{ paddingLeft: 0, paddingRight: 0 }} id="game-log">
+                    <div className="section-head">
+                      <h2>{SEASON_YEAR} game log</h2>
+                    </div>
+                    <GameLog player={player} weekRows={weekRows} pprOk={pprOk} />
+                    <p className="footnote">
+                      Totals are the sum of completed-week snapshots. DNP means the club played and this file has no snap
+                      or box for the player. BYE is the club bye. PPR is skill-position scoring only.
+                    </p>
+                  </div>
+                )}
+              </>
             )}
-              <div className="section-head" style={{ marginTop: 24 }}>
-                <h2>News</h2>
-              </div>
-              {related.length ? (
-                related.map((n) => (
-                  <Link
-                    className="news-item card"
-                    key={n.id}
-                    href={newsArticleHref(desk.slug as DeskSlug, n)}
-                    style={{ marginBottom: 8 }}
-                  >
-                    <small>
-                      {n.tag} · {n.time}
-                    </small>
-                    <h4>{n.title}</h4>
-                  </Link>
-                ))
-              ) : (
-                <p className="empty">No tagged stories yet.</p>
-              )}
-              {relatedPlayers.length ? (
-                <div className="more-alumni">
-                  <h2>More {desk.name} alumni</h2>
-                  <ul>
-                    {relatedPlayers.map((p) => (
-                      <li key={p.id}>
-                        <Link href={playerHref(desk.slug as DeskSlug, p.id)}>{p.name}</Link>
-                        <span>
-                          {" "}
-                          · {p.pos} {canonicalTeam(p.team) || p.team}
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ) : null}
-              <p style={{ marginTop: 24 }}>
-                <Link className="more" href={desk.href}>
-                  Back to {desk.channel} →
-                </Link>
-              </p>
+            <div className="section-head" style={{ marginTop: 24 }}>
+              <h2>News</h2>
             </div>
+            {related.length ? (
+              related.map((n) => (
+                <Link
+                  className="news-item card"
+                  key={n.id}
+                  href={newsArticleHref(deskSlug, n)}
+                  style={{ marginBottom: 8 }}
+                >
+                  <small>
+                    {n.tag} · {n.time}
+                  </small>
+                  <h4>{n.title}</h4>
+                </Link>
+              ))
+            ) : (
+              <p className="empty">No tagged stories yet.</p>
+            )}
+            {relatedPlayers.length ? (
+              <div className="more-alumni">
+                <h2>More {desk.name} alumni</h2>
+                <ul>
+                  {relatedPlayers.map((p) => (
+                    <li key={p.id}>
+                      <Link href={playerHref(deskSlug, p.id)}>{p.name}</Link>
+                      <span>
+                        {" "}
+                        · {p.pos} {canonicalTeam(p.team) || p.team}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
+            <p style={{ marginTop: 24 }}>
+              <Link className="more" href={desk.href}>
+                Back to {desk.channel} →
+              </Link>
+            </p>
+          </div>
         </section>
       </main>
     </>
   );
 }
 
-function gameResult(box: { result?: string } | undefined): string {
-  const label = weekLabel(box);
-  if (label === "BYE") return "BYE";
-  if (label === "DNP") return box?.result && box.result !== "-" ? `DNP · ${box.result}` : "DNP";
-  return dash(box?.result);
+function formerSummary(player: ReturnType<typeof getAnyPlayer>): string {
+  if (!player) return "";
+  const years = careerYearsFor(player.id);
+  if (!years.length) return `${player.name} is no longer on an NFL roster.`;
+  const last = years[0];
+  const first = years[years.length - 1];
+  const span = first === last ? String(first) : `${first}–${last}`;
+  return `${player.name} is no longer on an NFL roster. The Alums has ${span} regular-season boxes.`;
+}
+
+function buildCareerRows(player: NonNullable<ReturnType<typeof getAnyPlayer>>, weekRows2026?: ReturnType<typeof playerSeasonRows>): CareerRow[] {
+  const hist = getHistoryPlayer(player.id);
+  return careerYearsFor(player.id).map((year) => {
+    const rows = year === SEASON_YEAR && weekRows2026 ? weekRows2026 : playerSeasonRows(player.id, year);
+    const season = hist?.seasons.find((row) => row.year === year);
+    const team =
+      year === SEASON_YEAR
+        ? canonicalTeam(player.team) || player.team
+        : (season?.teams || []).map((abbr) => canonicalTeam(abbr) || abbr).join("/") || "";
+    return {
+      year,
+      pos: season?.pos || player.pos,
+      team,
+      totals: sumSeason(rows),
+      present: fieldsPresent(rows),
+    };
+  });
 }

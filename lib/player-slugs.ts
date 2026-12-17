@@ -34,6 +34,7 @@ const RESERVED = new Set([
   "about",
   "player",
   "week",
+  "season",
   "fantasy",
   "players",
   "opengraph-image",

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
-import { desks, deskHref, playerHref, weekHref } from "@/lib/desks";
+import { desks, deskHref, playerHref, playerSeasonHref, weekHref } from "@/lib/desks";
+import { allHistoryPlayers, PAST_YEARS, seasonWeekNumbers, type HistoryPlayer } from "@/lib/history";
 import { editorialNews, newsArticleHref, newsForDesk } from "@/lib/news";
 import { playersForSchool } from "@/lib/players";
 import { SITE_URL } from "@/lib/site";
@@ -15,6 +16,12 @@ function stamp(iso: string | null | undefined, fallback: Date): Date {
 export default function sitemap(): MetadataRoute.Sitemap {
   const snapshot = stamp(latestSnapshotUpdated(), new Date());
   const weeks = staticWeekNumbers();
+  const historyBySchool = new Map<string, HistoryPlayer[]>();
+  for (const player of allHistoryPlayers()) {
+    const list = historyBySchool.get(player.school) || [];
+    list.push(player);
+    historyBySchool.set(player.school, list);
+  }
   const entries: MetadataRoute.Sitemap = [
     { url: SITE_URL, lastModified: snapshot, changeFrequency: "hourly", priority: 1 },
   ];
@@ -66,14 +73,62 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.65,
       });
     }
+    const currentIds = new Set<string>();
     for (const p of playersForSchool(desk.id)) {
       if ((p.league || "NFL") === "CFL") continue;
+      currentIds.add(p.id);
       entries.push({
         url: `${SITE_URL}${playerHref(slug, p.id)}`,
         lastModified: snapshot,
         changeFrequency: "daily",
         priority: 0.6,
       });
+    }
+    for (const player of historyBySchool.get(desk.id) || []) {
+      if (!currentIds.has(player.id)) {
+        entries.push({
+          url: `${SITE_URL}${playerHref(slug, player.id)}`,
+          lastModified: snapshot,
+          changeFrequency: "weekly",
+          priority: 0.5,
+        });
+      }
+      for (const season of player.seasons) {
+        entries.push({
+          url: `${SITE_URL}${playerSeasonHref(slug, player.id, season.year)}`,
+          lastModified: snapshot,
+          changeFrequency: "yearly",
+          priority: 0.4,
+        });
+      }
+    }
+    for (const year of PAST_YEARS) {
+      entries.push({
+        url: `${SITE_URL}${deskHref(slug, undefined, year)}`,
+        lastModified: snapshot,
+        changeFrequency: "yearly",
+        priority: 0.55,
+      });
+      entries.push({
+        url: `${SITE_URL}${deskHref(slug, "roster", year)}`,
+        lastModified: snapshot,
+        changeFrequency: "yearly",
+        priority: 0.45,
+      });
+      entries.push({
+        url: `${SITE_URL}${deskHref(slug, "stats", year)}`,
+        lastModified: snapshot,
+        changeFrequency: "yearly",
+        priority: 0.45,
+      });
+      for (const week of seasonWeekNumbers(year)) {
+        entries.push({
+          url: `${SITE_URL}${weekHref(slug, week, year)}`,
+          lastModified: snapshot,
+          changeFrequency: "yearly",
+          priority: 0.4,
+        });
+      }
     }
   }
   return entries;

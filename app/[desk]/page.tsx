@@ -3,14 +3,16 @@ import { notFound } from "next/navigation";
 import { HouseAd } from "@/components/HouseAd";
 import { JsonLd } from "@/components/JsonLd";
 import { Seal } from "@/components/Seal";
+import { SeasonPicker } from "@/components/SeasonPicker";
 import { StatsUpdated } from "@/components/StatsUpdated";
+import { WeekBoard } from "@/components/WeekBoard";
 import { WeekToggle } from "@/components/WeekToggle";
-import { deskWeekSummary, rankPerformers } from "@/lib/board";
-import { deskHref, isDeskSlug, playerHref, requireDesk, weekHref } from "@/lib/desks";
-import { pprCell, statLine } from "@/lib/format";
+import { deskWeekSummary } from "@/lib/board";
+import { deskHref, isDeskSlug, requireDesk, weekHref } from "@/lib/desks";
 import { newsArticleHref, newsForDesk } from "@/lib/news";
 import { deskCounts, playersForSchool } from "@/lib/players";
 import { deskBreadcrumb, deskHomeH1, deskHomeTitle, deskWeekPath, pageMetadata } from "@/lib/seo";
+import { SEASON_YEAR } from "@/lib/site";
 import { availableWeeks, boxesForWeek, getStaticWeek, parseWeekParam, resolveDefaultWeek } from "@/lib/weeks";
 import type { DeskSlug } from "@/lib/types";
 import type { Metadata } from "next";
@@ -59,7 +61,6 @@ export default async function DeskHomePage({
   const { boxes, status, lastUpdated } = await boxesForWeek(week);
   const players = playersForSchool(desk.id);
   const counts = deskCounts(desk.id);
-  const performers = rankPerformers(players, boxes);
   const news = newsForDesk(desk.id);
   const featured = news.find((n) => n.featured) || news[0];
   const rest = news.filter((n) => n !== featured).slice(0, 4);
@@ -105,6 +106,7 @@ export default async function DeskHomePage({
         />
         <section className="section">
           <div className="wrap">
+            <SeasonPicker deskSlug={deskSlug} year={SEASON_YEAR} />
             <div className="section-head">
               <div>
                 <h2>Week {week} board</h2>
@@ -126,36 +128,7 @@ export default async function DeskHomePage({
               selected={week}
               hrefFor={(n) => deskWeekPath(desk, n, fallback.week, Boolean(getStaticWeek(n)))}
             />
-            <div className="table-wrap">
-              <table>
-                <thead>
-                  <tr>
-                    <th scope="col">Rank</th>
-                    <th scope="col">Player</th>
-                    <th scope="col">Pos</th>
-                    <th scope="col">Pro team</th>
-                    <th scope="col">Result</th>
-                    <th scope="col">Line</th>
-                    <th scope="col">PPR</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {performers.map((p, i) => (
-                    <tr key={p.id}>
-                      <th scope="row">{i + 1}</th>
-                      <td>
-                        <Link href={playerHref(deskSlug, p.id)}>{p.name}</Link>
-                      </td>
-                      <td>{p.pos}</td>
-                      <td>{p.team}</td>
-                      <td>{boxes[p.id]?.result || "—"}</td>
-                      <td>{statLine(p, boxes[p.id])}</td>
-                      <td>{pprCell(p, boxes[p.id])}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+            <WeekBoard players={players} boxes={boxes} deskSlug={deskSlug} />
             <p className="coverage-note">
               This desk currently tracks {nflCount} {desk.name} alumni on NFL rosters.
             </p>

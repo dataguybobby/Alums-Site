@@ -38,28 +38,28 @@ export function socialMeta(title: string, description: string, url: string): Pic
   };
 }
 
-export function deskHomeTitle(desk: Desk): string {
-  return `${desk.name} Players in the NFL (${SEASON_YEAR}) · ${desk.channel}`;
+export function deskHomeTitle(desk: Desk, year: number = SEASON_YEAR): string {
+  return `${desk.name} Players in the NFL (${year}) · ${desk.channel}`;
 }
 
-export function deskHomeH1(desk: Desk): string {
-  return `${schoolTree(desk)} in the NFL: ${SEASON_YEAR} roster`;
+export function deskHomeH1(desk: Desk, year: number = SEASON_YEAR): string {
+  return `${schoolTree(desk)} in the NFL: ${year} roster`;
 }
 
-export function deskRosterTitle(desk: Desk): string {
-  return `${schoolTree(desk)} NFL roster (${SEASON_YEAR}) · ${desk.channel}`;
+export function deskRosterTitle(desk: Desk, year: number = SEASON_YEAR): string {
+  return `${schoolTree(desk)} NFL roster (${year}) · ${desk.channel}`;
 }
 
-export function deskRosterH1(desk: Desk): string {
-  return `${schoolTree(desk)} NFL roster (${SEASON_YEAR})`;
+export function deskRosterH1(desk: Desk, year: number = SEASON_YEAR): string {
+  return `${schoolTree(desk)} NFL roster (${year})`;
 }
 
-export function deskStatsTitle(desk: Desk): string {
-  return `${schoolTree(desk)} NFL stats (${SEASON_YEAR}) · ${desk.channel}`;
+export function deskStatsTitle(desk: Desk, year: number = SEASON_YEAR): string {
+  return `${schoolTree(desk)} NFL stats (${year}) · ${desk.channel}`;
 }
 
-export function deskStatsH1(desk: Desk): string {
-  return `${schoolTree(desk)} NFL stats (${SEASON_YEAR})`;
+export function deskStatsH1(desk: Desk, year: number = SEASON_YEAR): string {
+  return `${schoolTree(desk)} NFL stats (${year})`;
 }
 
 export function deskNewsTitle(desk: Desk): string {
@@ -90,21 +90,32 @@ export function deskAboutTitle(desk: Desk): string {
   return `About The Alums · ${desk.channel}`;
 }
 
-export function deskWeekTitle(desk: Desk, week: number): string {
-  return `${schoolTree(desk)} NFL Week ${week} recap (${SEASON_YEAR}) · ${desk.channel}`;
+export function deskWeekTitle(desk: Desk, week: number, year: number = SEASON_YEAR): string {
+  return `${schoolTree(desk)} NFL Week ${week} recap (${year}) · ${desk.channel}`;
 }
 
-export function deskWeekH1(desk: Desk, week: number): string {
-  return `${schoolTree(desk)} in the NFL: Week ${week} recap`;
+export function deskWeekH1(desk: Desk, week: number, year: number = SEASON_YEAR): string {
+  return year === SEASON_YEAR
+    ? `${schoolTree(desk)} in the NFL: Week ${week} recap`
+    : `${schoolTree(desk)} in the NFL: ${year} Week ${week} recap`;
 }
 
 export function playerPageTitle(player: Player, desk: Desk): string {
   const team = player.teamName || canonicalTeam(player.team) || player.team;
-  return `${player.name} stats: ${player.pos}, ${team} · ${desk.name} alum`;
+  const bits = [player.pos, team].filter(Boolean);
+  const former = player.roster === "former" ? " · former" : "";
+  return `${player.name} stats: ${bits.join(", ")}${former} · ${desk.name} alum`;
 }
 
 export function playerPageDescription(player: Player, desk: Desk): string {
+  if (player.roster === "former") {
+    return `${player.name} is a ${desk.name} alum who is no longer on an NFL roster.`;
+  }
   return factualBio(player, desk.name) || `${player.name} is ${article(player.pos)} ${player.pos} and a ${desk.name} alum.`;
+}
+
+export function playerSeasonTitle(player: Player, desk: Desk, year: number): string {
+  return `${player.name} ${year} game log · ${desk.channel}`;
 }
 
 export function pageMetadata(title: string, description: string, url: string, extra?: Metadata): Metadata {
@@ -129,10 +140,14 @@ export function breadcrumbJsonLd(items: Array<{ name: string; path: string }>) {
   };
 }
 
-export function deskBreadcrumb(desk: Desk, leaf?: { name: string; path: string }) {
+export function deskBreadcrumb(desk: Desk, leaf?: { name: string; path: string }, year?: number) {
+  const past = year && year !== SEASON_YEAR;
   const items = [
     { name: SITE_NAME, path: "/" },
-    { name: desk.channel, path: deskHref(desk.slug as DeskSlug) },
+    {
+      name: past ? `${desk.channel} ${year}` : desk.channel,
+      path: deskHref(desk.slug as DeskSlug, undefined, year),
+    },
   ];
   if (leaf) items.push(leaf);
   return breadcrumbJsonLd(items);
@@ -213,7 +228,17 @@ export function moreAlumni(players: Player[], current: Player, n = 8): Player[] 
   return [...same, ...rest].slice(0, n);
 }
 
-export function deskWeekPath(desk: Desk, week: number, currentWeek: number, completed: boolean): string {
+export function deskWeekPath(
+  desk: Desk,
+  week: number,
+  currentWeek: number,
+  completed: boolean,
+  year?: number,
+): string {
+  if (year && year !== SEASON_YEAR) {
+    if (week === currentWeek) return deskHref(desk.slug as DeskSlug, undefined, year);
+    return weekHref(desk.slug as DeskSlug, week, year);
+  }
   if (completed && week !== currentWeek) return weekHref(desk.slug as DeskSlug, week);
   if (week === currentWeek) return desk.href;
   return `${desk.href}?week=${week}`;

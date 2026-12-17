@@ -1,6 +1,6 @@
 import { getDeskBySchool } from "./desks";
 import { countNoun } from "./grammar";
-import { dash, hasSnap, isDef, isOl, isSkill } from "./scoring";
+import { dash, hasSnap, isDef, isOl, isSkill, stored } from "./scoring";
 import { canonicalTeam, formatStatText } from "./teams";
 import type { DeskSlug, Player, WeekBox } from "./types";
 
@@ -135,6 +135,7 @@ export function avg(yds: string, att: string): string {
 }
 
 export function roleLabel(player: Player): string {
+  if (player.roster === "former") return "Former";
   if (player.roster === "practice") return "Practice squad";
   if (player.roster === "ir") return "IR";
   if (player.roster === "pup") return "PUP";
@@ -146,4 +147,4 @@ export function roleLabel(player: Player): string {
   return player.roster === "active" ? "Rotation" : player.statusLabel || player.status || "Rotation";
 }
 
-export { dash };
+export { dash, stored };

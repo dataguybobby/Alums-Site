@@ -1,9 +1,11 @@
 import { notFound } from "next/navigation";
 import { DeskHero } from "@/components/DeskHero";
 import { JsonLd } from "@/components/JsonLd";
+import { SeasonPicker } from "@/components/SeasonPicker";
 import { StatsBoards } from "@/components/StatsBoards";
 import { StatsUpdated } from "@/components/StatsUpdated";
 import { deskHref, isDeskSlug, requireDesk } from "@/lib/desks";
+import { SEASON_YEAR } from "@/lib/site";
 import { playersForSchool } from "@/lib/players";
 import { deskBreadcrumb, deskStatsH1, deskStatsTitle, pageMetadata } from "@/lib/seo";
 import { availableWeeks, boxesForWeek, parseWeekParam, resolveDefaultWeek } from "@/lib/weeks";
@@ -52,6 +54,7 @@ export default async function StatsPage({
         <DeskHero desk={desk} h1={deskStatsH1(desk)} />
         <section className="section">
           <div className="wrap">
+            <SeasonPicker deskSlug={deskSlug} year={SEASON_YEAR} page="stats" />
             <div className="section-head">
               <div>
                 <h2>Stats</h2>

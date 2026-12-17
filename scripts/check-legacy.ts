@@ -17,6 +17,10 @@ const cases: Array<[string, string | null, string | null]> = [
   ["/producks/opengraph-image", null, null],
   ["/producks/opengraph-image/", null, null],
   ["/producks/player/herbert/opengraph-image", null, null],
+  ["/producks/season", null, null],
+  ["/producks/season/", null, null],
+  ["/producks/season/2020", null, null],
+  ["/producks/season/2020/", null, null],
 ];
 
 const errors: string[] = [];

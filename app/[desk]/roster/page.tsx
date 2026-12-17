@@ -2,8 +2,10 @@ import { notFound } from "next/navigation";
 import { DeskHero } from "@/components/DeskHero";
 import { JsonLd } from "@/components/JsonLd";
 import { RosterBrowser } from "@/components/RosterBrowser";
+import { SeasonPicker } from "@/components/SeasonPicker";
 import { deskHref, isDeskSlug, requireDesk } from "@/lib/desks";
 import { playersForSchool } from "@/lib/players";
+import { SEASON_YEAR } from "@/lib/site";
 import { deskBreadcrumb, deskRosterH1, deskRosterTitle, pageMetadata } from "@/lib/seo";
 import { boxesForWeek, resolveDefaultWeek } from "@/lib/weeks";
 import type { DeskSlug } from "@/lib/types";
@@ -43,6 +45,7 @@ export default async function RosterPage({ params }: { params: Promise<{ desk: s
         <DeskHero desk={desk} h1={deskRosterH1(desk)} />
         <section className="section">
           <div className="wrap">
+            <SeasonPicker deskSlug={deskSlug} year={SEASON_YEAR} page="roster" />
             <p className="coverage-note">
               This desk currently tracks {nflCount} {desk.name} alumni on NFL rosters.
             </p>

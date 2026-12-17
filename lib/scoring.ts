@@ -60,3 +60,9 @@ export function hasSnap(box: WeekBox | undefined): boolean {
 export function dash(v: unknown): string {
   return formatStatText(v);
 }
+
+/** Empty string when a stored field is missing — never a placeholder dash. */
+export function stored(v: unknown): string {
+  if (v == null || v === "" || v === "-" || v === "—") return "";
+  return formatStatText(v);
+}

@@ -130,6 +130,8 @@ if (!fs.existsSync(historyPath)) {
   }
 
   const expectedWeeks = (year) => (year >= 2021 ? 18 : 17);
+  const present = new Set();
+  const gamesByPlayerYear = new Map();
   for (let year = 2012; year <= 2025; year++) {
     const dir = path.join(data, "weeks", String(year));
     if (!fs.existsSync(dir)) {
@@ -161,13 +163,37 @@ if (!fs.existsSync(historyPath)) {
         errors.push(`${file} missing players`);
         continue;
       }
-      for (const pid of Object.keys(week.players)) {
+      for (const [pid, box] of Object.entries(week.players)) {
         if (!knownIds.has(pid)) errors.push(`${year} w${n} unknown player id ${pid}`);
+        present.add(`${pid}:${year}`);
+        if (box && box.result && /^BYE\b/i.test(box.result) && weekPlayed(box)) {
+          errors.push(`${year} w${n} ${pid} bye counted as a game`);
+        }
+        if (weekPlayed(box)) {
+          const key = `${pid}:${year}`;
+          gamesByPlayerYear.set(key, (gamesByPlayerYear.get(key) || 0) + 1);
+        }
       }
     }
     if (files.length < want) errors.push(`${year} has ${files.length} week files, expected ${want}`);
   }
-  console.log(`ok: history ${histPlayers.length} players, seasons 2012–2025`);
+  let pageGames = 0;
+  for (const p of histPlayers) {
+    for (const season of p.seasons || []) {
+      const key = `${p.id}:${season.year}`;
+      if (!present.has(key)) {
+        errors.push(`${p.id} listed for ${season.year} but missing from snapshots`);
+      }
+      pageGames += gamesByPlayerYear.get(key) || 0;
+    }
+  }
+  const snapshotGames = [...gamesByPlayerYear.values()].reduce((sum, n) => sum + n, 0);
+  if (pageGames !== snapshotGames) {
+    errors.push(`past-season page games ${pageGames} != snapshot games ${snapshotGames}`);
+  }
+  console.log(
+    `ok: history ${histPlayers.length} players, seasons 2012–2025, ${snapshotGames} stored games`,
+  );
 }
 
 if (errors.length) {

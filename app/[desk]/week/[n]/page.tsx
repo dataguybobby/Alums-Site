@@ -2,11 +2,13 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DeskHero } from "@/components/DeskHero";
 import { JsonLd } from "@/components/JsonLd";
+import { SeasonPicker } from "@/components/SeasonPicker";
 import { StatsUpdated } from "@/components/StatsUpdated";
+import { WeekBoard } from "@/components/WeekBoard";
 import { WeekToggle } from "@/components/WeekToggle";
 import { deskWeekSummary, rankPerformers } from "@/lib/board";
-import { deskHref, isDeskSlug, playerHref, requireDesk, weekHref } from "@/lib/desks";
-import { pprCell, statLine } from "@/lib/format";
+import { deskHref, isDeskSlug, requireDesk, weekHref } from "@/lib/desks";
+import { SEASON_YEAR } from "@/lib/site";
 import { playersForSchool } from "@/lib/players";
 import { newsArticleJsonLd } from "@/lib/news";
 import { absUrl, deskBreadcrumb, deskWeekH1, deskWeekPath, deskWeekTitle, pageMetadata } from "@/lib/seo";
@@ -87,6 +89,7 @@ export default async function WeekRecapPage({ params }: { params: Promise<{ desk
         <DeskHero desk={desk} h1={deskWeekH1(desk, selected)} />
         <section className="section">
           <div className="wrap">
+            <SeasonPicker deskSlug={deskSlug} year={SEASON_YEAR} />
             <p className="lede-summary">{summary}</p>
             <StatsUpdated iso={lastUpdated} />
             <WeekToggle
@@ -94,35 +97,8 @@ export default async function WeekRecapPage({ params }: { params: Promise<{ desk
               selected={selected}
               hrefFor={(num) => deskWeekPath(desk, num, fallback.week, Boolean(getStaticWeek(num)))}
             />
-            <div className="table-wrap" style={{ marginTop: 18 }}>
-              <table>
-                <thead>
-                  <tr>
-                    <th scope="col">Rank</th>
-                    <th scope="col">Player</th>
-                    <th scope="col">Pos</th>
-                    <th scope="col">Pro team</th>
-                    <th scope="col">Result</th>
-                    <th scope="col">Line</th>
-                    <th scope="col">PPR</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {performers.map((p, i) => (
-                    <tr key={p.id}>
-                      <th scope="row">{i + 1}</th>
-                      <td>
-                        <Link href={playerHref(deskSlug, p.id)}>{p.name}</Link>
-                      </td>
-                      <td>{p.pos}</td>
-                      <td>{p.team}</td>
-                      <td>{boxes[p.id]?.result || "—"}</td>
-                      <td>{statLine(p, boxes[p.id])}</td>
-                      <td>{pprCell(p, boxes[p.id])}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
+            <div style={{ marginTop: 18 }}>
+              <WeekBoard players={players} boxes={boxes} deskSlug={deskSlug} />
             </div>
             <p className="footnote">
               PPR is skill-position scoring only. Defense and OL show the stored box, not a fantasy total.

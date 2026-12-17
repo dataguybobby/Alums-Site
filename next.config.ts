@@ -40,9 +40,9 @@ const nextConfig: NextConfig = {
     localPatterns: [{ pathname: "/**" }],
   },
   outputFileTracingIncludes: {
-    // Current season only. Historical weeks live under data/weeks/<year>/
-    // for later visualization and must not ship with every 2026 page.
-    "/**": ["./data/weeks/2026/**/*.json"],
+    "/[desk]/player/[id]/**": ["./data/weeks/**/*.json", "./data/players-history.json"],
+    "/[desk]/season/[year]/**": ["./data/weeks/**/*.json", "./data/players-history.json"],
+    "/**": ["./data/weeks/2026/**/*.json", "./data/players-history.json"],
   },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
@@ -58,6 +58,21 @@ const nextConfig: NextConfig = {
       {
         source: `/:desk(${DESKS})/:page(roster|stats|news|draft|shop|about|index).html`,
         destination: "/:desk/:page/",
+        permanent: true,
+      },
+      {
+        source: `/:desk(${DESKS})/season/2026`,
+        destination: "/:desk/",
+        permanent: true,
+      },
+      {
+        source: `/:desk(${DESKS})/season/2026/:path*`,
+        destination: "/:desk/:path*",
+        permanent: true,
+      },
+      {
+        source: `/:desk(${DESKS})/player/:id/2026`,
+        destination: "/:desk/player/:id/",
         permanent: true,
       },
     ];

@@ -1,0 +1,95 @@
+import { notFound, redirect } from "next/navigation";
+import { DeskHero } from "@/components/DeskHero";
+import { JsonLd } from "@/components/JsonLd";
+import { SeasonPicker } from "@/components/SeasonPicker";
+import { StatsBoards } from "@/components/StatsBoards";
+import { StatsUpdated } from "@/components/StatsUpdated";
+import { deskHref, isDeskSlug, requireDesk } from "@/lib/desks";
+import {
+  allSeasonParams,
+  getSeasonWeek,
+  latestSeasonWeek,
+  parseSeasonYear,
+  playersForSchoolSeason,
+  seasonBoxes,
+  seasonWeekNumbers,
+} from "@/lib/history";
+import { deskBreadcrumb, deskStatsH1, deskStatsTitle, pageMetadata } from "@/lib/seo";
+import { parseWeekParam } from "@/lib/weeks";
+import { SEASON_YEAR } from "@/lib/site";
+import type { DeskSlug } from "@/lib/types";
+import type { Metadata } from "next";
+
+export const dynamic = "force-static";
+
+export function generateStaticParams() {
+  return allSeasonParams();
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ desk: string; year: string }>;
+}): Promise<Metadata> {
+  const { desk: slug, year: raw } = await params;
+  const year = parseSeasonYear(raw);
+  if (!isDeskSlug(slug) || year == null) return {};
+  const desk = requireDesk(slug);
+  return pageMetadata(
+    deskStatsTitle(desk, year),
+    `${year} week-by-week box scores for ${desk.name} alumni in the NFL.`,
+    deskHref(desk.slug as DeskSlug, "stats", year),
+  );
+}
+
+export default async function PastStatsPage({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ desk: string; year: string }>;
+  searchParams: Promise<{ week?: string }>;
+}) {
+  const { desk: slug, year: raw } = await params;
+  if (!isDeskSlug(slug)) notFound();
+  const year = parseSeasonYear(raw);
+  if (year == null) notFound();
+  if (year === SEASON_YEAR) redirect(deskHref(slug, "stats"));
+  const desk = requireDesk(slug);
+  const deskSlug = desk.slug as DeskSlug;
+  const query = await searchParams;
+  const weeks = seasonWeekNumbers(year);
+  const fallback = latestSeasonWeek(year);
+  const selectedWeek = parseWeekParam(query.week, fallback, weeks);
+  const players = playersForSchoolSeason(desk.id, year);
+  const boxes = seasonBoxes(year, selectedWeek);
+  const file = getSeasonWeek(year, selectedWeek);
+
+  return (
+    <>
+      <JsonLd data={deskBreadcrumb(desk, { name: "Stats", path: deskHref(deskSlug, "stats", year) }, year)} />
+      <main>
+        <DeskHero desk={desk} h1={deskStatsH1(desk, year)} homeHref={deskHref(deskSlug, undefined, year)} />
+        <section className="section">
+          <div className="wrap">
+            <SeasonPicker deskSlug={deskSlug} year={year} page="stats" />
+            <div className="section-head">
+              <div>
+                <h2>Stats</h2>
+                <p>Pick a week, then a position. PPR is skill-position scoring only. No projections.</p>
+                <StatsUpdated iso={file?.lastUpdated ?? null} />
+              </div>
+            </div>
+            <StatsBoards
+              players={players}
+              boxes={boxes}
+              weeks={weeks}
+              selectedWeek={selectedWeek}
+              deskSlug={deskSlug}
+              statsHref={deskHref(deskSlug, "stats", year)}
+            />
+          </div>
+        </section>
+      </main>
+    </>
+  );
+}

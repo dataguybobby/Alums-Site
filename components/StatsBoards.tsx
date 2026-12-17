@@ -25,6 +25,7 @@ type Props = {
   weeks: number[];
   selectedWeek: number;
   deskSlug: DeskSlug;
+  statsHref?: string;
 };
 
 function posMatch(p: Player, filter: string, box: WeekBox | undefined): boolean {
@@ -66,7 +67,7 @@ function Table({
   );
 }
 
-export function StatsBoards({ players, boxes, weeks, selectedWeek, deskSlug }: Props) {
+export function StatsBoards({ players, boxes, weeks, selectedWeek, deskSlug, statsHref }: Props) {
   const week = selectedWeek;
   const [filter, setFilter] = useState<(typeof POS)[number][0]>("all");
 
@@ -112,7 +113,7 @@ export function StatsBoards({ players, boxes, weeks, selectedWeek, deskSlug }: P
         {weeks.map((n) => (
           <Link
             key={n}
-            href={`${deskHref(deskSlug, "stats")}?week=${n}`}
+            href={`${statsHref || deskHref(deskSlug, "stats")}?week=${n}`}
             scroll={false}
             className={`filter${n === week ? " active" : ""}`}
           >

@@ -1,3 +1,4 @@
+import { SEASON_YEAR } from "./site";
 import type { DeskSlug } from "./types";
 
 export const DESK_NAV = [
@@ -21,11 +22,22 @@ export function isNetworkHome(pathname: string): boolean {
   return normalizePath(pathname) === "/";
 }
 
+export function deskNavYear(pathname: string, slug: DeskSlug): number | undefined {
+  const path = normalizePath(pathname);
+  const match = path.match(new RegExp(`^/${slug}/season/(\\d{4})/`));
+  if (!match) return undefined;
+  const year = Number(match[1]);
+  if (!Number.isInteger(year) || year === SEASON_YEAR) return undefined;
+  return year;
+}
+
 export function activeDeskNav(pathname: string, slug: DeskSlug): DeskNavKey {
   const path = normalizePath(pathname);
   const base = `/${slug}/`;
   if (!path.startsWith(base)) return "home";
-  const segment = path.slice(base.length).split("/")[0] ?? "";
+  const parts = path.slice(base.length).split("/").filter(Boolean);
+  let segment = parts[0] ?? "";
+  if (segment === "season") segment = parts[2] ?? "";
   switch (segment) {
     case "":
     case "week":

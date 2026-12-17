@@ -1,4 +1,5 @@
 import desksJson from "@/data/desks.json";
+import { SEASON_YEAR } from "./site";
 import { DESK_SLUGS, type Desk, type DeskSlug, type SchoolId } from "./types";
 
 export const desks = desksJson as Desk[];
@@ -15,12 +16,14 @@ export function getDeskBySchool(schoolId: string): Desk | undefined {
   return desks.find((d) => d.id === schoolId);
 }
 
-export function deskHref(slug: DeskSlug, page?: string): string {
-  if (!page) return `/${slug}/`;
-  return `/${slug}/${page}/`;
+export function deskHref(slug: DeskSlug, page?: string, year?: number): string {
+  const past = year && year !== SEASON_YEAR ? `season/${year}/` : "";
+  if (!page) return `/${slug}/${past}`;
+  return `/${slug}/${past}${page}/`;
 }
 
-export function weekHref(slug: DeskSlug, week: number): string {
+export function weekHref(slug: DeskSlug, week: number, year?: number): string {
+  if (year && year !== SEASON_YEAR) return `/${slug}/season/${year}/week/${week}/`;
   return `/${slug}/week/${week}/`;
 }
 
@@ -30,6 +33,11 @@ export function schoolTree(desk: Desk): string {
 
 export function playerHref(slug: DeskSlug, id: string): string {
   return `/${slug}/player/${id}/`;
+}
+
+export function playerSeasonHref(slug: DeskSlug, id: string, year: number): string {
+  if (year === SEASON_YEAR) return playerHref(slug, id);
+  return `/${slug}/player/${id}/${year}/`;
 }
 
 export function schoolName(schoolId: string): string {

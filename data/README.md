@@ -7,7 +7,7 @@ Typed JSON is the source of truth. Pages never hardcode the current week. Comple
 | `desks.json` | The five school desks (slug, colors, seal). |
 | `players.json` | Roster, bios, fantasy chips, plus `gsisId` / `espnIds` from nflverse. |
 | `weeks/2026/NN.json` | Durable week snapshots. nflverse first; ESPN only if nflverse has no rows yet. |
-| `weeks/2012`–`weeks/2025` | Historical regular-season snapshots (nflverse). Not rendered on the 2026 site yet. |
+| `weeks/2012`–`weeks/2025` | Historical regular-season snapshots (nflverse). Career tables, former player pages, and `/season/YYYY/` desks read these files. |
 | `players-history.json` | Alumni who appear on 2012–2025 NFL weekly rosters, keyed by gsis id. Current `players.json` ids are reused when the gsis matches. |
 | `history-report.json` | Pull notes: counts, unmatched rows, missing fields, college near-misses. |
 | `season.json` | Fallback `defaultWeek` if ESPN is down. Updated by the snapshot script. |
@@ -31,7 +31,7 @@ A GitHub Action (Tuesday and Friday mornings, Pacific) runs `--latest` and opens
 
 The app reads committed JSON first. ESPN is requested only for the current / in-progress week (and then only until a snapshot exists).
 
-Historical seasons (data only, no pages):
+Historical seasons (career tables, former player pages, and desk season picker):
 
 ```bash
 npm run history

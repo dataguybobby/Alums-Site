@@ -30,7 +30,9 @@ export function PlayerCard({ player, href, week, box }: Props) {
         <span className="chip">{schoolLabel(player.school, player.yearsAtSchool)}</span>
       </div>
       <div className="pc-week">
-        Week {week} PPR: {dash(box.ppr)}
+        {player.roster === "former"
+          ? "No longer on an NFL roster"
+          : `Week ${week} PPR: ${dash(box.ppr)}`}
       </div>
     </Link>
   );
