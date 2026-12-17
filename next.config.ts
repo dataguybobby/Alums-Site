@@ -40,7 +40,9 @@ const nextConfig: NextConfig = {
     localPatterns: [{ pathname: "/**" }],
   },
   outputFileTracingIncludes: {
-    "/**": ["./data/weeks/**/*.json"],
+    // Current season only. Historical weeks live under data/weeks/<year>/
+    // for later visualization and must not ship with every 2026 page.
+    "/**": ["./data/weeks/2026/**/*.json"],
   },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];

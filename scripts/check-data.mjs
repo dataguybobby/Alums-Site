@@ -105,6 +105,71 @@ for (const p of nflPlayers) {
   }
 }
 
+const historyPath = path.join(data, "players-history.json");
+if (!fs.existsSync(historyPath)) {
+  errors.push("missing data/players-history.json");
+} else {
+  const history = JSON.parse(fs.readFileSync(historyPath, "utf8"));
+  const histPlayers = Array.isArray(history.players) ? history.players : [];
+  const histIds = new Set(histPlayers.map((p) => p.id));
+  const histGsis = new Set();
+  const knownIds = new Set([...ids, ...histIds]);
+  for (const p of histPlayers) {
+    if (!p.id) errors.push("history player missing id");
+    if (!p.gsisId) errors.push(`history ${p.id} missing gsisId`);
+    if (p.gsisId) {
+      if (histGsis.has(p.gsisId)) errors.push(`history duplicate gsisId ${p.gsisId}`);
+      histGsis.add(p.gsisId);
+    }
+    if (!deskIds.has(p.school)) errors.push(`history ${p.id} unknown school ${p.school}`);
+    if ((p.league || "NFL") === "CFL") errors.push(`history ${p.id} is CFL`);
+    const current = players.find((c) => c.gsisId && c.gsisId === p.gsisId);
+    if (current && current.id !== p.id) {
+      errors.push(`history ${p.id} gsis ${p.gsisId} collides with current ${current.id}`);
+    }
+  }
+
+  const expectedWeeks = (year) => (year >= 2021 ? 18 : 17);
+  for (let year = 2012; year <= 2025; year++) {
+    const dir = path.join(data, "weeks", String(year));
+    if (!fs.existsSync(dir)) {
+      errors.push(`missing historical weeks dir ${dir}`);
+      continue;
+    }
+    const files = fs.readdirSync(dir).filter((f) => /^\d{2}\.json$/.test(f)).sort();
+    const want = expectedWeeks(year);
+    for (let n = 1; n <= want; n++) {
+      const file = path.join(dir, String(n).padStart(2, "0") + ".json");
+      if (!fs.existsSync(file)) {
+        errors.push(`missing ${year} week ${n}`);
+        continue;
+      }
+      let week;
+      try {
+        week = JSON.parse(fs.readFileSync(file, "utf8"));
+      } catch (err) {
+        errors.push(`${file} parse error: ${err.message}`);
+        continue;
+      }
+      if (week.week !== n) errors.push(`${file} week ${week.week} != ${n}`);
+      if (week.season !== year) errors.push(`${file} season ${week.season} != ${year}`);
+      if (week.source !== "nflverse") errors.push(`${file} source ${week.source}`);
+      if (!week.status) errors.push(`${file} missing status`);
+      if (!week.pulledAt) errors.push(`${file} missing pulledAt`);
+      if (week.seasonType && week.seasonType !== "REG") errors.push(`${file} seasonType ${week.seasonType}`);
+      if (!week.players || typeof week.players !== "object") {
+        errors.push(`${file} missing players`);
+        continue;
+      }
+      for (const pid of Object.keys(week.players)) {
+        if (!knownIds.has(pid)) errors.push(`${year} w${n} unknown player id ${pid}`);
+      }
+    }
+    if (files.length < want) errors.push(`${year} has ${files.length} week files, expected ${want}`);
+  }
+  console.log(`ok: history ${histPlayers.length} players, seasons 2012–2025`);
+}
+
 if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);

@@ -1,5 +1,6 @@
 # dependencies
 node_modules/
+.nflverse-cache/
 
 # next
 .next/

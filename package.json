@@ -11,6 +11,7 @@
     "typecheck": "tsc --noEmit",
     "check-data": "node scripts/check-data.mjs && node --experimental-strip-types --no-warnings scripts/check-legacy.ts && node --experimental-strip-types --no-warnings scripts/check-grammar.ts",
     "snapshot": "node scripts/snapshot-week.mjs",
+    "history": "node scripts/pull-history.mjs",
     "extract": "node scripts/extract-legacy.mjs"
   },
   "engines": {

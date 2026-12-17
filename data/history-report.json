@@ -1,0 +1,946 @@
+{
+  "source": "nflverse",
+  "pulledAt": "2026-12-17T03:42:42.696Z",
+  "seasonType": "REG",
+  "postseasonIncluded": false,
+  "seasons": [
+    {
+      "year": 2012,
+      "regWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "weekFiles": 17,
+      "games": 256,
+      "snapRows": 0,
+      "statsRows": 16729,
+      "weeklyRosterRows": 31431,
+      "players": 161,
+      "statsUnmapped": 0,
+      "unknownTeam": 0
+    },
+    {
+      "year": 2013,
+      "regWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "weekFiles": 17,
+      "games": 256,
+      "snapRows": 22821,
+      "statsRows": 16551,
+      "weeklyRosterRows": 31901,
+      "players": 167,
+      "statsUnmapped": 0,
+      "unknownTeam": 0
+    },
+    {
+      "year": 2014,
+      "regWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "weekFiles": 17,
+      "games": 256,
+      "snapRows": 22880,
+      "statsRows": 16890,
+      "weeklyRosterRows": 31964,
+      "players": 171,
+      "statsUnmapped": 0,
+      "unknownTeam": 0
+    },
+    {
+      "year": 2015,
+      "regWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "weekFiles": 17,
+      "games": 256,
+      "snapRows": 22864,
+      "statsRows": 16905,
+      "weeklyRosterRows": 32098,
+      "players": 176,
+      "statsUnmapped": 0,
+      "unknownTeam": 0
+    },
+    {
+      "year": 2016,
+      "regWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "weekFiles": 17,
+      "games": 256,
+      "snapRows": 22904,
+      "statsRows": 16840,
+      "weeklyRosterRows": 35020,
+      "players": 241,
+      "statsUnmapped": 0,
+      "unknownTeam": 0
+    },
+    {
+      "year": 2017,
+      "regWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "weekFiles": 17,
+      "games": 256,
+      "snapRows": 22876,
+      "statsRows": 16786,
+      "weeklyRosterRows": 51321,
+      "players": 233,
+      "statsUnmapped": 0,
+      "unknownTeam": 0
+    },
+    {
+      "year": 2018,
+      "regWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "weekFiles": 17,
+      "games": 256,
+      "snapRows": 22895,
+      "statsRows": 16728,
+      "weeklyRosterRows": 52238,
+      "players": 247,
+      "statsUnmapped": 0,
+      "unknownTeam": 0
+    },
+    {
+      "year": 2019,
+      "regWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "weekFiles": 17,
+      "games": 256,
+      "snapRows": 22884,
+      "statsRows": 16663,
+      "weeklyRosterRows": 51619,
+      "players": 258,
+      "statsUnmapped": 0,
+      "unknownTeam": 0
+    },
+    {
+      "year": 2020,
+      "regWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "weekFiles": 17,
+      "games": 256,
+      "snapRows": 23790,
+      "statsRows": 16774,
+      "weeklyRosterRows": 44130,
+      "players": 286,
+      "statsUnmapped": 0,
+      "unknownTeam": 0
+    },
+    {
+      "year": 2021,
+      "regWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "weekFiles": 18,
+      "games": 272,
+      "snapRows": 25271,
+      "statsRows": 18128,
+      "weeklyRosterRows": 46696,
+      "players": 296,
+      "statsUnmapped": 0,
+      "unknownTeam": 0
+    },
+    {
+      "year": 2022,
+      "regWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "weekFiles": 18,
+      "games": 271,
+      "snapRows": 25168,
+      "statsRows": 17981,
+      "weeklyRosterRows": 46163,
+      "players": 299,
+      "statsUnmapped": 0,
+      "unknownTeam": 0
+    },
+    {
+      "year": 2023,
+      "regWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "weekFiles": 18,
+      "games": 272,
+      "snapRows": 25329,
+      "statsRows": 17806,
+      "weeklyRosterRows": 45655,
+      "players": 313,
+      "statsUnmapped": 0,
+      "unknownTeam": 0
+    },
+    {
+      "year": 2024,
+      "regWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "weekFiles": 18,
+      "games": 272,
+      "snapRows": 25398,
+      "statsRows": 18130,
+      "weeklyRosterRows": 46579,
+      "players": 331,
+      "statsUnmapped": 0,
+      "unknownTeam": 0
+    },
+    {
+      "year": 2025,
+      "regWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "weekFiles": 18,
+      "games": 272,
+      "snapRows": 25396,
+      "statsRows": 18540,
+      "weeklyRosterRows": 46849,
+      "players": 371,
+      "statsUnmapped": 0,
+      "unknownTeam": 0
+    }
+  ],
+  "unmatched": {
+    "noGsis": [],
+    "statsUnmapped": []
+  },
+  "collegeNearMiss": {
+    "Oregon State": 4705,
+    "Georgia Tech": 3352,
+    "Georgia Southern": 1300,
+    "Alabama-Birmingham": 1267,
+    "Georgia State": 849,
+    "South Alabama": 839,
+    "West Alabama": 618,
+    "Alabama State": 477,
+    "West Georgia": 412,
+    "North Alabama": 245,
+    "Alabama A&M": 214,
+    "Georgia Military": 123,
+    "Western Oregon": 104,
+    "Southern Oregon": 81,
+    "Eastern Oregon": 38,
+    "Penn State-Beaver": 19,
+    "Middle Georgia College": 7,
+    "Oregon Institute Of Technology": 4,
+    "Eastern Oregon State Univ.": 2,
+    "Penn State Beaver": 1
+  },
+  "collegeAmbiguity": [
+    {
+      "gsisId": "00-0040894",
+      "name": "Malik Benson",
+      "colleges": [
+        "Oregon",
+        "Florida State",
+        "Alabama",
+        "Hutchinson CC"
+      ]
+    },
+    {
+      "gsisId": "00-0039810",
+      "name": "Jermaine Burton",
+      "colleges": [
+        "Alabama",
+        "Georgia"
+      ]
+    },
+    {
+      "gsisId": "00-0031486",
+      "name": "Duron Carter",
+      "colleges": [
+        "Florida Atlantic",
+        "Alabama",
+        "Coffeyville CC",
+        "Ohio State"
+      ]
+    },
+    {
+      "gsisId": "00-0040048",
+      "name": "Traeshon Holden",
+      "colleges": [
+        "Oregon",
+        "Alabama"
+      ]
+    },
+    {
+      "gsisId": "00-0036040",
+      "name": "Juwan Johnson",
+      "colleges": [
+        "Oregon",
+        "Penn State"
+      ]
+    },
+    {
+      "gsisId": "00-0040374",
+      "name": "Seth McLaughlin",
+      "colleges": [
+        "Ohio State",
+        "Alabama"
+      ]
+    },
+    {
+      "gsisId": "00-0035255",
+      "name": "Kendall Sheffield",
+      "colleges": [
+        "Ohio State",
+        "Blinn College",
+        "Alabama"
+      ]
+    },
+    {
+      "gsisId": "00-0033415",
+      "name": "Maurice Smith",
+      "colleges": [
+        "Georgia",
+        "Alabama"
+      ]
+    },
+    {
+      "gsisId": "00-0037240",
+      "name": "Jameson Williams",
+      "colleges": [
+        "Alabama",
+        "Ohio State"
+      ]
+    }
+  ],
+  "missingFields": [
+    {
+      "season": 2012,
+      "field": "snap_counts",
+      "note": "file present but has no player rows"
+    },
+    {
+      "season": 2012,
+      "field": "snaps",
+      "note": "no usable snap-count rows; snaps inferred from stats when present"
+    },
+    {
+      "season": 2012,
+      "field": "pfrId",
+      "count": 1
+    },
+    {
+      "season": 2016,
+      "field": "espnId",
+      "count": 1
+    },
+    {
+      "season": 2016,
+      "field": "pfrId",
+      "count": 3
+    },
+    {
+      "season": 2017,
+      "field": "espnId",
+      "count": 1
+    },
+    {
+      "season": 2017,
+      "field": "pfrId",
+      "count": 3
+    },
+    {
+      "season": 2018,
+      "field": "espnId",
+      "count": 1
+    },
+    {
+      "season": 2018,
+      "field": "pfrId",
+      "count": 7
+    },
+    {
+      "season": 2019,
+      "field": "pfrId",
+      "count": 5
+    },
+    {
+      "season": 2020,
+      "field": "pfrId",
+      "count": 2
+    },
+    {
+      "season": 2021,
+      "field": "pfrId",
+      "count": 1
+    },
+    {
+      "season": 2022,
+      "field": "espnId",
+      "count": 1
+    },
+    {
+      "season": 2022,
+      "field": "pfrId",
+      "count": 3
+    },
+    {
+      "season": 2023,
+      "field": "espnId",
+      "count": 2
+    },
+    {
+      "season": 2023,
+      "field": "pfrId",
+      "count": 5
+    },
+    {
+      "season": 2024,
+      "field": "pfrId",
+      "count": 3
+    },
+    {
+      "season": 2025,
+      "field": "pfrId",
+      "count": 1
+    }
+  ],
+  "counts": {
+    "2012": {
+      "oregon": {
+        "current": 0,
+        "former": 25
+      },
+      "alabama": {
+        "current": 0,
+        "former": 30
+      },
+      "ohiostate": {
+        "current": 2,
+        "former": 38
+      },
+      "georgia": {
+        "current": 1,
+        "former": 39
+      },
+      "pennstate": {
+        "current": 0,
+        "former": 26
+      }
+    },
+    "2013": {
+      "oregon": {
+        "current": 0,
+        "former": 29
+      },
+      "alabama": {
+        "current": 0,
+        "former": 33
+      },
+      "ohiostate": {
+        "current": 2,
+        "former": 33
+      },
+      "georgia": {
+        "current": 2,
+        "former": 40
+      },
+      "pennstate": {
+        "current": 0,
+        "former": 28
+      }
+    },
+    "2014": {
+      "oregon": {
+        "current": 0,
+        "former": 30
+      },
+      "alabama": {
+        "current": 0,
+        "former": 41
+      },
+      "ohiostate": {
+        "current": 2,
+        "former": 30
+      },
+      "georgia": {
+        "current": 2,
+        "former": 36
+      },
+      "pennstate": {
+        "current": 1,
+        "former": 29
+      }
+    },
+    "2015": {
+      "oregon": {
+        "current": 2,
+        "former": 28
+      },
+      "alabama": {
+        "current": 0,
+        "former": 41
+      },
+      "ohiostate": {
+        "current": 2,
+        "former": 33
+      },
+      "georgia": {
+        "current": 2,
+        "former": 38
+      },
+      "pennstate": {
+        "current": 1,
+        "former": 29
+      }
+    },
+    "2016": {
+      "oregon": {
+        "current": 3,
+        "former": 36
+      },
+      "alabama": {
+        "current": 3,
+        "former": 52
+      },
+      "ohiostate": {
+        "current": 3,
+        "former": 50
+      },
+      "georgia": {
+        "current": 2,
+        "former": 50
+      },
+      "pennstate": {
+        "current": 1,
+        "former": 41
+      }
+    },
+    "2017": {
+      "oregon": {
+        "current": 5,
+        "former": 31
+      },
+      "alabama": {
+        "current": 7,
+        "former": 50
+      },
+      "ohiostate": {
+        "current": 5,
+        "former": 46
+      },
+      "georgia": {
+        "current": 2,
+        "former": 48
+      },
+      "pennstate": {
+        "current": 2,
+        "former": 37
+      }
+    },
+    "2018": {
+      "oregon": {
+        "current": 5,
+        "former": 31
+      },
+      "alabama": {
+        "current": 13,
+        "former": 50
+      },
+      "ohiostate": {
+        "current": 8,
+        "former": 46
+      },
+      "georgia": {
+        "current": 3,
+        "former": 47
+      },
+      "pennstate": {
+        "current": 4,
+        "former": 40
+      }
+    },
+    "2019": {
+      "oregon": {
+        "current": 6,
+        "former": 24
+      },
+      "alabama": {
+        "current": 16,
+        "former": 53
+      },
+      "ohiostate": {
+        "current": 13,
+        "former": 52
+      },
+      "georgia": {
+        "current": 5,
+        "former": 44
+      },
+      "pennstate": {
+        "current": 8,
+        "former": 37
+      }
+    },
+    "2020": {
+      "oregon": {
+        "current": 10,
+        "former": 22
+      },
+      "alabama": {
+        "current": 22,
+        "former": 59
+      },
+      "ohiostate": {
+        "current": 20,
+        "former": 50
+      },
+      "georgia": {
+        "current": 8,
+        "former": 47
+      },
+      "pennstate": {
+        "current": 9,
+        "former": 39
+      }
+    },
+    "2021": {
+      "oregon": {
+        "current": 13,
+        "former": 21
+      },
+      "alabama": {
+        "current": 27,
+        "former": 57
+      },
+      "ohiostate": {
+        "current": 28,
+        "former": 48
+      },
+      "georgia": {
+        "current": 12,
+        "former": 44
+      },
+      "pennstate": {
+        "current": 14,
+        "former": 32
+      }
+    },
+    "2022": {
+      "oregon": {
+        "current": 15,
+        "former": 22
+      },
+      "alabama": {
+        "current": 35,
+        "former": 47
+      },
+      "ohiostate": {
+        "current": 33,
+        "former": 38
+      },
+      "georgia": {
+        "current": 23,
+        "former": 37
+      },
+      "pennstate": {
+        "current": 21,
+        "former": 28
+      }
+    },
+    "2023": {
+      "oregon": {
+        "current": 22,
+        "former": 18
+      },
+      "alabama": {
+        "current": 45,
+        "former": 44
+      },
+      "ohiostate": {
+        "current": 40,
+        "former": 32
+      },
+      "georgia": {
+        "current": 32,
+        "former": 30
+      },
+      "pennstate": {
+        "current": 31,
+        "former": 19
+      }
+    },
+    "2024": {
+      "oregon": {
+        "current": 32,
+        "former": 16
+      },
+      "alabama": {
+        "current": 52,
+        "former": 35
+      },
+      "ohiostate": {
+        "current": 45,
+        "former": 30
+      },
+      "georgia": {
+        "current": 42,
+        "former": 25
+      },
+      "pennstate": {
+        "current": 39,
+        "former": 15
+      }
+    },
+    "2025": {
+      "oregon": {
+        "current": 52,
+        "former": 13
+      },
+      "alabama": {
+        "current": 63,
+        "former": 23
+      },
+      "ohiostate": {
+        "current": 63,
+        "former": 22
+      },
+      "georgia": {
+        "current": 62,
+        "former": 15
+      },
+      "pennstate": {
+        "current": 45,
+        "former": 13
+      }
+    }
+  },
+  "collegeAmbiguityTotal": 9,
+  "playerTotals": {
+    "historical": 893,
+    "currentAlsoOnSite": 287,
+    "formerOnly": 606
+  }
+}
