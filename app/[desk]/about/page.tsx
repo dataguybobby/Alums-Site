@@ -1,17 +1,15 @@
 import { notFound } from "next/navigation";
-import { Footer } from "@/components/Footer";
-import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
 import { deskAboutTitle, deskBreadcrumb, pageMetadata } from "@/lib/seo";
 import { deskHref, isDeskSlug, requireDesk } from "@/lib/desks";
 import { SEASON_YEAR, SITE_NAME } from "@/lib/site";
-import type { DeskSlug } from "@/lib/types";
+import { DESK_SLUGS, type DeskSlug } from "@/lib/types";
 import type { Metadata } from "next";
 
 export const revalidate = 3600;
 
 export function generateStaticParams() {
-  return [{ desk: "producks" }];
+  return DESK_SLUGS.map((desk) => ({ desk }));
 }
 
 export async function generateMetadata({
@@ -33,11 +31,9 @@ export default async function AboutPage({ params }: { params: Promise<{ desk: st
   const { desk: slug } = await params;
   if (!isDeskSlug(slug)) notFound();
   const desk = requireDesk(slug);
-  if (!desk.hasAbout) notFound();
 
   return (
-    <div className={`page ${desk.bodyClass}`}>
-      <Header variant="desk" desk={desk} active="about" />
+    <>
       <JsonLd data={deskBreadcrumb(desk, { name: "About", path: deskHref(desk.slug as DeskSlug, "about") })} />
       <main>
         <section className="section">
@@ -72,7 +68,6 @@ export default async function AboutPage({ params }: { params: Promise<{ desk: st
           </div>
         </section>
       </main>
-      <Footer compact />
-    </div>
+    </>
   );
 }

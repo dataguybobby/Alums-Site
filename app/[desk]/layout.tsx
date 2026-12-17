@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
+import { DeskChrome } from "@/components/SiteChrome";
 import { isDeskSlug, requireDesk } from "@/lib/desks";
 import { DESK_SLUGS } from "@/lib/types";
 import type { Metadata } from "next";
@@ -29,5 +30,6 @@ export default async function DeskLayout({
 }) {
   const { desk: slug } = await params;
   if (!isDeskSlug(slug)) notFound();
-  return children;
+  const desk = requireDesk(slug);
+  return <DeskChrome desk={desk}>{children}</DeskChrome>;
 }

@@ -1,11 +1,9 @@
 import Link from "next/link";
-import { Header } from "@/components/Header";
-import { Footer } from "@/components/Footer";
+import { NetworkChrome } from "@/components/SiteChrome";
 
 export default function NotFound() {
   return (
-    <div className="page network">
-      <Header variant="network" />
+    <NetworkChrome>
       <main>
         <section className="hero">
           <div className="wrap">
@@ -21,7 +19,6 @@ export default function NotFound() {
           </div>
         </section>
       </main>
-      <Footer />
-    </div>
+    </NetworkChrome>
   );
 }

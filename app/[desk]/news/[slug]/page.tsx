@@ -1,7 +1,5 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Footer } from "@/components/Footer";
-import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
 import { deskHref, isDeskSlug, playerHref, requireDesk } from "@/lib/desks";
 import { editorialNews, newsArticleHref, newsArticleJsonLd, newsBySlug } from "@/lib/news";
@@ -52,8 +50,7 @@ export default async function NewsArticlePage({
   const chips = item.playerIds.map((id) => getPlayer(id)).filter(Boolean);
 
   return (
-    <div className={`page ${desk.bodyClass}`}>
-      <Header variant="desk" desk={desk} active="news" />
+    <>
       <JsonLd data={deskBreadcrumb(desk, { name: item.title, path: url })} />
       <JsonLd data={newsArticleJsonLd(item, desk, absUrl(url))} />
       <main>
@@ -104,7 +101,6 @@ export default async function NewsArticlePage({
           </div>
         </section>
       </main>
-      <Footer compact />
-    </div>
+    </>
   );
 }

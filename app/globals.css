@@ -49,12 +49,13 @@ footer {
   align-items: center;
   justify-content: space-between;
   gap: 12px 24px;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   padding: 8px 0;
 }
 .brand {
   display: flex;
   align-items: center;
+  flex-shrink: 0;
   gap: 12px;
   font-family: var(--font-serif), "Libre Caslon Text", serif;
   font-size: 18px;
@@ -64,8 +65,15 @@ footer {
 .nav-links {
   display: flex;
   gap: 4px;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
+  min-width: 0;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.nav-links::-webkit-scrollbar {
+  display: none;
 }
 .nav-links a {
   padding: 8px 12px;
@@ -137,12 +145,19 @@ footer {
   overflow: hidden;
   min-height: 42px;
 }
+.ticker-item {
+  flex-shrink: 0;
+}
 .ticker-track {
   display: flex;
   gap: 40px;
   padding: 10px 0;
   white-space: nowrap;
-  animation: tick 260s linear infinite;
+  animation-name: tick;
+  animation-duration: var(--ticker-duration, 260s);
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-play-state: var(--ticker-play, paused);
   width: max-content;
 }
 .ticker:hover .ticker-track,

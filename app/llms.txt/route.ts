@@ -31,7 +31,7 @@ export function GET() {
     lines.push(`  Stats: ${SITE_URL}${deskHref(slug, "stats")}`);
     lines.push(`  News: ${SITE_URL}${deskHref(slug, "news")}`);
     lines.push(`  Draft: ${SITE_URL}${deskHref(slug, "draft")}`);
-    if (desk.hasAbout) lines.push(`  About: ${SITE_URL}${deskHref(slug, "about")}`);
+    lines.push(`  About: ${SITE_URL}${deskHref(slug, "about")}`);
     if (latest) lines.push(`  Latest recap: ${SITE_URL}${weekHref(slug, latest)}`);
   }
   lines.push("", "## Network", "", `- Home: ${SITE_URL}/`, `- Sitemap: ${SITE_URL}/sitemap.xml`, "");

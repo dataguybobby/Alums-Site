@@ -1,8 +1,6 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { DeskHero } from "@/components/DeskHero";
-import { Footer } from "@/components/Footer";
-import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
 import { deskHref, isDeskSlug, requireDesk } from "@/lib/desks";
 import { newsArticleHref, newsForDesk } from "@/lib/news";
@@ -36,8 +34,7 @@ export default async function NewsPage({ params }: { params: Promise<{ desk: str
   const news = newsForDesk(desk.id);
 
   return (
-    <div className={`page ${desk.bodyClass}`}>
-      <Header variant="desk" desk={desk} active="news" />
+    <>
       <JsonLd data={deskBreadcrumb(desk, { name: "News", path: deskHref(deskSlug, "news") })} />
       <main>
         <DeskHero desk={desk} h1={deskNewsH1(desk)} />
@@ -73,7 +70,6 @@ export default async function NewsPage({ params }: { params: Promise<{ desk: str
           </div>
         </section>
       </main>
-      <Footer compact />
-    </div>
+    </>
   );
 }

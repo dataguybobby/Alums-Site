@@ -1,8 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DeskHero } from "@/components/DeskHero";
-import { Footer } from "@/components/Footer";
-import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
 import { StatsUpdated } from "@/components/StatsUpdated";
 import { WeekToggle } from "@/components/WeekToggle";
@@ -64,8 +62,7 @@ export default async function WeekRecapPage({ params }: { params: Promise<{ desk
   const summary = deskWeekSummary(desk.name, selected, players, boxes);
 
   return (
-    <div className={`page ${desk.bodyClass}`}>
-      <Header variant="desk" desk={desk} active="home" />
+    <>
       <JsonLd data={deskBreadcrumb(desk, { name: `Week ${selected}`, path: weekHref(deskSlug, selected) })} />
       <JsonLd
         data={newsArticleJsonLd(
@@ -138,7 +135,6 @@ export default async function WeekRecapPage({ params }: { params: Promise<{ desk
           </div>
         </section>
       </main>
-      <Footer compact />
-    </div>
+    </>
   );
 }

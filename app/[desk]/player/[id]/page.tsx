@@ -1,13 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Footer } from "@/components/Footer";
-import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
 import { StatsUpdated } from "@/components/StatsUpdated";
-import { Ticker } from "@/components/Ticker";
 import { playerSeasonSummary } from "@/lib/board";
 import { isDeskSlug, playerHref, requireDesk, schoolLabel } from "@/lib/desks";
-import { parseBox, tickerItem } from "@/lib/format";
+import { parseBox } from "@/lib/format";
 import { dash, isDef, isOl } from "@/lib/scoring";
 import { newsArticleHref, newsForPlayerDesk } from "@/lib/news";
 import { getPlayer, playersForSchool } from "@/lib/players";
@@ -56,7 +53,6 @@ export default async function PlayerPage({
   const box = current.boxes[player.id];
   const related = newsForPlayerDesk(player);
   const schoolmates = playersForSchool(desk.id);
-  const ticker = schoolmates.filter((p) => p.featured).map((p) => tickerItem(p, current.boxes[p.id]));
   const relatedPlayers = moreAlumni(schoolmates, player);
   const bio = factualBio(player, desk.name);
   const summary = playerSeasonSummary(player, weekRows);
@@ -67,11 +63,9 @@ export default async function PlayerPage({
   const ol = isOl(player.pos);
 
   return (
-    <div className={`page ${desk.bodyClass}`}>
-      <Header variant="desk" desk={desk} active="roster" />
+    <>
       <JsonLd data={deskBreadcrumb(desk, { name: player.name, path: playerHref(desk.slug as DeskSlug, player.id) })} />
       <JsonLd data={personJsonLd(player, desk)} />
-      <Ticker items={ticker} />
       <main>
         <section className="section">
           <div className="wrap">
@@ -402,8 +396,7 @@ export default async function PlayerPage({
           </div>
         </section>
       </main>
-      <Footer compact />
-    </div>
+    </>
   );
 }
 

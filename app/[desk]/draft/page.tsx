@@ -1,8 +1,6 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { DeskHero } from "@/components/DeskHero";
-import { Footer } from "@/components/Footer";
-import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
 import { PlayerCard } from "@/components/PlayerCard";
 import { deskHref, isDeskSlug, playerHref, requireDesk } from "@/lib/desks";
@@ -40,8 +38,7 @@ export default async function DraftPage({ params }: { params: Promise<{ desk: st
   const showProspects = desk.id === "oregon";
 
   return (
-    <div className={`page ${desk.bodyClass}`}>
-      <Header variant="desk" desk={desk} active="draft" />
+    <>
       <JsonLd data={deskBreadcrumb(desk, { name: "Draft", path: deskHref(deskSlug, "draft") })} />
       <main>
         <DeskHero desk={desk} h1={deskDraftH1(desk)} />
@@ -127,7 +124,6 @@ export default async function DraftPage({ params }: { params: Promise<{ desk: st
           </div>
         </section>
       </main>
-      <Footer compact />
-    </div>
+    </>
   );
 }

@@ -1,13 +1,9 @@
 import { notFound } from "next/navigation";
 import { DeskHero } from "@/components/DeskHero";
-import { Footer } from "@/components/Footer";
-import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
 import { StatsBoards } from "@/components/StatsBoards";
 import { StatsUpdated } from "@/components/StatsUpdated";
-import { Ticker } from "@/components/Ticker";
 import { deskHref, isDeskSlug, requireDesk } from "@/lib/desks";
-import { tickerItem } from "@/lib/format";
 import { playersForSchool } from "@/lib/players";
 import { deskBreadcrumb, deskStatsH1, deskStatsTitle, pageMetadata } from "@/lib/seo";
 import { availableWeeks, boxesForWeek, parseWeekParam, resolveDefaultWeek } from "@/lib/weeks";
@@ -48,15 +44,10 @@ export default async function StatsPage({
   const selectedWeek = parseWeekParam(query.week, fallback.week, weeks);
   const players = playersForSchool(desk.id);
   const { boxes, lastUpdated } = await boxesForWeek(selectedWeek);
-  const ticker = players
-    .filter((p) => p.featured || boxes[p.id])
-    .map((p) => tickerItem(p, boxes[p.id]));
 
   return (
-    <div className={`page ${desk.bodyClass}`}>
-      <Header variant="desk" desk={desk} active="stats" />
+    <>
       <JsonLd data={deskBreadcrumb(desk, { name: "Stats", path: deskHref(deskSlug, "stats") })} />
-      <Ticker items={ticker} />
       <main>
         <DeskHero desk={desk} h1={deskStatsH1(desk)} />
         <section className="section">
@@ -78,7 +69,6 @@ export default async function StatsPage({
           </div>
         </section>
       </main>
-      <Footer compact />
-    </div>
+    </>
   );
 }

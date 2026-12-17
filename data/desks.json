@@ -25,7 +25,7 @@
     "accent": "#9E1B32",
     "bodyClass": "channel tide",
     "seal": "/protide-seal.webp",
-    "hasAbout": false
+    "hasAbout": true
   },
   {
     "id": "ohiostate",
@@ -39,7 +39,7 @@
     "accent": "#BA0C2F",
     "bodyClass": "channel bucks",
     "seal": "/probucks-seal.webp",
-    "hasAbout": false
+    "hasAbout": true
   },
   {
     "id": "georgia",
@@ -53,7 +53,7 @@
     "accent": "#BA0C2F",
     "bodyClass": "channel dawgs",
     "seal": "/prodawgs-seal.webp",
-    "hasAbout": false
+    "hasAbout": true
   },
   {
     "id": "pennstate",
@@ -67,6 +67,6 @@
     "accent": "#041E42",
     "bodyClass": "channel lions",
     "seal": "/prolions-seal.webp",
-    "hasAbout": false
+    "hasAbout": true
   }
 ]

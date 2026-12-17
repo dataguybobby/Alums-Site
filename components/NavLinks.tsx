@@ -1,0 +1,39 @@
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { deskHref } from "@/lib/desks";
+import { activeDeskNav, DESK_NAV, isNetworkHome } from "@/lib/nav";
+import type { Desk, DeskSlug } from "@/lib/types";
+import { NavDrop } from "./NavDrop";
+
+type Props = {
+  desk?: Desk;
+};
+
+export function NavLinks({ desk }: Props) {
+  const pathname = usePathname() || "/";
+  const slug = desk?.slug as DeskSlug | undefined;
+  const deskActive = slug ? activeDeskNav(pathname, slug) : null;
+  const networkActive = isNetworkHome(pathname);
+
+  return (
+    <nav className="nav-links" aria-label="Primary">
+      {desk && slug ? (
+        DESK_NAV.map((link) => {
+          const href = deskHref(slug, link.page);
+          return (
+            <Link key={link.key} href={href} className={deskActive === link.key ? "active" : undefined}>
+              {link.label}
+            </Link>
+          );
+        })
+      ) : (
+        <Link href="/" className={networkActive ? "active" : undefined}>
+          Network
+        </Link>
+      )}
+      <NavDrop />
+    </nav>
+  );
+}

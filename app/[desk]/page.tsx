@@ -1,16 +1,13 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Footer } from "@/components/Footer";
-import { Header } from "@/components/Header";
 import { HouseAd } from "@/components/HouseAd";
 import { JsonLd } from "@/components/JsonLd";
 import { Seal } from "@/components/Seal";
 import { StatsUpdated } from "@/components/StatsUpdated";
-import { Ticker } from "@/components/Ticker";
 import { WeekToggle } from "@/components/WeekToggle";
 import { deskWeekSummary, rankPerformers } from "@/lib/board";
 import { deskHref, isDeskSlug, playerHref, requireDesk, weekHref } from "@/lib/desks";
-import { pprCell, statLine, tickerItem } from "@/lib/format";
+import { pprCell, statLine } from "@/lib/format";
 import { newsArticleHref, newsForDesk } from "@/lib/news";
 import { deskCounts, playersForSchool } from "@/lib/players";
 import { deskBreadcrumb, deskHomeH1, deskHomeTitle, deskWeekPath, pageMetadata } from "@/lib/seo";
@@ -66,17 +63,12 @@ export default async function DeskHomePage({
   const news = newsForDesk(desk.id);
   const featured = news.find((n) => n.featured) || news[0];
   const rest = news.filter((n) => n !== featured).slice(0, 4);
-  const ticker = players
-    .filter((p) => p.featured || boxes[p.id])
-    .map((p) => tickerItem(p, boxes[p.id]));
   const summary = deskWeekSummary(desk.name, week, players, boxes);
   const nflCount = players.filter((p) => (p.league || "NFL") !== "CFL").length;
 
   return (
-    <div className={`page ${desk.bodyClass}`}>
-      <Header variant="desk" desk={desk} active="home" />
+    <>
       <JsonLd data={deskBreadcrumb(desk)} />
-      <Ticker items={ticker} />
       <main>
         <section className="hero compact">
           <div className="wrap hero-brand">
@@ -209,7 +201,6 @@ export default async function DeskHomePage({
           </section>
         ) : null}
       </main>
-      <Footer compact />
-    </div>
+    </>
   );
 }

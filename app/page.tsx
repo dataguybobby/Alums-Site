@@ -1,20 +1,16 @@
 import Link from "next/link";
-import { Header } from "@/components/Header";
-import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/JsonLd";
-import { Ticker } from "@/components/Ticker";
-import { WeekToggle } from "@/components/WeekToggle";
 import { Seal } from "@/components/Seal";
+import { NetworkChrome } from "@/components/SiteChrome";
+import { WeekToggle } from "@/components/WeekToggle";
 import { bestAtPos, cupStandings, playerPath, sundayKings } from "@/lib/board";
-import { desks } from "@/lib/desks";
+import { desks, schoolName } from "@/lib/desks";
 import { allPlayers } from "@/lib/players";
 import { pprValue } from "@/lib/scoring";
-import { tickerItem } from "@/lib/format";
 import { websiteJsonLd } from "@/lib/seo";
 import { SITE_DESCRIPTION } from "@/lib/site";
 import { SKILL_POSITIONS } from "@/lib/types";
 import { availableWeeks, boxesForWeek, parseWeekParam, resolveDefaultWeek } from "@/lib/weeks";
-import { schoolName } from "@/lib/desks";
 import type { Metadata } from "next";
 
 export const revalidate = 3600;
@@ -36,15 +32,10 @@ export default async function HomePage({
   const { boxes, status } = await boxesForWeek(week);
   const cup = cupStandings(allPlayers, boxes);
   const kings = sundayKings(allPlayers, boxes);
-  const ticker = allPlayers
-    .filter((p) => p.featured)
-    .map((p) => tickerItem(p, boxes[p.id]));
 
   return (
-    <div className="page network">
-      <Header variant="network" active="network" />
+    <NetworkChrome>
       <JsonLd data={websiteJsonLd()} />
-      <Ticker items={ticker} />
       <main>
         <section className="hero">
           <div className="wrap">
@@ -222,7 +213,6 @@ export default async function HomePage({
           </div>
         </section>
       </main>
-      <Footer />
-    </div>
+    </NetworkChrome>
   );
 }

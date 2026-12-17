@@ -51,14 +51,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.55,
       });
     }
-    if (desk.hasAbout) {
-      entries.push({
-        url: `${SITE_URL}${deskHref(slug, "about")}`,
-        lastModified: snapshot,
-        changeFrequency: "monthly",
-        priority: 0.4,
-      });
-    }
+    entries.push({
+      url: `${SITE_URL}${deskHref(slug, "about")}`,
+      lastModified: snapshot,
+      changeFrequency: "monthly",
+      priority: 0.4,
+    });
     for (const week of weeks) {
       const file = getStaticWeek(week);
       entries.push({

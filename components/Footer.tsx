@@ -1,17 +1,4 @@
-type Props = {
-  compact?: boolean;
-};
-
-export function Footer({ compact }: Props) {
-  if (compact) {
-    return (
-      <footer>
-        <div className="wrap">
-          <p>© 2026 The Alums · Stats via nflverse / ESPN</p>
-        </div>
-      </footer>
-    );
-  }
+export function Footer() {
   return (
     <footer>
       <div className="wrap">
