@@ -47,11 +47,18 @@ export function canonicalTeam(abbr: string | undefined | null): string {
   return TEAM_CANON[abbr] || abbr;
 }
 
-/** Full name for that season. `LA` is Rams/Chargers-ambiguous, so it stays `LA`. */
+/**
+ * Full name for that season.
+ * Stored `LA` is the Rams (ingest maps LAR→LA; Chargers stay LAC/SD).
+ * Years before the 2016 St. Louis→LA move keep the abbreviation.
+ */
 export function nflTeamName(abbr: string | undefined | null, year?: number): string {
   if (!abbr) return "";
   const raw = abbr.toUpperCase();
-  if (raw === "LA") return "LA";
+  if (raw === "LA") {
+    if (year != null && year >= 2016) return "Los Angeles Rams";
+    return "LA";
+  }
   if (raw === "OAK") return "Oakland Raiders";
   if (raw === "SD") return "San Diego Chargers";
   if (raw === "STL") return "St. Louis Rams";

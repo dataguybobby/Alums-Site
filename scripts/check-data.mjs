@@ -278,6 +278,37 @@ if (!blountLast || blountLast.year !== 2018 || blountLast.teams[blountLast.teams
   errors.push(`legarrette-blount last season ${JSON.stringify(blountLast)}`);
 }
 
+const smithLast = lastSeason("christopher-smith");
+if (!smithLast || smithLast.year !== 2025 || smithLast.teams[smithLast.teams.length - 1] !== "NYJ") {
+  errors.push(`christopher-smith last season ${JSON.stringify(smithLast)}`);
+}
+const lastLaExpect = [
+  ["carson-tinker", 2023],
+  ["grant-haley", 2022],
+  ["miller-forristall", 2024],
+  ["sony-michel", 2023],
+  ["taron-vincent", 2023],
+  ["tyrique-mcghee", 2020],
+];
+for (const [id, year] of lastLaExpect) {
+  const last = lastSeason(id);
+  const team = last?.teams?.[last.teams.length - 1];
+  if (!last || last.year !== year || team !== "LA") {
+    errors.push(`${id} last season ${JSON.stringify(last)}, expected ${year} LA`);
+  }
+}
+for (const p of historyPlayers) {
+  for (const season of p.seasons || []) {
+    const teams = season.teams || [];
+    if (teams.includes("LA") && teams.includes("LAC")) {
+      errors.push(`${p.id} ${season.year} has both LA and LAC: ${teams.join("/")}`);
+    }
+    if (teams.includes("LA") && season.year < 2016) {
+      errors.push(`${p.id} ${season.year} uses LA before the Rams' Los Angeles move`);
+    }
+  }
+}
+
 if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);
