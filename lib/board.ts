@@ -1,5 +1,7 @@
 import { desks } from "./desks";
+import { countNoun } from "./grammar";
 import { hasSnap, isDef, isSkill, pprValue } from "./scoring";
+import { weekPlayed } from "./season";
 import { playerHref, schoolName } from "./desks";
 import type { Desk, DeskSlug, Player, SkillPosition, WeekBox } from "./types";
 import { SKILL_POSITIONS } from "./types";
@@ -106,13 +108,13 @@ export function playerSeasonSummary(
   player: Player,
   weekRows: Array<{ week: number; box: WeekBox | undefined }>,
 ): string {
-  const played = weekRows.filter((row) => hasSnap(row.box));
+  const played = weekRows.filter((row) => weekPlayed(row.box));
   const games = played.length;
   if (!games) {
     return `${player.name} has no stored snap in the ${weekRows.length} week boxes on file.`;
   }
   const ppr = Math.round(played.reduce((sum, row) => sum + pprValue(row.box), 0) * 10) / 10;
-  const bits = [`${player.name} has ${games} stored game${games === 1 ? "" : "s"}`];
+  const bits = [`${player.name} has ${countNoun(games, "stored game")}`];
   if (!isDef(player.pos) && isSkill(player.pos)) {
     bits.push(`${ppr} PPR`);
   }

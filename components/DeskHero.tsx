@@ -12,7 +12,7 @@ export function DeskHero({ desk, h1, compact }: Props) {
   return (
     <section className={compact ? "hero compact" : "hero slim"}>
       <div className="wrap hero-title">
-        <Link href={desk.href}>
+        <Link href={desk.href} aria-label={`${desk.channel} home`}>
           <Seal src={desk.seal} alt="" size={compact ? 88 : 72} className="hero-seal" />
         </Link>
         <h1>{h1}</h1>

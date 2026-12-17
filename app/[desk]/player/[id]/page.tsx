@@ -9,7 +9,18 @@ import { dash, isDef, isOl } from "@/lib/scoring";
 import { newsArticleHref, newsForPlayerDesk } from "@/lib/news";
 import { getPlayer, playersForSchool } from "@/lib/players";
 import { seasonTiles, showsPpr, sumSeason, weekLabel } from "@/lib/season";
-import { deskBreadcrumb, factualBio, moreAlumni, pageMetadata, personJsonLd, playerPageTitle } from "@/lib/seo";
+import { experienceYears } from "@/lib/experience";
+import { countNoun, hasValue } from "@/lib/grammar";
+import {
+  deskBreadcrumb,
+  factualBio,
+  moreAlumni,
+  pageMetadata,
+  personJsonLd,
+  playerPageDescription,
+  playerPageTitle,
+} from "@/lib/seo";
+import { canonicalTeam } from "@/lib/teams";
 import { SEASON_YEAR } from "@/lib/site";
 import type { DeskSlug } from "@/lib/types";
 import { availableWeeks, boxesForWeek, resolveDefaultWeek } from "@/lib/weeks";
@@ -27,7 +38,7 @@ export async function generateMetadata({
   if (!isDeskSlug(slug) || !player) return { title: "Player not found" };
   const desk = requireDesk(slug);
   const title = playerPageTitle(player, desk);
-  return pageMetadata(title, title, playerHref(desk.slug as DeskSlug, player.id));
+  return pageMetadata(title, playerPageDescription(player, desk), playerHref(desk.slug as DeskSlug, player.id));
 }
 
 export default async function PlayerPage({
@@ -61,6 +72,10 @@ export default async function PlayerPage({
   const pprOk = showsPpr(player);
   const def = isDef(player.pos);
   const ol = isOl(player.pos);
+  const isCfl = (player.league || "NFL") === "CFL";
+  const years = experienceYears(player);
+  const kickerBits = [player.teamName || canonicalTeam(player.team)].filter(Boolean);
+  if (hasValue(player.jersey)) kickerBits.push(`#${player.jersey}`);
 
   return (
     <>
@@ -71,37 +86,47 @@ export default async function PlayerPage({
           <div className="wrap">
             <div className="profile-hero">
               <div>
-                <div className="kicker">
-                  {player.teamName} · #{player.jersey}
-                </div>
+                {kickerBits.length ? <div className="kicker">{kickerBits.join(" · ")}</div> : null}
                 <h1>{player.name}</h1>
-                <p className="lede-summary">{summary}</p>
-                <StatsUpdated iso={current.lastUpdated} />
+                <p className="lede-summary">
+                  {isCfl
+                    ? `${player.name} plays in the CFL. The Alums stores NFL week boxes only, so CFL stats are not tracked here.`
+                    : summary}
+                </p>
+                {isCfl ? null : <StatsUpdated iso={current.lastUpdated} />}
                 <div className="chips" style={{ marginTop: 12, display: "flex", gap: 6, flexWrap: "wrap" }}>
                   <span className="chip gold">{player.pos}</span>
-                  <span className="chip">{player.status}</span>
-                  <span className="chip">{player.draft}</span>
+                  {hasValue(player.status) ? <span className="chip">{player.status}</span> : null}
+                  {hasValue(player.draft) && !/^CFL/i.test(String(player.draft)) ? (
+                    <span className="chip">{player.draft}</span>
+                  ) : isCfl ? (
+                    <span className="chip">CFL</span>
+                  ) : null}
                   <span className="chip">{schoolLabel(player.school, player.yearsAtSchool)}</span>
-                  <span className="chip">
-                    {player.years ?? "—"} {player.league === "CFL" ? "CFL" : "NFL"} seasons
-                  </span>
+                  {years != null ? (
+                    <span className="chip">{countNoun(years, isCfl ? "CFL season" : "NFL season")}</span>
+                  ) : null}
                 </div>
               </div>
-              <div style={{ textAlign: "right" }}>
-                {pprOk ? (
-                  <div className="stat">
-                    <b>{dash(box?.ppr)}</b>
-                    <span>Week {fallback.week} PPR</span>
-                  </div>
-                ) : (
-                  <div className="stat">
-                    <b>{totals.games}</b>
-                    <span>Games with a snap</span>
-                  </div>
-                )}
-              </div>
+              {isCfl ? null : (
+                <div style={{ textAlign: "right" }}>
+                  {pprOk ? (
+                    <div className="stat">
+                      <b>{dash(box?.ppr)}</b>
+                      <span>Week {fallback.week} PPR</span>
+                    </div>
+                  ) : (
+                    <div className="stat">
+                      <b>{totals.games}</b>
+                      <span>Games with a snap</span>
+                    </div>
+                  )}
+                </div>
+              )}
             </div>
             {bio ? <p style={{ margin: "22px 0", maxWidth: "70ch", color: "#c5d1ca" }}>{bio}</p> : null}
+            {isCfl ? null : (
+            <>
             <div className="stat-grid">
               {tiles.map((tile) => (
                 <div className="stat-box" key={tile.label}>
@@ -351,6 +376,9 @@ export default async function PlayerPage({
                 Totals are the sum of completed-week snapshots. DNP means the club played and this file has no snap or
                 box for the player. BYE is the club bye. PPR is skill-position scoring only.
               </p>
+            </div>
+            </>
+            )}
               <div className="section-head" style={{ marginTop: 24 }}>
                 <h2>News</h2>
               </div>
@@ -380,7 +408,7 @@ export default async function PlayerPage({
                         <Link href={playerHref(desk.slug as DeskSlug, p.id)}>{p.name}</Link>
                         <span>
                           {" "}
-                          · {p.pos} {p.team}
+                          · {p.pos} {canonicalTeam(p.team) || p.team}
                         </span>
                       </li>
                     ))}
@@ -393,7 +421,6 @@ export default async function PlayerPage({
                 </Link>
               </p>
             </div>
-          </div>
         </section>
       </main>
     </>

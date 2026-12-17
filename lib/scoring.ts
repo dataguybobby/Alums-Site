@@ -1,3 +1,4 @@
+import { formatStatText } from "./teams";
 import { DEF_POSITIONS, OL_POSITIONS, SKILL_POSITIONS, type WeekBox } from "./types";
 
 export function isSkill(pos: string): boolean {
@@ -57,6 +58,5 @@ export function hasSnap(box: WeekBox | undefined): boolean {
 }
 
 export function dash(v: unknown): string {
-  if (v == null || v === "" || v === "-" || v === "—") return "—";
-  return String(v);
+  return formatStatText(v);
 }

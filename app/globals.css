@@ -44,11 +44,25 @@ footer {
   background: #111111;
   border-bottom: 1px solid #fee123;
 }
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 8px;
+  z-index: 100;
+  background: #fee123;
+  color: #111;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 700;
+}
+.skip-link:focus {
+  left: 8px;
+}
 .nav-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px 24px;
+  gap: 12px 16px;
   flex-wrap: nowrap;
   padding: 8px 0;
 }
@@ -62,6 +76,14 @@ footer {
   font-weight: 700;
   color: #f7f3e8;
 }
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  min-width: 0;
+  flex: 1;
+}
 .nav-links {
   display: flex;
   gap: 4px;
@@ -74,6 +96,19 @@ footer {
 }
 .nav-links::-webkit-scrollbar {
   display: none;
+}
+@media (max-width: 800px) {
+  .nav-inner,
+  .nav-bar,
+  .nav-links {
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+  .nav-links a,
+  .nav-drop-btn {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
 }
 .nav-links a {
   padding: 8px 12px;
@@ -91,6 +126,14 @@ footer {
 }
 .nav-drop {
   position: relative;
+  flex-shrink: 0;
+}
+.nav-drop summary {
+  list-style: none;
+  cursor: pointer;
+}
+.nav-drop summary::-webkit-details-marker {
+  display: none;
 }
 .nav-drop-btn {
   padding: 8px 12px;
@@ -106,26 +149,20 @@ footer {
 .nav-drop-btn:hover,
 .nav-drop:hover .nav-drop-btn,
 .nav-drop:focus-within .nav-drop-btn,
-.nav-drop-btn[aria-expanded="true"] {
+.nav-drop-btn[aria-expanded="true"],
+.nav-drop[open] .nav-drop-btn {
   background: #fee123;
   color: #111;
 }
 .nav-drop-menu {
   display: none;
-  position: absolute;
-  right: 0;
-  top: 100%;
+  position: fixed;
   min-width: 220px;
   background: #111;
   border: 1px solid #fee123;
   border-radius: 10px;
   padding: 8px;
-  z-index: 40;
-}
-.nav-drop:hover .nav-drop-menu,
-.nav-drop:focus-within .nav-drop-menu,
-.nav-drop.open .nav-drop-menu {
-  display: block;
+  z-index: 80;
 }
 .nav-drop-menu a {
   display: block;
@@ -134,10 +171,13 @@ footer {
   letter-spacing: 0;
   font-size: 14px;
   border-radius: 6px;
+  padding: 8px 12px;
 }
-.nav-drop-menu a:hover {
+.nav-drop-menu a:hover,
+.nav-drop-menu a:focus-visible {
   background: #fee123;
   color: #111;
+  outline: 2px solid #fee123;
 }
 .ticker {
   background: #103725;
@@ -172,6 +212,8 @@ footer {
 .ticker a:focus,
 .ticker a:focus-visible {
   text-decoration: underline;
+  outline: 2px solid #fee123;
+  outline-offset: 2px;
 }
 @keyframes tick {
   from {
@@ -408,6 +450,21 @@ h4 {
   border: 1px solid #fee123;
   border-radius: 14px;
   min-height: 160px;
+  box-shadow: inset -18px 0 14px -10px rgba(254, 225, 35, 0.28);
+}
+@media (max-width: 720px) {
+  .table-wrap {
+    box-shadow: inset -28px 0 18px -8px rgba(254, 225, 35, 0.45);
+  }
+  .table-wrap::before {
+    content: "Swipe sideways for more columns";
+    display: block;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #8a9a91;
+    padding: 8px 12px 0;
+  }
 }
 table {
   width: max-content;

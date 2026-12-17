@@ -10,8 +10,11 @@ type Props = {
 export function Header({ desk }: Props) {
   return (
     <header className="nav">
+      <a className="skip-link" href="#content">
+        Skip to content
+      </a>
       <div className="wrap nav-inner">
-        <Link className="brand" href="/">
+        <Link className="brand" href="/" aria-label="The Alums home">
           <span className="seal-wrap">
             <Seal src="/alums-seal-cream.webp" alt="" size={44} priority />
           </span>

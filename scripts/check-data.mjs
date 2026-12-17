@@ -19,6 +19,9 @@ for (const p of players) {
   if (ids.has(p.id)) errors.push(`duplicate player id ${p.id}`);
   ids.add(p.id);
   if (!deskIds.has(p.school)) errors.push(`${p.id} has unknown school ${p.school}`);
+  if (p.team === "WAS" || p.team === "JAC") {
+    errors.push(`${p.id} uses ${p.team}; use WSH or JAX`);
+  }
   if ((p.league || "NFL") !== "CFL" && !p.gsisId) {
     errors.push(`${p.id} (${p.name}) missing gsisId`);
   }
@@ -64,6 +67,10 @@ function weekPlayed(box) {
   const snaps = Number(box.snaps);
   if (Number.isFinite(snaps) && snaps > 0) return true;
   return Boolean(box.pass || box.rush || box.recLine || box.olLine || box.kick || (box.def && box.def !== "played"));
+}
+
+if (weekPlayed({ result: "BYE", snaps: 31, dnp: false })) {
+  errors.push("BYE week with snaps must not count as a game");
 }
 
 const nflPlayers = players.filter((p) => (p.league || "NFL") !== "CFL");

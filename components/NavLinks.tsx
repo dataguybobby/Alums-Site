@@ -18,21 +18,23 @@ export function NavLinks({ desk }: Props) {
   const networkActive = isNetworkHome(pathname);
 
   return (
-    <nav className="nav-links" aria-label="Primary">
-      {desk && slug ? (
-        DESK_NAV.map((link) => {
-          const href = deskHref(slug, link.page);
-          return (
-            <Link key={link.key} href={href} className={deskActive === link.key ? "active" : undefined}>
-              {link.label}
-            </Link>
-          );
-        })
-      ) : (
-        <Link href="/" className={networkActive ? "active" : undefined}>
-          Network
-        </Link>
-      )}
+    <nav className="nav-bar" aria-label="Primary">
+      <div className="nav-links">
+        {desk && slug ? (
+          DESK_NAV.map((link) => {
+            const href = deskHref(slug, link.page);
+            return (
+              <Link key={link.key} href={href} className={deskActive === link.key ? "active" : undefined}>
+                {link.label}
+              </Link>
+            );
+          })
+        ) : (
+          <Link href="/" className={networkActive ? "active" : undefined}>
+            Network
+          </Link>
+        )}
+      </div>
       <NavDrop />
     </nav>
   );

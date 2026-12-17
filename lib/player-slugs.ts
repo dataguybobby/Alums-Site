@@ -36,6 +36,10 @@ const RESERVED = new Set([
   "week",
   "fantasy",
   "players",
+  "opengraph-image",
+  "twitter-image",
+  "icon",
+  "apple-icon",
 ]);
 
 function isDesk(value: string): boolean {

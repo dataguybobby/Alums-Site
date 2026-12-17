@@ -1,5 +1,8 @@
 import { deskHref, playerHref, schoolTree, weekHref } from "./desks";
+import { experienceYears } from "./experience";
+import { article, countNoun, hasValue } from "./grammar";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL, SEASON_YEAR } from "./site";
+import { canonicalTeam } from "./teams";
 import type { Desk, DeskSlug, Player } from "./types";
 import type { Metadata } from "next";
 
@@ -96,8 +99,12 @@ export function deskWeekH1(desk: Desk, week: number): string {
 }
 
 export function playerPageTitle(player: Player, desk: Desk): string {
-  const team = player.teamName || player.team;
+  const team = player.teamName || canonicalTeam(player.team) || player.team;
   return `${player.name} stats: ${player.pos}, ${team} · ${desk.name} alum`;
+}
+
+export function playerPageDescription(player: Player, desk: Desk): string {
+  return factualBio(player, desk.name) || `${player.name} is ${article(player.pos)} ${player.pos} and a ${desk.name} alum.`;
 }
 
 export function pageMetadata(title: string, description: string, url: string, extra?: Metadata): Metadata {
@@ -175,18 +182,26 @@ export function personJsonLd(player: Player, desk: Desk) {
 
 export function factualBio(player: Player, schoolName: string): string | null {
   const bits: string[] = [];
-  const team = player.teamName && player.teamName !== "—" ? player.teamName : player.team && player.team !== "—" ? player.team : "";
-  if (player.pos && team) bits.push(`${player.name} is a ${player.pos} for the ${team}.`);
-  else if (player.pos) bits.push(`${player.name} is a ${player.pos}.`);
+  const team =
+    player.teamName && player.teamName !== "—"
+      ? player.teamName
+      : player.team && player.team !== "—"
+        ? canonicalTeam(player.team)
+        : "";
+  if (player.pos && team) bits.push(`${player.name} is ${article(player.pos)} ${player.pos} for the ${team}.`);
+  else if (player.pos) bits.push(`${player.name} is ${article(player.pos)} ${player.pos}.`);
   if (schoolName) {
     const years = player.yearsAtSchool && player.yearsAtSchool !== "—" ? ` (${player.yearsAtSchool})` : "";
     bits.push(`Played at ${schoolName}${years}.`);
   }
-  if (player.draft && player.draft !== "—" && player.draft !== "CFL") {
-    bits.push(`Drafted ${player.draft}.`);
+  const draft = player.draft;
+  if (hasValue(draft) && !/^CFL/i.test(String(draft))) {
+    bits.push(`Drafted ${draft}.`);
   }
-  if (player.years != null) {
-    bits.push(`${player.years} ${player.league === "CFL" ? "CFL" : "NFL"} seasons.`);
+  const years = experienceYears(player);
+  if (years != null) {
+    const league = player.league === "CFL" ? "CFL" : "NFL";
+    bits.push(`${countNoun(years, "season")} in the ${league}.`);
   }
   return bits.length ? bits.join(" ") : null;
 }

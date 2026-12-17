@@ -1,5 +1,7 @@
 import { getDeskBySchool } from "./desks";
+import { countNoun } from "./grammar";
 import { dash, hasSnap, isDef, isOl, isSkill } from "./scoring";
+import { canonicalTeam, formatStatText } from "./teams";
 import type { DeskSlug, Player, WeekBox } from "./types";
 
 export type TickerItem = {
@@ -20,7 +22,7 @@ export function statLine(player: Player, box: WeekBox | undefined): string {
   if (isOl(player.pos)) {
     if (box?.olLine && box.olLine !== "-" && box.olLine !== "—") return box.olLine;
     const snaps = Number(box?.snaps);
-    if (Number.isFinite(snaps) && snaps > 0) return `${snaps} snaps`;
+    if (Number.isFinite(snaps) && snaps > 0) return countNoun(snaps, "snap");
     return "—";
   }
   if (player.pos === "QB") return box?.pass && box.pass !== "-" ? box.pass : "—";
@@ -53,28 +55,28 @@ function tickerPpr(box: WeekBox | undefined): string {
 }
 
 function tickerRest(player: Player, box: WeekBox | undefined): string {
-  const tag = ` · ${player.pos} ${player.team}`;
+  const tag = ` · ${player.pos} ${canonicalTeam(player.team) || player.team}`;
   if ((player.league || "NFL") === "CFL") {
-    return `${tag} · CFL · ${box?.result || box?.note || "—"}`;
+    return `${tag} · CFL · ${formatStatText(box?.result || box?.note)}`;
   }
-  if (player.pos === "QB") return `${tag} · ${box?.pass || "—"}` + tickerPpr(box);
+  if (player.pos === "QB") return `${tag} · ${formatStatText(box?.pass)}` + tickerPpr(box);
   if (player.pos === "RB") {
     const rush = box?.rush && box.rush !== "—" ? box.rush : box?.note || "—";
-    return `${tag} · ${rush}` + tickerPpr(box);
+    return `${tag} · ${formatStatText(rush)}` + tickerPpr(box);
   }
   if (player.pos === "WR" || player.pos === "TE") {
-    return `${tag} · ${box?.recLine || box?.note || "—"}` + tickerPpr(box);
+    return `${tag} · ${formatStatText(box?.recLine || box?.note)}` + tickerPpr(box);
   }
-  if (player.pos === "K") return `${tag} · ${box?.kick || box?.note || "—"}`;
+  if (player.pos === "K") return `${tag} · ${formatStatText(box?.kick || box?.note)}`;
   if (isDef(player.pos)) {
-    const def = box?.def || box?.note || "—";
-    const st = box?.st ? ` · ST ${box.st}` : "";
+    const def = formatStatText(box?.def || box?.note);
+    const st = box?.st ? ` · ST ${formatStatText(box.st)}` : "";
     return `${tag} · ${def}${st}`;
   }
   if (isOl(player.pos)) {
-    return `${tag} · ${box?.olLine || box?.result || "—"}`;
+    return `${tag} · ${formatStatText(box?.olLine || box?.result)}`;
   }
-  return `${tag} · ${box?.note || box?.result || "—"}`;
+  return `${tag} · ${formatStatText(box?.note || box?.result)}`;
 }
 
 export function tickerItem(player: Player, box: WeekBox | undefined): TickerItem {

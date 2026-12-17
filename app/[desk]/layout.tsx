@@ -4,11 +4,13 @@ import { DeskChrome } from "@/components/SiteChrome";
 import { isDeskSlug, requireDesk } from "@/lib/desks";
 import { DESK_SLUGS } from "@/lib/types";
 import type { Metadata } from "next";
-import { deskHomeTitle, pageMetadata } from "@/lib/seo";
+import { deskHomeTitle } from "@/lib/seo";
 
 export function generateStaticParams() {
   return DESK_SLUGS.map((desk) => ({ desk }));
 }
+
+export const dynamicParams = false;
 
 export async function generateMetadata({
   params,
@@ -18,7 +20,10 @@ export async function generateMetadata({
   const { desk: slug } = await params;
   if (!isDeskSlug(slug)) return {};
   const desk = requireDesk(slug);
-  return pageMetadata(deskHomeTitle(desk), `Sunday board for ${desk.name} alumni in the NFL.`, desk.href);
+  return {
+    title: deskHomeTitle(desk),
+    description: `Sunday board for ${desk.name} alumni in the NFL.`,
+  };
 }
 
 export default async function DeskLayout({

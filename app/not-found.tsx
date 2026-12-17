@@ -1,9 +1,18 @@
 import Link from "next/link";
-import { NetworkChrome } from "@/components/SiteChrome";
+import { StaticNetworkChrome } from "@/components/SiteChrome";
+import type { Metadata } from "next";
+
+export const dynamic = "force-static";
+
+export const metadata: Metadata = {
+  title: { absolute: "Page not found" },
+  description: "That URL is not on the board.",
+  robots: { index: false, follow: false, nocache: true },
+};
 
 export default function NotFound() {
   return (
-    <NetworkChrome>
+    <StaticNetworkChrome>
       <main>
         <section className="hero">
           <div className="wrap">
@@ -19,6 +28,6 @@ export default function NotFound() {
           </div>
         </section>
       </main>
-    </NetworkChrome>
+    </StaticNetworkChrome>
   );
 }

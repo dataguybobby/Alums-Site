@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { StaticHeader } from "@/components/StaticHeader";
 import { Ticker } from "@/components/Ticker";
 import { deskTickerItems, networkTickerItems } from "@/lib/ticker";
 import type { Desk } from "@/lib/types";
@@ -13,7 +14,7 @@ export async function DeskChrome({ desk, children }: { desk: Desk; children: Rea
     <div className={`page ${desk.bodyClass}`}>
       <Header desk={desk} />
       <Ticker items={deskTickerItems(desk, boxes)} />
-      {children}
+      <div id="content">{children}</div>
       <Footer />
     </div>
   );
@@ -26,7 +27,17 @@ export async function NetworkChrome({ children }: { children: ReactNode }) {
     <div className="page network">
       <Header />
       <Ticker items={networkTickerItems(boxes)} />
-      {children}
+      <div id="content">{children}</div>
+      <Footer />
+    </div>
+  );
+}
+
+export function StaticNetworkChrome({ children }: { children: ReactNode }) {
+  return (
+    <div className="page network">
+      <StaticHeader />
+      <div id="content">{children}</div>
       <Footer />
     </div>
   );

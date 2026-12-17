@@ -8,6 +8,7 @@ import {
   MIN_WEEK,
   SEASON_YEAR,
 } from "./site";
+import { countNoun } from "./grammar";
 import { num, pprPass, pprRushRec } from "./scoring";
 import type { EspnWeekPayload, Player, WeekBox } from "./types";
 
@@ -286,8 +287,8 @@ function mergePlayer(
     const tfl = takeStat(m, ["tacklesForLoss", "tfl"]);
     const ints = takeStat(m, ["interceptions", "int"]);
     const bits: string[] = [];
-    if (num(tot)) bits.push(`${tot} tackles`);
-    if (num(sacks)) bits.push(`${sacks} sack`);
+    if (num(tot)) bits.push(countNoun(num(tot), "tackle"));
+    if (num(sacks)) bits.push(countNoun(num(sacks), "sack"));
     if (num(tfl)) bits.push(`${tfl} TFL`);
     if (num(pd)) bits.push(`${pd} PD`);
     if (num(ints)) bits.push(`${ints} INT`);

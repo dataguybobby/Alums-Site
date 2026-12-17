@@ -13,7 +13,11 @@ type Props = {
 function TickerName({ item, duplicate }: { item: TickerItem; duplicate?: boolean }) {
   if (!item.playerId || !item.desk) return item.name;
   return (
-    <Link href={playerHref(item.desk, item.playerId)} tabIndex={duplicate ? -1 : undefined}>
+    <Link
+      href={playerHref(item.desk, item.playerId)}
+      tabIndex={duplicate ? -1 : undefined}
+      onFocus={(event) => event.currentTarget.scrollIntoView({ inline: "center", block: "nearest" })}
+    >
       {item.name}
     </Link>
   );

@@ -1,4 +1,11 @@
 import Link from "next/link";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: { absolute: "Page not found" },
+  description: "That URL is not on this desk.",
+  robots: { index: false, follow: false, nocache: true },
+};
 
 export default function DeskNotFound() {
   return (

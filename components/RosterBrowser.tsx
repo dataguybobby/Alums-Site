@@ -30,6 +30,8 @@ function posMatch(player: Player, pos: string): boolean {
 export function RosterBrowser({ players, boxes, week, deskSlug, emptyLabel }: Props) {
   const [q, setQ] = useState("");
   const [pos, setPos] = useState<(typeof GROUPS)[number]>("All");
+  const hasCfl = players.some((p) => (p.league || "NFL") === "CFL");
+  const filters = hasCfl ? GROUPS : GROUPS.filter((g) => g !== "CFL");
   const rows = useMemo(() => {
     const query = q.toLowerCase();
     return players.filter((p) => {
@@ -62,7 +64,7 @@ export function RosterBrowser({ players, boxes, week, deskSlug, emptyLabel }: Pr
         </div>
       </div>
       <div className="filters" id="filters" role="group" aria-label="Filter by position">
-        {GROUPS.map((g) => (
+        {filters.map((g) => (
           <button
             key={g}
             type="button"
