@@ -7,18 +7,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { SCHOOLS as COLLEGE } from "./desks-config.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const UA = "TheAlums/1.0 (+https://thealums.com)";
 const ROSTER_URL = "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv";
-
-const COLLEGE = {
-  Oregon: "oregon",
-  Alabama: "alabama",
-  "Ohio State": "ohiostate",
-  Georgia: "georgia",
-  "Penn State": "pennstate",
-};
 
 const TEAM_ABBR = { LA: "LAR", WAS: "WSH", JAC: "JAX" };
 const TEAM_NAMES = {

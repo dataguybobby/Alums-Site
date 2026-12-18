@@ -1,21 +1,36 @@
 "use client";
 
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { desks } from "@/lib/desks";
 
 export function NavDrop() {
   const [open, setOpen] = useState(false);
-  const [coords, setCoords] = useState({ top: 0, right: 0 });
+  const [query, setQuery] = useState("");
+  const [coords, setCoords] = useState({ top: 0, right: 8, left: null as number | null, maxHeight: 320 });
   const root = useRef<HTMLDivElement>(null);
   const button = useRef<HTMLButtonElement>(null);
   const menu = useRef<HTMLDivElement>(null);
   const menuId = useId();
+  const showSearch = desks.length > 5;
+
+  const filtered = useMemo(() => {
+    const needle = query.trim().toLowerCase();
+    if (!needle) return desks;
+    return desks.filter((d) => `${d.channel} ${d.name} ${d.university}`.toLowerCase().includes(needle));
+  }, [query]);
 
   function place() {
     const box = button.current?.getBoundingClientRect();
     if (!box) return;
-    setCoords({ top: box.bottom + 6, right: Math.max(8, window.innerWidth - box.right) });
+    const mobile = window.innerWidth <= 800;
+    const top = box.bottom + 6;
+    setCoords({
+      top,
+      right: mobile ? 8 : Math.max(8, window.innerWidth - box.right),
+      left: mobile ? 8 : null,
+      maxHeight: Math.max(160, window.innerHeight - top - 16),
+    });
   }
 
   useEffect(() => {
@@ -54,9 +69,9 @@ export function NavDrop() {
         aria-controls={menuId}
         onFocus={(event) => event.currentTarget.scrollIntoView({ inline: "nearest", block: "nearest" })}
         onClick={() => {
-          const box = button.current?.getBoundingClientRect();
-          if (box) setCoords({ top: box.bottom + 6, right: Math.max(8, window.innerWidth - box.right) });
+          place();
           setOpen((v) => !v);
+          if (open) setQuery("");
         }}
       >
         Teams
@@ -67,13 +82,30 @@ export function NavDrop() {
           id={menuId}
           role="menu"
           ref={menu}
-          style={{ display: "block", top: coords.top, right: coords.right }}
+          style={{
+            display: "block",
+            top: coords.top,
+            right: coords.right,
+            left: coords.left ?? undefined,
+            maxHeight: coords.maxHeight,
+          }}
         >
-          {desks.map((d) => (
+          {showSearch ? (
+            <input
+              className="nav-drop-search"
+              type="search"
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+              placeholder="Find a school"
+              aria-label="Find a school"
+            />
+          ) : null}
+          {filtered.map((d) => (
             <Link key={d.slug} href={d.href} role="menuitem" onClick={() => setOpen(false)}>
-              {d.channel} - {d.name}
+              {d.channel} — {d.name}
             </Link>
           ))}
+          {filtered.length === 0 ? <p className="nav-drop-empty">No matching school.</p> : null}
         </div>
       ) : null}
     </div>

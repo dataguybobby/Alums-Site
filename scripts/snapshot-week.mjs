@@ -15,6 +15,7 @@ import { gunzipSync } from "node:zlib";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { COLLEGE } from "./desks-config.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SEASON = 2026;
@@ -33,14 +34,6 @@ const NFLVERSE = {
 
 const ESPN_SCOREBOARD = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard";
 const ESPN_SUMMARY = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary";
-
-const COLLEGE = {
-  oregon: "Oregon",
-  alabama: "Alabama",
-  ohiostate: "Ohio State",
-  georgia: "Georgia",
-  pennstate: "Penn State",
-};
 
 const TEAM_ABBR = { LA: "LAR", WAS: "WSH" };
 const SITE_TO_NFLVERSE = { LAR: "LA", JAC: "JAX" };
@@ -88,7 +81,7 @@ function boxPlayed(box) {
   if (box.result && /^BYE\b/i.test(box.result)) return false;
   if (box.dnp) return false;
   if (num(box.snaps) > 0) return true;
-  if (box.pass || box.rush || box.recLine || box.olLine || box.kick) return true;
+  if (box.pass || box.rush || box.recLine || box.olLine || box.kick || box.punt || box.ret || box.st) return true;
   if (box.def && box.def !== "-" && box.def !== "—" && box.def !== "played") return true;
   return false;
 }
@@ -313,7 +306,7 @@ function buildNflverseWeek(week, sitePlayers, mapping, bundle) {
     const off = num(row.offense_snaps);
     const def = num(row.defense_snaps);
     const st = num(row.st_snaps);
-    snapFor.set(id, { off, def, st, total: off + def || st });
+    snapFor.set(id, { off, def, st, total: off + def + st });
   }
 
   for (const row of weekStats) {
@@ -356,6 +349,7 @@ function buildNflverseWeek(week, sitePlayers, mapping, bundle) {
     const fgAtt = num(row.fg_att);
     const patMade = num(row.pat_made);
     const patAtt = num(row.pat_att);
+    const stTd = num(row.special_teams_tds);
 
     if (att || pyds || ptd) {
       existing.pass = `${cmp}/${att}, ${pyds} yds${ptd ? `, ${ptd} TD` : ""}${pint ? `, ${pint} INT` : ""}`;
@@ -391,10 +385,11 @@ function buildNflverseWeek(week, sitePlayers, mapping, bundle) {
       existing.ff = ff;
       existing.qbHits = qbHits;
     }
-    if (kr || pr) {
+    if (kr || pr || stTd) {
       const bits = [];
       if (kr) bits.push(`${kr} KR, ${kry} yds`);
       if (pr) bits.push(`${pr} PR, ${pry} yds`);
+      if (stTd) bits.push(`${stTd} ST TD`);
       existing.ret = bits.join(", ");
     }
     if (fgAtt || patAtt) {
@@ -417,6 +412,7 @@ function buildNflverseWeek(week, sitePlayers, mapping, bundle) {
     else if (existing.pass || existing.rush || existing.recLine || existing.def || existing.kick || existing.ret) {
       existing.snaps = existing.snaps || 1;
     }
+    if (snaps.st > 0) existing.st = `${snaps.st} ST snaps`;
     if (snaps.off > 0 && !existing.pass && !existing.rush && !existing.recLine) {
       existing.olLine = `${snaps.off} snaps`;
     }
@@ -589,6 +585,47 @@ async function buildEspnWeek(week, sitePlayers, mapping) {
             existing.tfl = num(tfl);
             existing.pd = num(pd);
             existing.defInt = num(ints);
+          }
+          if (cname.includes("kick") && !cname.includes("return") && !cname.includes("off")) {
+            const fg = takeStat(map, ["madeFieldGoals/fieldGoalAttempts", "fg", "fgm/fga"]);
+            const xp = takeStat(map, ["madeExtraPoints/extraPointAttempts", "xp", "xpm/xpa"]);
+            const long = takeStat(map, ["longFieldGoalMade", "long", "lng"]);
+            const fgParts = String(fg).includes("/") ? String(fg).split("/") : ["", ""];
+            existing.fgMade = num(fgParts[0]);
+            existing.fgAtt = num(fgParts[1]);
+            const xpParts = String(xp).includes("/") ? String(xp).split("/") : ["", ""];
+            existing.xpMade = num(xpParts[0]);
+            existing.xpAtt = num(xpParts[1]);
+            const bits = [`${existing.fgMade}/${existing.fgAtt} FG`, `${existing.xpMade}/${existing.xpAtt} XP`];
+            if (num(long)) bits.push(`lng ${long}`);
+            existing.kick = bits.join(", ");
+          }
+          if (cname.includes("punt") && !cname.includes("return")) {
+            const punts = takeStat(map, ["punts", "punt"]);
+            const yds = takeStat(map, ["puntingYards", "puntingYds", "grossPuntingYards", "yds"]);
+            const avg = takeStat(map, ["grossAvgPuntYards", "avg", "puntingAverage"]);
+            const in20 = takeStat(map, ["puntsInside20", "in20", "inside20"]);
+            const bits = [];
+            if (num(punts) && num(yds)) bits.push(`${punts} punts, ${yds} yds`);
+            else if (num(punts)) bits.push(`${punts} punts`);
+            else if (num(yds)) bits.push(`${yds} yds`);
+            if (num(avg)) bits.push(`${avg} avg`);
+            if (num(in20)) bits.push(`${in20} in 20`);
+            if (bits.length) existing.punt = bits.join(", ");
+          }
+          if (cname.includes("return")) {
+            const kr = takeStat(map, ["kickReturns", "kr", "kickReturn"]);
+            const kry = takeStat(map, ["kickReturnYards", "kickReturnYds", "yds"]);
+            const pr = takeStat(map, ["puntReturns", "pr", "puntReturn"]);
+            const pry = takeStat(map, ["puntReturnYards", "puntReturnYds"]);
+            const bits = [];
+            if (num(kr) && num(kry)) bits.push(`${kr} KR, ${kry} yds`);
+            else if (num(kr)) bits.push(`${kr} KR`);
+            else if (num(kry)) bits.push(`${kry} KR yds`);
+            if (num(pr) && num(pry)) bits.push(`${pr} PR, ${pry} yds`);
+            else if (num(pr)) bits.push(`${pr} PR`);
+            else if (num(pry)) bits.push(`${pry} PR yds`);
+            if (bits.length) existing.ret = bits.join(", ");
           }
           bucket[id] = existing;
         }

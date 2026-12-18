@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { playerHref, playerSeasonHref } from "@/lib/desks";
-import { isDef, isOl, stored } from "@/lib/scoring";
+import { isDef, isOl, isSt, stored } from "@/lib/scoring";
 import { showsPpr, type SeasonTotals } from "@/lib/season";
 import { SEASON_YEAR } from "@/lib/site";
 import type { DeskSlug, Player } from "@/lib/types";
@@ -20,6 +20,8 @@ export type CareerFields = {
   def: boolean;
   snaps: boolean;
   kick: boolean;
+  punt: boolean;
+  ret: boolean;
   ppr: boolean;
 };
 
@@ -70,6 +72,17 @@ function careerCells(player: Player, row: CareerRow): Array<{ key: string; value
       { key: "games", value: games },
       { key: "fg", value: present.kick ? `${totals.fgMade}/${totals.fgAtt}` : "" },
       { key: "xp", value: present.kick ? `${totals.xpMade}/${totals.xpAtt}` : "" },
+      { key: "ret", value: present.ret ? `${totals.kr} KR, ${totals.krYds} yds` : "" },
+    ];
+  }
+  if (isSt(player.pos)) {
+    return [
+      { key: "team", value: row.team },
+      { key: "pos", value: row.pos },
+      { key: "games", value: games },
+      { key: "punt", value: present.punt ? `${totals.punts} / ${totals.puntYds}` : "" },
+      { key: "ret", value: present.ret ? `${totals.kr + totals.pr} ret, ${totals.krYds + totals.prYds} yds` : "" },
+      { key: "snaps", value: missingOrZero(totals.stSnaps || totals.snaps, present.snaps) },
     ];
   }
   if (isOl(player.pos)) {
@@ -106,13 +119,14 @@ function headsFor(player: Player): string[] {
   if (player.pos === "RB" || player.pos === "WR" || player.pos === "TE") {
     return ["Season", "Team", "Pos", "G", "Rush yds", "Tgt", "Rec", "Rec yds", "Rec TD", "PPR"];
   }
-  if (player.pos === "K") return ["Season", "Team", "Pos", "G", "FG", "XP"];
+  if (player.pos === "K") return ["Season", "Team", "Pos", "G", "FG", "XP", "KR"];
+  if (isSt(player.pos)) return ["Season", "Team", "Pos", "G", "Punt", "Ret", "Snaps"];
   if (isOl(player.pos)) return ["Season", "Team", "Pos", "G", "Snaps"];
   if (isDef(player.pos)) return ["Season", "Team", "Pos", "G", "Tkl", "Sk", "TFL", "PD", "INT", "FF"];
   return ["Season", "Team", "Pos", "G", "Snaps"];
 }
 
-export function fieldsPresent(rows: Array<{ box?: { pass?: string; rush?: string; recLine?: string; rec?: number; tgt?: number; recYds?: number; recTD?: number; def?: string; tackles?: number; snaps?: number | string; kick?: string; ppr?: number | string; olLine?: string } }>): CareerFields {
+export function fieldsPresent(rows: Array<{ box?: { pass?: string; rush?: string; recLine?: string; rec?: number; tgt?: number; recYds?: number; recTD?: number; def?: string; tackles?: number; snaps?: number | string; kick?: string; punt?: string; ret?: string; st?: string; ppr?: number | string; olLine?: string } }>): CareerFields {
   const present: CareerFields = {
     pass: false,
     rush: false,
@@ -120,6 +134,8 @@ export function fieldsPresent(rows: Array<{ box?: { pass?: string; rush?: string
     def: false,
     snaps: false,
     kick: false,
+    punt: false,
+    ret: false,
     ppr: false,
   };
   for (const row of rows) {
@@ -141,6 +157,9 @@ export function fieldsPresent(rows: Array<{ box?: { pass?: string; rush?: string
     if (box.snaps != null && box.snaps !== "" && box.snaps !== "—") present.snaps = true;
     if (box.olLine && box.olLine !== "-" && box.olLine !== "—") present.snaps = true;
     if (box.kick && box.kick !== "-" && box.kick !== "—") present.kick = true;
+    if (box.punt && box.punt !== "-" && box.punt !== "—") present.punt = true;
+    if (box.ret && box.ret !== "-" && box.ret !== "—") present.ret = true;
+    if (box.st && box.st !== "-" && box.st !== "—") present.snaps = true;
     if (box.ppr != null && box.ppr !== "" && box.ppr !== "-" && box.ppr !== "—") present.ppr = true;
   }
   return present;

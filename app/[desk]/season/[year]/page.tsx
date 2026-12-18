@@ -7,7 +7,7 @@ import { SeasonPicker } from "@/components/SeasonPicker";
 import { StatsUpdated } from "@/components/StatsUpdated";
 import { WeekBoard } from "@/components/WeekBoard";
 import { WeekToggle } from "@/components/WeekToggle";
-import { deskWeekSummary } from "@/lib/board";
+import { deskSeasonSummary, deskWeekSummary } from "@/lib/board";
 import { deskHref, isDeskSlug, requireDesk } from "@/lib/desks";
 import {
   allSeasonParams,
@@ -17,14 +17,16 @@ import {
   parseSeasonYear,
   playersForSchoolSeason,
   seasonBoxes,
+  seasonToDateBoxes,
   seasonWeekNumbers,
 } from "@/lib/history";
+import { parseBoardView } from "@/lib/nav";
 import { deskBreadcrumb, deskHomeH1, deskHomeTitle, deskWeekPath, pageMetadata } from "@/lib/seo";
 import { SEASON_YEAR } from "@/lib/site";
+import { parseWeekParam } from "@/lib/weeks";
 import type { DeskSlug } from "@/lib/types";
 import type { Metadata } from "next";
 
-export const dynamic = "force-static";
 
 export function generateStaticParams() {
   return allSeasonParams();
@@ -48,8 +50,10 @@ export async function generateMetadata({
 
 export default async function PastDeskHomePage({
   params,
+  searchParams,
 }: {
   params: Promise<{ desk: string; year: string }>;
+  searchParams: Promise<{ week?: string; view?: string }>;
 }) {
   const { desk: slug, year: raw } = await params;
   if (!isDeskSlug(slug)) notFound();
@@ -59,12 +63,17 @@ export default async function PastDeskHomePage({
   const desk = requireDesk(slug);
   const deskSlug = desk.slug as DeskSlug;
   const weeks = seasonWeekNumbers(year);
-  const week = latestSeasonWeek(year);
+  const query = await searchParams;
+  const fallbackWeek = latestSeasonWeek(year);
+  const week = parseWeekParam(query.week, fallbackWeek, weeks);
+  const seasonView = parseBoardView(query.view) === "season";
   const file = getSeasonWeek(year, week);
-  const boxes = seasonBoxes(year, week);
+  const boxes = seasonView ? seasonToDateBoxes(year) : seasonBoxes(year, week);
   const players = playersForSchoolSeason(desk.id, year);
   const counts = deskSeasonCounts(players);
-  const summary = deskWeekSummary(desk.name, week, players, boxes);
+  const summary = seasonView
+    ? deskSeasonSummary(desk.name, year, false, players, boxes)
+    : deskWeekSummary(desk.name, week, players, boxes);
 
   return (
     <>
@@ -108,7 +117,7 @@ export default async function PastDeskHomePage({
             <SeasonPicker deskSlug={deskSlug} year={year} />
             <div className="section-head">
               <div>
-                <h2>Week {week} board</h2>
+                <h2>{seasonView ? `${year} season totals` : `Week ${week} board`}</h2>
                 <p className="lede-summary">{summary}</p>
                 <StatsUpdated iso={file?.lastUpdated ?? null} />
                 <p>Result, line, and PPR from the stored {year} snapshots. A bye is never a game.</p>
@@ -120,7 +129,10 @@ export default async function PastDeskHomePage({
             <WeekToggle
               weeks={weeks}
               selected={week}
-              hrefFor={(n) => deskWeekPath(desk, n, week, Boolean(getSeasonWeek(year, n)), year)}
+              hrefFor={(n) => deskWeekPath(desk, n, fallbackWeek, Boolean(getSeasonWeek(year, n)), year)}
+              seasonHref={`${deskHref(deskSlug, undefined, year)}?view=season`}
+              seasonSelected={seasonView}
+              seasonLabel="Total season"
             />
             <WeekBoard players={players} boxes={boxes} deskSlug={deskSlug} blankMissing />
             <p className="coverage-note">

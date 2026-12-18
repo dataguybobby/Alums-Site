@@ -3,7 +3,7 @@ import path from "node:path";
 import historyJson from "@/data/players-history.json";
 import { getDeskBySchool } from "./desks";
 import { allPlayers, getPlayer, playersForSchool } from "./players";
-import type { WeekRow } from "./season";
+import { seasonBoardBoxes, type WeekRow } from "./season";
 import { HISTORY_START_YEAR, SEASON_YEAR } from "./site";
 import { canonicalTeam } from "./teams";
 import { DESK_SLUGS, type DeskSlug, type Player, type WeekBox, type WeekFile } from "./types";
@@ -170,6 +170,10 @@ export function getSeasonWeek(year: number, week: number): WeekFile | undefined 
 
 export function seasonBoxes(year: number, week: number): Record<string, WeekBox> {
   return getSeasonWeek(year, week)?.players || {};
+}
+
+export function seasonToDateBoxes(year: number): Record<string, WeekBox> {
+  return seasonBoardBoxes(seasonWeekNumbers(year).map((week) => seasonBoxes(year, week)));
 }
 
 export function playerSeasonRows(playerId: string, year: number): WeekRow[] {

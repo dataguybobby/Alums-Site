@@ -12,15 +12,16 @@ import {
   parseSeasonYear,
   playersForSchoolSeason,
   seasonBoxes,
+  seasonToDateBoxes,
   seasonWeekNumbers,
 } from "@/lib/history";
+import { parseBoardView } from "@/lib/nav";
 import { deskBreadcrumb, deskStatsH1, deskStatsTitle, pageMetadata } from "@/lib/seo";
 import { parseWeekParam } from "@/lib/weeks";
 import { SEASON_YEAR } from "@/lib/site";
 import type { DeskSlug } from "@/lib/types";
 import type { Metadata } from "next";
 
-export const dynamic = "force-static";
 
 export function generateStaticParams() {
   return allSeasonParams();
@@ -47,7 +48,7 @@ export default async function PastStatsPage({
   searchParams,
 }: {
   params: Promise<{ desk: string; year: string }>;
-  searchParams: Promise<{ week?: string }>;
+  searchParams: Promise<{ week?: string; view?: string }>;
 }) {
   const { desk: slug, year: raw } = await params;
   if (!isDeskSlug(slug)) notFound();
@@ -60,8 +61,9 @@ export default async function PastStatsPage({
   const weeks = seasonWeekNumbers(year);
   const fallback = latestSeasonWeek(year);
   const selectedWeek = parseWeekParam(query.week, fallback, weeks);
+  const seasonView = parseBoardView(query.view) === "season";
   const players = playersForSchoolSeason(desk.id, year);
-  const boxes = seasonBoxes(year, selectedWeek);
+  const boxes = seasonView ? seasonToDateBoxes(year) : seasonBoxes(year, selectedWeek);
   const file = getSeasonWeek(year, selectedWeek);
 
   return (
@@ -86,6 +88,10 @@ export default async function PastStatsPage({
               selectedWeek={selectedWeek}
               deskSlug={deskSlug}
               statsHref={deskHref(deskSlug, "stats", year)}
+              seasonHref={`${deskHref(deskSlug, "stats", year)}?view=season`}
+              seasonSelected={seasonView}
+              seasonLabel="Total season"
+              boardTitle={seasonView ? `${year} season totals` : undefined}
             />
           </div>
         </section>

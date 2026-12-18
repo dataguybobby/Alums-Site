@@ -212,6 +212,21 @@ export default async function PlayerPage({
                             <b>Kicking:</b> {dash(box?.kick)}
                           </p>
                         ) : null}
+                        {player.pos === "P" ? (
+                          <p>
+                            <b>Punting:</b> {dash(box?.punt || box?.snaps)}
+                          </p>
+                        ) : null}
+                        {box?.ret ? (
+                          <p>
+                            <b>Returns:</b> {dash(box.ret)}
+                          </p>
+                        ) : null}
+                        {box?.st ? (
+                          <p>
+                            <b>Special teams:</b> {dash(box.st)}
+                          </p>
+                        ) : null}
                       </div>
                       <div className="card pad">
                         <h2 style={{ marginBottom: 10, textTransform: "uppercase" }}>Fantasy</h2>

@@ -1,6 +1,6 @@
 import { getDeskBySchool } from "./desks";
 import { countNoun } from "./grammar";
-import { dash, hasSnap, isDef, isOl, isSkill, signedYdsToken, stored } from "./scoring";
+import { dash, hasSnap, isDef, isOl, isSkill, isSt, signedYdsToken, stored } from "./scoring";
 import { canonicalTeam, formatStatText } from "./teams";
 import type { DeskSlug, Player, WeekBox } from "./types";
 
@@ -19,28 +19,39 @@ export function teamScore(box: WeekBox | undefined): string {
 
 export function statLine(player: Player, box: WeekBox | undefined): string {
   if (!hasSnap(box)) return "—";
+  const snaps = Number(box?.snaps);
+  const snapLine = Number.isFinite(snaps) && snaps > 0 ? countNoun(snaps, "snap") : "";
   if (isOl(player.pos)) {
     if (box?.olLine && box.olLine !== "-" && box.olLine !== "—") return box.olLine;
-    const snaps = Number(box?.snaps);
-    if (Number.isFinite(snaps) && snaps > 0) return countNoun(snaps, "snap");
-    return "—";
+    return snapLine || "—";
   }
-  if (player.pos === "QB") return box?.pass && box.pass !== "-" ? box.pass : "—";
+  if (player.pos === "QB") return box?.pass && box.pass !== "-" && box.pass !== "—" ? box.pass : snapLine || "—";
   if (player.pos === "RB") {
-    const rush = box?.rush && box.rush !== "-" ? box.rush : "";
-    const rec = box?.recLine && box.recLine !== "-" ? box.recLine : "";
-    return [rush, rec].filter(Boolean).join(" | ") || "—";
+    const rush = box?.rush && box.rush !== "-" && box.rush !== "—" ? box.rush : "";
+    const rec = box?.recLine && box.recLine !== "-" && box.recLine !== "—" ? box.recLine : "";
+    return [rush, rec].filter(Boolean).join(" | ") || snapLine || "—";
   }
   if (player.pos === "WR" || player.pos === "TE") {
-    return box?.recLine && box.recLine !== "-" ? box.recLine : "—";
+    return box?.recLine && box.recLine !== "-" && box.recLine !== "—" ? box.recLine : snapLine || "—";
   }
-  if (player.pos === "K") return box?.kick && box.kick !== "-" ? box.kick : "—";
+  if (isSt(player.pos)) {
+    const kick = box?.kick && box.kick !== "-" && box.kick !== "—" ? box.kick : "";
+    const punt = box?.punt && box.punt !== "-" && box.punt !== "—" ? box.punt : "";
+    const ret = box?.ret && box.ret !== "-" && box.ret !== "—" ? box.ret : "";
+    const st = box?.st && box.st !== "-" && box.st !== "—" ? box.st : "";
+    return [kick, punt, ret, st].filter(Boolean).join(" | ") || snapLine || "—";
+  }
   if (isDef(player.pos)) {
     const def = box?.def && box.def !== "-" ? box.def : "";
-    const st = box?.st ? `ST ${box.st}` : "";
-    return [def, st].filter(Boolean).join(" | ") || "—";
+    const ret = box?.ret && box.ret !== "-" ? box.ret : "";
+    const st = box?.st && box.st !== "-" ? box.st : "";
+    return [def, ret, st].filter(Boolean).join(" | ") || snapLine || "—";
   }
-  return box?.note || "—";
+  const extra = [box?.kick, box?.punt, box?.ret, box?.st].filter(
+    (value) => value && value !== "-" && value !== "—",
+  );
+  if (extra.length) return extra.join(" | ");
+  return box?.note || snapLine || "—";
 }
 
 export function pprCell(player: Player, box: WeekBox | undefined): string {
@@ -59,24 +70,8 @@ function tickerRest(player: Player, box: WeekBox | undefined): string {
   if ((player.league || "NFL") === "CFL") {
     return `${tag} · CFL · ${formatStatText(box?.result || box?.note)}`;
   }
-  if (player.pos === "QB") return `${tag} · ${formatStatText(box?.pass)}` + tickerPpr(box);
-  if (player.pos === "RB") {
-    const rush = box?.rush && box.rush !== "—" ? box.rush : box?.note || "—";
-    return `${tag} · ${formatStatText(rush)}` + tickerPpr(box);
-  }
-  if (player.pos === "WR" || player.pos === "TE") {
-    return `${tag} · ${formatStatText(box?.recLine || box?.note)}` + tickerPpr(box);
-  }
-  if (player.pos === "K") return `${tag} · ${formatStatText(box?.kick || box?.note)}`;
-  if (isDef(player.pos)) {
-    const def = formatStatText(box?.def || box?.note);
-    const st = box?.st ? ` · ST ${formatStatText(box.st)}` : "";
-    return `${tag} · ${def}${st}`;
-  }
-  if (isOl(player.pos)) {
-    return `${tag} · ${formatStatText(box?.olLine || box?.result)}`;
-  }
-  return `${tag} · ${formatStatText(box?.note || box?.result)}`;
+  const rest = `${tag} · ${statLine(player, box)}`;
+  return isSkill(player.pos) ? rest + tickerPpr(box) : rest;
 }
 
 export function tickerItem(player: Player, box: WeekBox | undefined): TickerItem {

@@ -308,6 +308,47 @@ function mergePlayer(
       existing.defInt = num(ints);
     }
   }
+  if (cat.includes("kick") && !cat.includes("return") && !cat.includes("off")) {
+    const fg = takeStat(m, ["madeFieldGoals/fieldGoalAttempts", "fg", "fgm/fga"]);
+    const xp = takeStat(m, ["madeExtraPoints/extraPointAttempts", "xp", "xpm/xpa"]);
+    const long = takeStat(m, ["longFieldGoalMade", "long", "lng"]);
+    const fgParts = String(fg).includes("/") ? String(fg).split("/") : ["", ""];
+    existing.fgMade = num(fgParts[0]);
+    existing.fgAtt = num(fgParts[1]);
+    const xpParts = String(xp).includes("/") ? String(xp).split("/") : ["", ""];
+    existing.xpMade = num(xpParts[0]);
+    existing.xpAtt = num(xpParts[1]);
+    const bits = [`${existing.fgMade}/${existing.fgAtt} FG`, `${existing.xpMade}/${existing.xpAtt} XP`];
+    if (num(long)) bits.push(`lng ${long}`);
+    existing.kick = bits.join(", ");
+  }
+  if (cat.includes("punt") && !cat.includes("return")) {
+    const punts = takeStat(m, ["punts", "punt"]);
+    const yds = takeStat(m, ["puntingYards", "puntingYds", "grossPuntingYards", "yds"]);
+    const avg = takeStat(m, ["grossAvgPuntYards", "avg", "puntingAverage"]);
+    const in20 = takeStat(m, ["puntsInside20", "in20", "inside20"]);
+    const bits: string[] = [];
+    if (num(punts) && num(yds)) bits.push(`${punts} punts, ${yds} yds`);
+    else if (num(punts)) bits.push(`${punts} punts`);
+    else if (num(yds)) bits.push(`${yds} yds`);
+    if (num(avg)) bits.push(`${avg} avg`);
+    if (num(in20)) bits.push(`${in20} in 20`);
+    if (bits.length) existing.punt = bits.join(", ");
+  }
+  if (cat.includes("return")) {
+    const kr = takeStat(m, ["kickReturns", "kr", "kickReturn"]);
+    const kry = takeStat(m, ["kickReturnYards", "kickReturnYds", "yds"]);
+    const pr = takeStat(m, ["puntReturns", "pr", "puntReturn"]);
+    const pry = takeStat(m, ["puntReturnYards", "puntReturnYds"]);
+    const bits: string[] = [];
+    if (num(kr) && num(kry)) bits.push(`${kr} KR, ${kry} yds`);
+    else if (num(kr)) bits.push(`${kr} KR`);
+    else if (num(kry)) bits.push(`${kry} KR yds`);
+    if (num(pr) && num(pry)) bits.push(`${pr} PR, ${pry} yds`);
+    else if (num(pr)) bits.push(`${pr} PR`);
+    else if (num(pry)) bits.push(`${pry} PR yds`);
+    if (bits.length) existing.ret = bits.join(", ");
+  }
   bucket[id] = existing;
 }
 

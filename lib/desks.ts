@@ -52,23 +52,8 @@ export function requireDesk(slug: string): Desk {
   return desk;
 }
 
-export function deskBodyClass(slug: DeskSlug): string {
-  switch (slug) {
-    case "producks":
-      return "channel";
-    case "protide":
-      return "channel tide";
-    case "probucks":
-      return "channel bucks";
-    case "prodawgs":
-      return "channel dawgs";
-    case "prolions":
-      return "channel lions";
-    default: {
-      const _never: never = slug;
-      return _never;
-    }
-  }
+export function deskBodyClass(slug: DeskSlug | string): string {
+  return getDesk(slug)?.bodyClass || "channel";
 }
 
 export function schoolLabel(schoolId: SchoolId | string, yearsAtSchool?: string): string {

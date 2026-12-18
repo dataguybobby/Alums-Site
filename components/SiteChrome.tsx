@@ -5,11 +5,10 @@ import { StaticHeader } from "@/components/StaticHeader";
 import { Ticker } from "@/components/Ticker";
 import { deskTickerItems, networkTickerItems } from "@/lib/ticker";
 import type { Desk } from "@/lib/types";
-import { boxesForWeek, resolveDefaultWeek } from "@/lib/weeks";
+import { boxesForTicker } from "@/lib/weeks";
 
 export async function DeskChrome({ desk, children }: { desk: Desk; children: ReactNode }) {
-  const fallback = await resolveDefaultWeek();
-  const { boxes } = await boxesForWeek(fallback.week);
+  const boxes = await boxesForTicker();
   return (
     <div className={`page ${desk.bodyClass}`}>
       <Header desk={desk} />
@@ -21,8 +20,7 @@ export async function DeskChrome({ desk, children }: { desk: Desk; children: Rea
 }
 
 export async function NetworkChrome({ children }: { children: ReactNode }) {
-  const fallback = await resolveDefaultWeek();
-  const { boxes } = await boxesForWeek(fallback.week);
+  const boxes = await boxesForTicker();
   return (
     <div className="page network">
       <Header />

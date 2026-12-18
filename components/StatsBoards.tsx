@@ -5,7 +5,7 @@ import { useMemo, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { avg, parseBox, pct, pprCell, statLine } from "@/lib/format";
 import { deskHref, playerHref } from "@/lib/desks";
-import { dash, hasSnap, isDef, isOl, pprValue } from "@/lib/scoring";
+import { dash, hasSnap, isDef, isOl, isSt, pprValue } from "@/lib/scoring";
 import type { DeskSlug, Player, WeekBox } from "@/lib/types";
 
 const POS = [
@@ -26,13 +26,17 @@ type Props = {
   selectedWeek: number;
   deskSlug: DeskSlug;
   statsHref?: string;
+  seasonHref?: string;
+  seasonSelected?: boolean;
+  seasonLabel?: string;
+  boardTitle?: string;
 };
 
 function posMatch(p: Player, filter: string, box: WeekBox | undefined): boolean {
   if (filter === "all") return true;
   if (filter === "DEF") return isDef(p.pos);
   if (filter === "OL") return isOl(p.pos);
-  if (filter === "ST") return p.pos === "K" || !!box?.st || !!box?.ret;
+  if (filter === "ST") return isSt(p.pos) || !!box?.st || !!box?.ret || !!box?.kick || !!box?.punt;
   if (filter === "CFL") return (p.league || "NFL") === "CFL";
   return p.pos === filter;
 }
@@ -67,7 +71,18 @@ function Table({
   );
 }
 
-export function StatsBoards({ players, boxes, weeks, selectedWeek, deskSlug, statsHref }: Props) {
+export function StatsBoards({
+  players,
+  boxes,
+  weeks,
+  selectedWeek,
+  deskSlug,
+  statsHref,
+  seasonHref,
+  seasonSelected = false,
+  seasonLabel = "Season so far",
+  boardTitle,
+}: Props) {
   const week = selectedWeek;
   const [filter, setFilter] = useState<(typeof POS)[number][0]>("all");
 
@@ -106,16 +121,29 @@ export function StatsBoards({ players, boxes, weeks, selectedWeek, deskSlug, sta
   const receiving = sorted.filter((p) => p.pos === "WR" || p.pos === "TE");
   const defense = sorted.filter((p) => isDef(p.pos));
   const line = sorted.filter((p) => isOl(p.pos));
+  const special = sorted.filter(
+    (p) => isSt(p.pos) || boxes[p.id]?.kick || boxes[p.id]?.punt || boxes[p.id]?.ret || boxes[p.id]?.st,
+  );
 
   return (
     <>
-      <div className="filters week-filters" role="group" aria-label="Select week">
+      <div className="filters week-filters" role="group" aria-label="Select week or season">
+        {seasonHref ? (
+          <Link
+            href={seasonHref}
+            scroll={false}
+            className={`filter${seasonSelected ? " active" : ""}`}
+            aria-current={seasonSelected ? "true" : undefined}
+          >
+            {seasonLabel}
+          </Link>
+        ) : null}
         {weeks.map((n) => (
           <Link
             key={n}
             href={`${statsHref || deskHref(deskSlug, "stats")}?week=${n}`}
             scroll={false}
-            className={`filter${n === week ? " active" : ""}`}
+            className={`filter${!seasonSelected && n === week ? " active" : ""}`}
           >
             Week {n}
           </Link>
@@ -134,7 +162,7 @@ export function StatsBoards({ players, boxes, weeks, selectedWeek, deskSlug, sta
         ))}
       </div>
       <Table
-        title={`Week ${week} board`}
+        title={boardTitle || `Week ${week} board`}
         heads={["Rank", "Player", "Pos", "Pro team", "Result", "Line", "PPR"]}
         rows={sorted.map((p, i) => (
           <tr key={p.id}>
@@ -249,6 +277,25 @@ export function StatsBoards({ players, boxes, weeks, selectedWeek, deskSlug, sta
                 <td>{w?.result || "—"}</td>
                 <td>{dash(w?.snaps)}</td>
                 <td>{dash(w?.olLine)}</td>
+              </tr>
+            );
+          })}
+      />
+      ) : null}
+      {special.length ? (
+      <Table
+        title="Special teams"
+        heads={["Player", "Pos", "Team", "Result", "Kick", "Punt", "Returns", "ST snaps"]}
+        rows={special.map((p) => {
+            const w = boxes[p.id];
+            return (
+              <tr key={p.id}>
+                {nameCells(p)}
+                <td>{w?.result || "—"}</td>
+                <td>{dash(w?.kick)}</td>
+                <td>{dash(w?.punt)}</td>
+                <td>{dash(w?.ret)}</td>
+                <td>{dash(w?.st || (isSt(p.pos) ? w?.snaps : ""))}</td>
               </tr>
             );
           })}

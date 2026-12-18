@@ -17,14 +17,10 @@ export function StaticHeader() {
           THE&nbsp;ALUMS
         </Link>
         <nav className="nav-bar" aria-label="Primary">
-          <div className="nav-links">
-            <Link href="/" className="active">
-              Network
-            </Link>
-          </div>
+          <div className="nav-links" />
           <details className="nav-drop">
             <summary className="nav-drop-btn">Teams</summary>
-            <div className="nav-drop-menu" style={{ display: "block", position: "absolute", top: "100%", right: 0 }}>
+            <div className="nav-drop-menu nav-drop-menu-static">
               {desks.map((d) => (
                 <Link key={d.slug} href={d.href}>
                   {d.channel} - {d.name}

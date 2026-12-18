@@ -158,11 +158,37 @@ footer {
   display: none;
   position: fixed;
   min-width: 220px;
+  max-width: min(420px, calc(100vw - 16px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
   background: #111;
   border: 1px solid #fee123;
   border-radius: 10px;
   padding: 8px;
   z-index: 80;
+}
+.nav-drop-menu-static {
+  display: block;
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  max-height: min(70vh, 480px);
+}
+.nav-drop-search {
+  display: block;
+  width: 100%;
+  margin: 0 0 8px;
+  padding: 8px 10px;
+  border: 1px solid #fee123;
+  border-radius: 8px;
+  background: #111;
+  color: #f7f3e8;
+  font: inherit;
+}
+.nav-drop-empty {
+  padding: 8px 12px;
+  color: #8a9a91;
+  font-size: 13px;
 }
 .nav-drop-menu a {
   display: block;
@@ -187,17 +213,19 @@ footer {
 }
 .ticker-item {
   flex-shrink: 0;
+  white-space: nowrap;
 }
 .ticker-track {
   display: flex;
+  flex-wrap: nowrap;
   gap: 40px;
   padding: 10px 0;
   white-space: nowrap;
   animation-name: tick;
-  animation-duration: var(--ticker-duration, 260s);
+  animation-duration: var(--ticker-duration, 80s);
   animation-timing-function: linear;
   animation-iteration-count: infinite;
-  animation-play-state: var(--ticker-play, paused);
+  animation-play-state: var(--ticker-play, running);
   width: max-content;
 }
 .ticker:hover .ticker-track,
@@ -370,6 +398,7 @@ h4 {
   flex-wrap: wrap;
   gap: 8px;
   margin: 0 0 16px;
+  max-width: 100%;
 }
 .filter {
   background: transparent;

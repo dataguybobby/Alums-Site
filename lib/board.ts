@@ -1,6 +1,6 @@
 import { desks } from "./desks";
 import { countNoun } from "./grammar";
-import { hasSnap, isDef, isSkill, pprValue } from "./scoring";
+import { isDef, isSkill, pprValue } from "./scoring";
 import { weekPlayed } from "./season";
 import { playerHref, schoolName } from "./desks";
 import type { Desk, DeskSlug, Player, SkillPosition, WeekBox } from "./types";
@@ -64,7 +64,7 @@ export function sundayKings(players: Player[], boxes: Record<string, WeekBox>, n
 }
 
 export function snappedPlayers(players: Player[], boxes: Record<string, WeekBox>): Player[] {
-  return players.filter((p) => (p.league || "NFL") !== "CFL" && hasSnap(boxes[p.id]));
+  return players.filter((p) => (p.league || "NFL") !== "CFL" && weekPlayed(boxes[p.id]));
 }
 
 export function rankPerformers(players: Player[], boxes: Record<string, WeekBox>): Player[] {
@@ -98,6 +98,29 @@ export function deskWeekSummary(
   const leader = skill.slice().sort((a, b) => pprValue(boxes[b.id]) - pprValue(boxes[a.id]))[0];
   const leaderPpr = leader ? pprValue(boxes[leader.id]) : 0;
   let line = `In Week ${week}, ${schoolName} alumni combined for ${total} PPR across ${snapped.length} players with a snap`;
+  if (leader && leaderPpr) {
+    line += `, led by ${leader.name} (${leaderPpr} PPR)`;
+  }
+  return `${line}.`;
+}
+
+export function deskSeasonSummary(
+  schoolName: string,
+  year: number,
+  inProgress: boolean,
+  players: Player[],
+  boxes: Record<string, WeekBox>,
+): string {
+  const snapped = snappedPlayers(players, boxes);
+  const label = inProgress ? `${year} so far` : String(year);
+  if (!snapped.length) {
+    return `In ${label}, no ${schoolName} alumni recorded a snap in the stored boxes.`;
+  }
+  const skill = snapped.filter((p) => !isDef(p.pos) && isSkill(p.pos));
+  const total = Math.round(skill.reduce((sum, p) => sum + pprValue(boxes[p.id]), 0) * 10) / 10;
+  const leader = skill.slice().sort((a, b) => pprValue(boxes[b.id]) - pprValue(boxes[a.id]))[0];
+  const leaderPpr = leader ? pprValue(boxes[leader.id]) : 0;
+  let line = `In ${label}, ${schoolName} alumni combined for ${total} PPR across ${snapped.length} players with a snap`;
   if (leader && leaderPpr) {
     line += `, led by ${leader.name} (${leaderPpr} PPR)`;
   }

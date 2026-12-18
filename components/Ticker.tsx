@@ -69,13 +69,10 @@ export function Ticker({ items }: Props) {
 
   if (!items.length) return <div className="ticker" aria-hidden="true" />;
 
-  const style =
-    duration != null
-      ? ({
-          "--ticker-duration": `${duration}s`,
-          "--ticker-play": "running",
-        } as CSSProperties)
-      : undefined;
+  const style = {
+    "--ticker-duration": `${duration ?? 80}s`,
+    "--ticker-play": "running",
+  } as CSSProperties;
 
   return (
     <div className="ticker" aria-label="Week ticker">

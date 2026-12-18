@@ -5,10 +5,18 @@ import { SeasonPicker } from "@/components/SeasonPicker";
 import { StatsBoards } from "@/components/StatsBoards";
 import { StatsUpdated } from "@/components/StatsUpdated";
 import { deskHref, isDeskSlug, requireDesk } from "@/lib/desks";
+import { parseBoardView } from "@/lib/nav";
 import { SEASON_YEAR } from "@/lib/site";
 import { playersForSchool } from "@/lib/players";
 import { deskBreadcrumb, deskStatsH1, deskStatsTitle, pageMetadata } from "@/lib/seo";
-import { availableWeeks, boxesForWeek, parseWeekParam, resolveDefaultWeek } from "@/lib/weeks";
+import {
+  availableWeeks,
+  boxesForSeasonSoFar,
+  boxesForWeek,
+  latestSnapshotUpdated,
+  parseWeekParam,
+  resolveDefaultWeek,
+} from "@/lib/weeks";
 import type { DeskSlug } from "@/lib/types";
 import type { Metadata } from "next";
 
@@ -34,7 +42,7 @@ export default async function StatsPage({
   searchParams,
 }: {
   params: Promise<{ desk: string }>;
-  searchParams: Promise<{ week?: string }>;
+  searchParams: Promise<{ week?: string; view?: string }>;
 }) {
   const { desk: slug } = await params;
   if (!isDeskSlug(slug)) notFound();
@@ -44,8 +52,11 @@ export default async function StatsPage({
   const weeks = await availableWeeks();
   const fallback = await resolveDefaultWeek();
   const selectedWeek = parseWeekParam(query.week, fallback.week, weeks);
+  const seasonView = parseBoardView(query.view) === "season";
   const players = playersForSchool(desk.id);
-  const { boxes, lastUpdated } = await boxesForWeek(selectedWeek);
+  const packed = seasonView ? null : await boxesForWeek(selectedWeek);
+  const boxes = seasonView ? await boxesForSeasonSoFar(weeks) : packed?.boxes || {};
+  const lastUpdated = packed?.lastUpdated ?? latestSnapshotUpdated();
 
   return (
     <>
@@ -68,6 +79,10 @@ export default async function StatsPage({
               weeks={weeks}
               selectedWeek={selectedWeek}
               deskSlug={deskSlug}
+              seasonHref={`${deskHref(deskSlug, "stats")}?view=season`}
+              seasonSelected={seasonView}
+              seasonLabel="Season so far"
+              boardTitle={seasonView ? `${SEASON_YEAR} season so far` : undefined}
             />
           </div>
         </section>

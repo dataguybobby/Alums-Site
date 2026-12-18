@@ -1,8 +1,10 @@
-export const DESK_SLUGS = ["producks", "protide", "probucks", "prodawgs", "prolions"] as const;
-export type DeskSlug = (typeof DESK_SLUGS)[number];
+import desksJson from "@/data/desks.json";
 
-export const SCHOOL_IDS = ["oregon", "alabama", "ohiostate", "georgia", "pennstate"] as const;
-export type SchoolId = (typeof SCHOOL_IDS)[number];
+export const DESK_SLUGS = desksJson.map((desk) => desk.slug);
+export type DeskSlug = (typeof desksJson)[number]["slug"];
+
+export const SCHOOL_IDS = desksJson.map((desk) => desk.id);
+export type SchoolId = (typeof desksJson)[number]["id"];
 
 export const SKILL_POSITIONS = ["QB", "RB", "WR", "TE"] as const;
 export type SkillPosition = (typeof SKILL_POSITIONS)[number];
@@ -25,6 +27,9 @@ export type DefPosition = (typeof DEF_POSITIONS)[number];
 
 export const OL_POSITIONS = ["OT", "OL", "G", "C", "OG", "OC"] as const;
 
+export const ST_POSITIONS = ["K", "P", "LS"] as const;
+export type StPosition = (typeof ST_POSITIONS)[number];
+
 export type WeekStatus = "final" | "provisional" | "scheduled";
 
 export type WeekBox = {
@@ -35,6 +40,7 @@ export type WeekBox = {
   def?: string;
   olLine?: string;
   kick?: string;
+  punt?: string;
   ret?: string;
   st?: string;
   note?: string;
@@ -97,6 +103,7 @@ export type Desk = {
   id: SchoolId | string;
   slug: DeskSlug;
   name: string;
+  college?: string;
   channel: string;
   mascot: string;
   university: string;

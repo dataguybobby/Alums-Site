@@ -3,7 +3,9 @@ import path from "node:path";
 import seasonJson from "@/data/season.json";
 import { buildEspnWeek, clampWeek, getCurrentWeekInfo } from "./espn";
 import { allPlayers } from "./players";
-import { isStubBox } from "./scoring";
+import { hasStatText, isStubBox } from "./scoring";
+import { seasonBoardBoxes, weekPlayed } from "./season";
+import { MIN_TICKER_LINES, mergeTickerBoxes } from "./ticker";
 import { MAX_WEEK, MIN_WEEK, SEASON_YEAR } from "./site";
 import type { EspnWeekPayload, Player, WeekBox, WeekFile } from "./types";
 
@@ -103,10 +105,41 @@ export async function getLiveWeek(week: number): Promise<EspnWeekPayload | null>
   }
 }
 
+const LIVE_TEXT_FIELDS = ["pass", "rush", "recLine", "def", "olLine", "kick", "punt", "ret", "st", "note"] as const;
+const LIVE_NUM_FIELDS = [
+  "tgt",
+  "rec",
+  "recYds",
+  "recTD",
+  "tackles",
+  "sacks",
+  "tfl",
+  "pd",
+  "defInt",
+  "ff",
+  "qbHits",
+  "fgMade",
+  "fgAtt",
+  "xpMade",
+  "xpAtt",
+  "rushTD",
+] as const;
+
 export function mergeBox(stamped: WeekBox | undefined, live: WeekBox | undefined): WeekBox {
-  if (stamped && !isStubBox(stamped)) return stamped;
-  if (live) return live;
-  return stamped || { result: "—", snaps: 0, ppr: "—" };
+  if (!live) return stamped || { result: "—", snaps: 0, ppr: "—" };
+  if (!stamped || isStubBox(stamped)) return live;
+  const out: WeekBox = { ...stamped };
+  for (const key of LIVE_TEXT_FIELDS) {
+    if (!hasStatText(out[key]) && hasStatText(live[key])) out[key] = live[key];
+  }
+  for (const key of LIVE_NUM_FIELDS) {
+    if (out[key] == null && live[key] != null) out[key] = live[key];
+  }
+  if (!hasStatText(out.ppr) && live.ppr != null && live.ppr !== "") out.ppr = live.ppr;
+  if ((out.snaps == null || out.snaps === "" || out.snaps === "—") && live.snaps != null) {
+    out.snaps = live.snaps;
+  }
+  return out;
 }
 
 function espnForWeek(
@@ -157,4 +190,23 @@ export async function boxesForWeek(week: number): Promise<{
 
 export function playerBox(player: Player, boxes: Record<string, WeekBox>): WeekBox {
   return boxes[player.id] || { result: "—", snaps: 0, ppr: "—" };
+}
+
+/** Prefer the live week; if it's still in progress or thin, fill from the previous week. */
+export async function boxesForTicker(): Promise<Record<string, WeekBox>> {
+  const fallback = await resolveDefaultWeek();
+  const packed = await boxesForWeek(fallback.week);
+  let boxes = packed.boxes;
+  const played = Object.values(boxes).filter((box) => weekPlayed(box)).length;
+  const thin = packed.status !== "final" || played < MIN_TICKER_LINES;
+  if (thin && fallback.week > 1) {
+    const previous = (await boxesForWeek(fallback.week - 1)).boxes;
+    boxes = mergeTickerBoxes(boxes, previous);
+  }
+  return boxes;
+}
+
+export async function boxesForSeasonSoFar(weeks: number[]): Promise<Record<string, WeekBox>> {
+  const packed = await Promise.all(weeks.map((n) => boxesForWeek(n)));
+  return seasonBoardBoxes(packed.map((row) => row.boxes));
 }

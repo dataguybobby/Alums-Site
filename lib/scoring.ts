@@ -1,5 +1,5 @@
 import { formatStatText } from "./teams";
-import { DEF_POSITIONS, OL_POSITIONS, SKILL_POSITIONS, type WeekBox } from "./types";
+import { DEF_POSITIONS, OL_POSITIONS, SKILL_POSITIONS, ST_POSITIONS, type WeekBox } from "./types";
 
 export function isSkill(pos: string): boolean {
   return (SKILL_POSITIONS as readonly string[]).includes(pos);
@@ -11,6 +11,10 @@ export function isDef(pos: string): boolean {
 
 export function isOl(pos: string): boolean {
   return (OL_POSITIONS as readonly string[]).includes(pos);
+}
+
+export function isSt(pos: string): boolean {
+  return (ST_POSITIONS as readonly string[]).includes(pos);
 }
 
 export function num(v: unknown): number {
@@ -53,8 +57,16 @@ export function isStubBox(box: WeekBox | undefined): boolean {
   if (box.recLine && box.recLine !== "-" && box.recLine !== "—") return false;
   if (box.def && box.def !== "-" && box.def !== "—" && box.def !== "played") return false;
   if (box.olLine && box.olLine !== "-") return false;
+  if (box.kick && box.kick !== "-" && box.kick !== "—") return false;
+  if (box.punt && box.punt !== "-" && box.punt !== "—") return false;
+  if (box.ret && box.ret !== "-" && box.ret !== "—") return false;
+  if (box.st && box.st !== "-" && box.st !== "—") return false;
   if (typeof box.ppr === "number" && box.ppr !== 0) return false;
   return true;
+}
+
+export function hasStatText(value: unknown): boolean {
+  return Boolean(value) && value !== "-" && value !== "—";
 }
 
 export function hasSnap(box: WeekBox | undefined): boolean {
@@ -63,9 +75,19 @@ export function hasSnap(box: WeekBox | undefined): boolean {
   if (box.result && /^DNP\b/i.test(String(box.result))) return false;
   if (box.snaps != null && box.snaps !== "" && box.snaps !== "—") {
     const n = Number(box.snaps);
-    return !Number.isNaN(n) && n > 0;
+    if (!Number.isNaN(n) && n > 0) return true;
   }
-  return false;
+  return (
+    hasStatText(box.pass) ||
+    hasStatText(box.rush) ||
+    hasStatText(box.recLine) ||
+    hasStatText(box.def) ||
+    hasStatText(box.olLine) ||
+    hasStatText(box.kick) ||
+    hasStatText(box.punt) ||
+    hasStatText(box.ret) ||
+    hasStatText(box.st)
+  );
 }
 
 export function dash(v: unknown): string {

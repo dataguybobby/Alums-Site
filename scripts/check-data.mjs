@@ -95,7 +95,17 @@ function weekPlayed(box) {
   if (box.dnp) return false;
   const snaps = Number(box.snaps);
   if (Number.isFinite(snaps) && snaps > 0) return true;
-  return Boolean(box.pass || box.rush || box.recLine || box.olLine || box.kick || (box.def && box.def !== "played"));
+  return Boolean(
+    box.pass ||
+      box.rush ||
+      box.recLine ||
+      box.olLine ||
+      box.kick ||
+      box.punt ||
+      box.ret ||
+      box.st ||
+      (box.def && box.def !== "played"),
+  );
 }
 
 if (weekPlayed({ result: "BYE", snaps: 31, dnp: false })) {
@@ -236,6 +246,22 @@ for (const [id, year, want] of rushExpect) {
   const got = rushYdsSum(id, year);
   if (got !== want) errors.push(`${id} ${year} rush yds ${got}, expected ${want}`);
 }
+
+function countField(year, field) {
+  let n = 0;
+  for (const week of loadYearWeeks(year)) {
+    for (const box of Object.values(week.players || {})) {
+      if (box?.[field] && box[field] !== "-" && box[field] !== "—") n += 1;
+    }
+  }
+  return n;
+}
+for (const year of [2012, 2020, 2025, 2026]) {
+  if (countField(year, "kick") < 1) errors.push(`${year} has no stored kick lines`);
+  if (countField(year, "ret") < 1) errors.push(`${year} has no stored return lines`);
+}
+const reichardKickWeeks = loadYearWeeks(2026).filter((week) => week.players?.["will-reichard"]?.kick).length;
+if (reichardKickWeeks < 1) errors.push("will-reichard 2026 missing kick lines");
 
 let flippedNegatives = 0;
 for (let year = 2012; year <= 2026; year++) {

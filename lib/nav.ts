@@ -22,6 +22,11 @@ export function isNetworkHome(pathname: string): boolean {
   return normalizePath(pathname) === "/";
 }
 
+export function parseBoardView(raw: string | string[] | undefined): "week" | "season" {
+  const value = Array.isArray(raw) ? raw[0] : raw;
+  return value === "season" ? "season" : "week";
+}
+
 export function deskNavYear(pathname: string, slug: DeskSlug): number | undefined {
   const path = normalizePath(pathname);
   const match = path.match(new RegExp(`^/${slug}/season/(\\d{4})/`));

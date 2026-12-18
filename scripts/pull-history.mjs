@@ -16,20 +16,12 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { downloadToCache, parseCsv, textFromDownload } from "./nflverse-csv.mjs";
+import { SCHOOLS, SCHOOL_NAMES, emptySchoolCounts } from "./desks-config.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CACHE = path.join(root, ".nflverse-cache");
 const FROM_DEFAULT = 2012;
 const TO_DEFAULT = 2025;
-
-const SCHOOLS = {
-  Oregon: "oregon",
-  Alabama: "alabama",
-  "Ohio State": "ohiostate",
-  Georgia: "georgia",
-  "Penn State": "pennstate",
-};
-const SCHOOL_NAMES = new Set(Object.keys(SCHOOLS));
 
 const ROSTER_TEAM = { ARZ: "ARI", BLT: "BAL", CLV: "CLE", HST: "HOU", SL: "STL" };
 
@@ -50,13 +42,7 @@ function nearMissTokens(value) {
   return collegeParts(value).filter((p) => {
     if (SCHOOL_NAMES.has(p)) return false;
     const lower = p.toLowerCase();
-    return (
-      lower.includes("alabama") ||
-      lower.includes("oregon") ||
-      lower.includes("ohio state") ||
-      lower.includes("georgia") ||
-      lower.includes("penn state")
-    );
+    return [...SCHOOL_NAMES].some((name) => lower.includes(name.toLowerCase()));
   });
 }
 
@@ -137,7 +123,7 @@ function boxPlayed(box) {
   if (box.result && /^BYE\b/i.test(box.result)) return false;
   if (box.dnp) return false;
   if (num(box.snaps) > 0) return true;
-  if (box.pass || box.rush || box.recLine || box.olLine || box.kick) return true;
+  if (box.pass || box.rush || box.recLine || box.olLine || box.kick || box.punt || box.ret || box.st) return true;
   if (box.def && box.def !== "-" && box.def !== "—" && box.def !== "played") return true;
   return false;
 }
@@ -249,6 +235,7 @@ function applyStatRow(existing, row, game) {
   const fgAtt = num(row.fg_att);
   const patMade = num(row.pat_made);
   const patAtt = num(row.pat_att);
+  const stTd = num(row.special_teams_tds);
 
   if (att || pyds || ptd) {
     existing.pass = `${cmp}/${att}, ${pyds} yds${ptd ? `, ${ptd} TD` : ""}${pint ? `, ${pint} INT` : ""}`;
@@ -284,10 +271,11 @@ function applyStatRow(existing, row, game) {
     existing.ff = ff;
     existing.qbHits = qbHits;
   }
-  if (kr || pr) {
+  if (kr || pr || stTd) {
     const bits = [];
     if (kr) bits.push(`${kr} KR, ${kry} yds`);
     if (pr) bits.push(`${pr} PR, ${pry} yds`);
+    if (stTd) bits.push(`${stTd} ST TD`);
     existing.ret = bits.join(", ");
   }
   if (fgAtt || patAtt) {
@@ -551,11 +539,12 @@ async function main() {
         const off = num(row.offense_snaps);
         const def = num(row.defense_snaps);
         const st = num(row.st_snaps);
-        const total = off + def || st;
+        const total = off + def + st;
         if (total > 0) existing.snaps = total;
         else if (existing.pass || existing.rush || existing.recLine || existing.def || existing.kick || existing.ret) {
           existing.snaps = existing.snaps || 1;
         }
+        if (st > 0) existing.st = `${st} ST snaps`;
         if (off > 0 && !existing.pass && !existing.rush && !existing.recLine) {
           existing.olLine = `${off} snaps`;
         }
@@ -599,7 +588,7 @@ async function main() {
       fs.writeFileSync(path.join(dir, `${padWeek(week)}.json`), JSON.stringify(payload, null, 2) + "\n");
     }
 
-    const bySchool = { oregon: { current: 0, former: 0 }, alabama: { current: 0, former: 0 }, ohiostate: { current: 0, former: 0 }, georgia: { current: 0, former: 0 }, pennstate: { current: 0, former: 0 } };
+    const bySchool = emptySchoolCounts();
     for (const rec of seasonPeople.values()) {
       const hist = historyByGsis.get(rec.gsisId);
       const bucket = hist?.current ? "current" : "former";

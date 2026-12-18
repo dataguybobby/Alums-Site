@@ -1,5 +1,5 @@
 import { parseBox } from "@/lib/format";
-import { dash, isDef, isOl, stored } from "@/lib/scoring";
+import { dash, isDef, isOl, isSt, stored } from "@/lib/scoring";
 import { canonicalizeTeamsInText } from "@/lib/teams";
 import { weekLabel } from "@/lib/season";
 import type { Player, WeekBox } from "@/lib/types";
@@ -170,7 +170,7 @@ export function GameLog({ player, weekRows, blankMissing = false, pprOk }: Props
           </tbody>
         </table>
       ) : null}
-      {!["QB", "RB", "WR", "TE", "K"].includes(player.pos) && !def && !ol ? (
+      {!["QB", "RB", "WR", "TE"].includes(player.pos) && !def && !ol && !isSt(player.pos) ? (
         <table className="box-grid">
           <thead>
             <tr>
@@ -192,13 +192,16 @@ export function GameLog({ player, weekRows, blankMissing = false, pprOk }: Props
           </tbody>
         </table>
       ) : null}
-      {player.pos === "K" ? (
+      {isSt(player.pos) ? (
         <table className="box-grid">
           <thead>
             <tr>
               <th scope="col">Wk</th>
               <th scope="col">Result</th>
               <th scope="col">Kick</th>
+              <th scope="col">Punt</th>
+              <th scope="col">Returns</th>
+              <th scope="col">ST</th>
             </tr>
           </thead>
           <tbody>
@@ -207,6 +210,9 @@ export function GameLog({ player, weekRows, blankMissing = false, pprOk }: Props
                 <th scope="row">{row.week}</th>
                 <td>{gameResult(row.box, blankMissing)}</td>
                 <td>{cell(row.box?.kick, blankMissing)}</td>
+                <td>{cell(row.box?.punt, blankMissing)}</td>
+                <td>{cell(row.box?.ret, blankMissing)}</td>
+                <td>{cell(row.box?.st || row.box?.snaps, blankMissing)}</td>
               </tr>
             ))}
           </tbody>

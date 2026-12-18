@@ -7,13 +7,22 @@ import { SeasonPicker } from "@/components/SeasonPicker";
 import { StatsUpdated } from "@/components/StatsUpdated";
 import { WeekBoard } from "@/components/WeekBoard";
 import { WeekToggle } from "@/components/WeekToggle";
-import { deskWeekSummary } from "@/lib/board";
+import { deskSeasonSummary, deskWeekSummary } from "@/lib/board";
 import { deskHref, isDeskSlug, requireDesk, weekHref } from "@/lib/desks";
+import { parseBoardView } from "@/lib/nav";
 import { newsArticleHref, newsForDesk } from "@/lib/news";
 import { deskCounts, playersForSchool } from "@/lib/players";
 import { deskBreadcrumb, deskHomeH1, deskHomeTitle, deskWeekPath, pageMetadata } from "@/lib/seo";
 import { SEASON_YEAR } from "@/lib/site";
-import { availableWeeks, boxesForWeek, getStaticWeek, parseWeekParam, resolveDefaultWeek } from "@/lib/weeks";
+import {
+  availableWeeks,
+  boxesForSeasonSoFar,
+  boxesForWeek,
+  getStaticWeek,
+  latestSnapshotUpdated,
+  parseWeekParam,
+  resolveDefaultWeek,
+} from "@/lib/weeks";
 import type { DeskSlug } from "@/lib/types";
 import type { Metadata } from "next";
 
@@ -24,7 +33,7 @@ export async function generateMetadata({
   searchParams,
 }: {
   params: Promise<{ desk: string }>;
-  searchParams: Promise<{ week?: string }>;
+  searchParams: Promise<{ week?: string; view?: string }>;
 }): Promise<Metadata> {
   const { desk: slug } = await params;
   if (!isDeskSlug(slug)) return {};
@@ -48,7 +57,7 @@ export default async function DeskHomePage({
   searchParams,
 }: {
   params: Promise<{ desk: string }>;
-  searchParams: Promise<{ week?: string }>;
+  searchParams: Promise<{ week?: string; view?: string }>;
 }) {
   const { desk: slug } = await params;
   if (!isDeskSlug(slug)) notFound();
@@ -58,13 +67,19 @@ export default async function DeskHomePage({
   const weeks = await availableWeeks();
   const fallback = await resolveDefaultWeek();
   const week = parseWeekParam(paramsWeek.week, fallback.week, weeks);
-  const { boxes, status, lastUpdated } = await boxesForWeek(week);
+  const seasonView = parseBoardView(paramsWeek.view) === "season";
+  const packed = seasonView ? null : await boxesForWeek(week);
+  const boxes = seasonView ? await boxesForSeasonSoFar(weeks) : packed?.boxes || {};
+  const status = packed?.status || "final";
+  const lastUpdated = packed?.lastUpdated ?? latestSnapshotUpdated();
   const players = playersForSchool(desk.id);
   const counts = deskCounts(desk.id);
   const news = newsForDesk(desk.id);
   const featured = news.find((n) => n.featured) || news[0];
   const rest = news.filter((n) => n !== featured).slice(0, 4);
-  const summary = deskWeekSummary(desk.name, week, players, boxes);
+  const summary = seasonView
+    ? deskSeasonSummary(desk.name, SEASON_YEAR, true, players, boxes)
+    : deskWeekSummary(desk.name, week, players, boxes);
   const nflCount = players.filter((p) => (p.league || "NFL") !== "CFL").length;
 
   return (
@@ -109,7 +124,7 @@ export default async function DeskHomePage({
             <SeasonPicker deskSlug={deskSlug} year={SEASON_YEAR} />
             <div className="section-head">
               <div>
-                <h2>Week {week} board</h2>
+                <h2>{seasonView ? `${SEASON_YEAR} season so far` : `Week ${week} board`}</h2>
                 <p className="lede-summary">{summary}</p>
                 <StatsUpdated iso={lastUpdated} />
                 <p>
@@ -127,6 +142,9 @@ export default async function DeskHomePage({
               weeks={weeks}
               selected={week}
               hrefFor={(n) => deskWeekPath(desk, n, fallback.week, Boolean(getStaticWeek(n)))}
+              seasonHref={`${desk.href}?view=season`}
+              seasonSelected={seasonView}
+              seasonLabel="Season so far"
             />
             <WeekBoard players={players} boxes={boxes} deskSlug={deskSlug} />
             <p className="coverage-note">
