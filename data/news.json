@@ -1,0 +1,159 @@
+[
+  {
+    "id": "n1",
+    "slug": "sadiq-rushing-td-thieneman-tackles-week-1",
+    "tag": "Week 1",
+    "featured": true,
+    "title": "Sadiq scores a rushing touchdown. Thieneman posts 10 tackles.",
+    "dek": "Kenyon Sadiq ran in a 3-yard score for the Jets. Dillon Thieneman had 10 tackles and a pass defended in Chicago's win.",
+    "body": [
+      "Week 1 boxes for Oregon alumni include a rushing score from Kenyon Sadiq and a 10-tackle game from Dillon Thieneman.",
+      "Sadiq, the Jets tight end drafted in the first round in 2026, had 1 carry for 3 yards and a touchdown plus 3 catches for 21 yards on 3 targets in a 23–10 win at Tennessee.",
+      "Thieneman, Chicago's first-round safety, recorded 10 tackles and 1 pass defended in a 59–37 win at Carolina."
+    ],
+    "time": "Sep 14, 2026",
+    "published": "2026-09-14",
+    "author": "The Alums",
+    "playerIds": ["sadiq", "thieneman"],
+    "school": "oregon",
+    "week": 1,
+    "kind": "story",
+    "sources": [
+      { "label": "Jets at Titans box score", "url": "https://www.espn.com/nfl/boxscore/_/gameId/401872924" },
+      { "label": "Bears at Panthers box score", "url": "https://www.espn.com/nfl/boxscore/_/gameId/401872661" }
+    ]
+  },
+  {
+    "id": "n2",
+    "slug": "herbert-nix-week-1-losses",
+    "tag": "Quarterbacks",
+    "featured": true,
+    "title": "Herbert and Nix both lose Week 1.",
+    "dek": "Justin Herbert went 17-of-27 for 209 yards, 1 touchdown and 1 interception in a 14–26 loss to Arizona. Bo Nix went 17-of-28 for 131 yards, 1 touchdown and 1 interception in a 10–31 loss at Kansas City.",
+    "body": [
+      "Oregon's two starting quarterbacks both lost in Week 1.",
+      "Justin Herbert completed 17 of 27 passes for 209 yards, 1 touchdown and 1 interception, and added 5 carries for 29 yards, in the Chargers' 14–26 loss to Arizona.",
+      "Bo Nix completed 17 of 28 for 131 yards, 1 touchdown and 1 interception, with 3 carries for 2 yards, in Denver's 10–31 loss at Kansas City."
+    ],
+    "time": "Sep 14, 2026",
+    "published": "2026-09-14",
+    "author": "The Alums",
+    "playerIds": ["herbert", "nix"],
+    "school": "oregon",
+    "week": 1,
+    "kind": "story",
+    "sources": [
+      { "label": "Cardinals at Chargers box score", "url": "https://www.espn.com/nfl/boxscore/_/gameId/401872926" },
+      { "label": "Broncos at Chiefs box score", "url": "https://www.espn.com/nfl/boxscore/_/gameId/401872931" }
+    ]
+  },
+  {
+    "id": "n3",
+    "slug": "boettcher-seven-tackles-week-1",
+    "tag": "Rookies",
+    "featured": false,
+    "title": "Boettcher posts seven tackles in his Colts debut.",
+    "dek": "Bryce Boettcher, Indianapolis's fourth-round linebacker, recorded 7 tackles in a 23–41 loss to Baltimore.",
+    "body": [
+      "Bryce Boettcher was drafted by Indianapolis in the fourth round in 2026 (pick 135).",
+      "In Week 1 he recorded 7 tackles in a 23–41 loss to Baltimore."
+    ],
+    "time": "Sep 14, 2026",
+    "published": "2026-09-14",
+    "author": "The Alums",
+    "playerIds": ["boettcher"],
+    "school": "oregon",
+    "week": 1,
+    "kind": "story",
+    "sources": [
+      { "label": "Ravens at Colts box score", "url": "https://www.espn.com/nfl/boxscore/_/gameId/401872659" }
+    ]
+  },
+  {
+    "id": "n4",
+    "slug": "irving-week-1-rushing-td",
+    "tag": "Week 1",
+    "featured": false,
+    "title": "Bucky Irving scores on the ground in Week 1.",
+    "dek": "Irving had 8 carries for 45 yards and a rushing touchdown plus 7 catches for 48 yards (22.3 PPR) in Tampa Bay's 27–33 loss at Cincinnati.",
+    "body": [
+      "Bucky Irving's Week 1 line for Tampa Bay was 8 carries for 45 yards and 1 rushing touchdown, and 7 receptions for 48 yards on 7 targets (22.3 PPR) in a 27–33 loss at Cincinnati.",
+      "Kenyon Sadiq scored 11.4 PPR on 1 carry for 3 yards and a touchdown plus 3 catches for 21 yards. Troy Franklin had 1 target, 0 catches, and 1 carry for 5 yards (0.5 PPR) in Denver's loss at Kansas City."
+    ],
+    "time": "Sep 14, 2026",
+    "published": "2026-09-14",
+    "author": "The Alums",
+    "playerIds": ["irving", "sadiq", "franklin"],
+    "school": "oregon",
+    "week": 1,
+    "kind": "story",
+    "sources": [
+      { "label": "Buccaneers at Bengals box score", "url": "https://www.espn.com/nfl/boxscore/_/gameId/401872925" }
+    ]
+  },
+  {
+    "id": "n6",
+    "slug": "oregon-offensive-line-on-nfl-rosters",
+    "tag": "Roster",
+    "featured": false,
+    "title": "Sewell, Conerly, and Powers-Johnson are listed as NFL starters.",
+    "dek": "Three Oregon offensive linemen carry starter status on the roster file. Emmanuel Pregnon and Alex Harkey are on 53-man rosters as 2026 rookies.",
+    "body": [
+      "Penei Sewell (Detroit, OT), Josh Conerly Jr. (Washington, OL), and Jackson Powers-Johnson (Las Vegas, OL) are listed as starters in the roster data.",
+      "Emmanuel Pregnon (Jacksonville, 2026 third-round pick) and Alex Harkey (Los Angeles Chargers, 2026 sixth-round pick) are on active 53-man rosters as rookies.",
+      "Week 1 stored boxes have Sewell at 77 snaps, Conerly at 70, Pregnon at 57, and Powers-Johnson at 68. Harkey did not play."
+    ],
+    "time": "Sep 14, 2026",
+    "published": "2026-09-14",
+    "author": "The Alums",
+    "playerIds": ["sewell", "conerly", "jackson-powers-johnson", "pregnon", "harkey"],
+    "school": "oregon",
+    "kind": "story"
+  },
+  {
+    "id": "n7",
+    "slug": "oregon-secondary-week-1",
+    "tag": "Secondary",
+    "featured": false,
+    "title": "Gonzalez, Lenoir, Holland, and Williams all play in Week 1.",
+    "dek": "Four Oregon defensive backs listed as starters recorded tackles in Week 1. Dillon Thieneman added 10 tackles in his debut.",
+    "body": [
+      "Christian Gonzalez (New England) had 2 tackles and 2 passes defended in a 10–13 loss at Seattle.",
+      "Deommodore Lenoir (San Francisco) had 6 tackles in a 27–7 win at the Rams.",
+      "Jevon Holland (New York Giants) had 2 tackles, 1 interception, and 1 pass defended in a 28–20 win over Dallas.",
+      "Evan Williams (Green Bay) had 7 tackles in a 22–39 loss at Minnesota.",
+      "Dillon Thieneman (Chicago) had 10 tackles and 1 pass defended. All five are listed as starters on the roster file."
+    ],
+    "time": "Sep 14, 2026",
+    "published": "2026-09-14",
+    "author": "The Alums",
+    "playerIds": ["gonzalez", "lenoir", "holland", "evan-williams", "thieneman"],
+    "school": "oregon",
+    "week": 1,
+    "kind": "story",
+    "sources": [
+      { "label": "Patriots at Seahawks box score", "url": "https://www.espn.com/nfl/boxscore/_/gameId/401872656" },
+      { "label": "49ers at Rams box score", "url": "https://www.espn.com/nfl/boxscore/_/gameId/401872657" },
+      { "label": "Cowboys at Giants box score", "url": "https://www.espn.com/nfl/boxscore/_/gameId/401872930" },
+      { "label": "Packers at Vikings box score", "url": "https://www.espn.com/nfl/boxscore/_/gameId/401872927" }
+    ]
+  },
+  {
+    "id": "n8",
+    "slug": "dillon-gabriel-reserve-injured",
+    "tag": "Roster",
+    "featured": false,
+    "title": "Dillon Gabriel is on Cleveland's reserve/injured list.",
+    "dek": "The former Oregon quarterback is listed reserve/injured for the Browns. Marcus Mariota is listed as Washington's backup quarterback and did not record a Week 1 snap.",
+    "body": [
+      "Dillon Gabriel is on the Cleveland Browns roster with status Reserve/Injured.",
+      "Marcus Mariota is listed as the Washington backup quarterback. The Week 1 snapshot has no snap or passing line for him."
+    ],
+    "time": "Sep 14, 2026",
+    "published": "2026-09-14",
+    "author": "The Alums",
+    "playerIds": ["gabriel", "mariota"],
+    "school": "oregon",
+    "kind": "story"
+  }
+]

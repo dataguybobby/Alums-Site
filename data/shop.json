@@ -1,0 +1,34 @@
+[
+  {
+    "id": "herbert-j",
+    "name": "Justin Herbert jersey",
+    "team": "Chargers",
+    "price": "From $149.99",
+    "href": "https://www.fanatics.com/nfl/los-angeles-chargers/justin-herbert/player-gear/o-2424+d-76997+z-89876-2370510473",
+    "art": "10"
+  },
+  {
+    "id": "nix-j",
+    "name": "Bo Nix jersey",
+    "team": "Broncos",
+    "price": "From $129.99",
+    "href": "https://www.fanatics.com/nfl/denver-broncos/bo-nix/player-gear/o-2422+d-76997+z-85732-2773512268",
+    "art": "10"
+  },
+  {
+    "id": "sewell-j",
+    "name": "Penei Sewell jersey",
+    "team": "Lions",
+    "price": "From $129.99",
+    "href": "https://www.fanatics.com/nfl/detroit-lions/penei-sewell/player-gear/o-2423+d-76997+z-90876-2160510373",
+    "art": "58"
+  },
+  {
+    "id": "irving-j",
+    "name": "Bucky Irving jersey",
+    "team": "Buccaneers",
+    "price": "From $129.99",
+    "href": "https://www.fanatics.com/nfl/tampa-bay-buccaneers",
+    "art": "7"
+  }
+]

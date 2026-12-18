@@ -1,4 +1,0 @@
-# Keep this file almost empty on Workers.
-# Do not rewrite /producks/ — that caused a redirect loop.
-/producks/fantasy           /producks/stats.html  301
-/producks/fantasy.html      /producks/stats.html  301
