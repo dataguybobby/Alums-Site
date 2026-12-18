@@ -17,6 +17,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { downloadToCache, parseCsv, textFromDownload } from "./nflverse-csv.mjs";
 import { SCHOOLS, SCHOOL_NAMES, emptySchoolCounts } from "./desks-config.mjs";
+import { applyPuntsToBoxes, loadPuntWeeks, puntsForWeek } from "./pbp-punts.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CACHE = path.join(root, ".nflverse-cache");
@@ -477,6 +478,17 @@ async function main() {
 
     const dir = path.join(root, "data", "weeks", String(season));
     fs.mkdirSync(dir, { recursive: true });
+    const gsisById = new Map();
+    for (const [id, rec] of mapping) {
+      if (rec.gsisId) gsisById.set(id, rec.gsisId);
+    }
+    let puntWeeks = null;
+    try {
+      puntWeeks = await loadPuntWeeks(season, CACHE);
+      console.log(`  PBP punts: ${puntWeeks.size} punters`);
+    } catch (err) {
+      console.warn(`  PBP punts unavailable ${season}: ${err.message}`);
+    }
 
     let statsUnmapped = 0;
     const unknownTeam = [];
@@ -541,7 +553,7 @@ async function main() {
         const st = num(row.st_snaps);
         const total = off + def + st;
         if (total > 0) existing.snaps = total;
-        else if (existing.pass || existing.rush || existing.recLine || existing.def || existing.kick || existing.ret) {
+        else if (existing.pass || existing.rush || existing.recLine || existing.def || existing.kick || existing.punt || existing.ret) {
           existing.snaps = existing.snaps || 1;
         }
         if (st > 0) existing.st = `${st} ST snaps`;
@@ -551,10 +563,12 @@ async function main() {
         boxes[id] = existing;
       }
 
+      if (puntWeeks) applyPuntsToBoxes(boxes, gsisById, puntsForWeek(puntWeeks, week));
+
       for (const id of Object.keys(boxes)) {
         const box = boxes[id];
         const rec = mapping.get(id);
-        if ((box.pass || box.rush || box.recLine || box.def || box.kick || box.ret) && !num(box.snaps)) {
+        if ((box.pass || box.rush || box.recLine || box.def || box.kick || box.punt || box.ret) && !num(box.snaps)) {
           box.snaps = 1;
         }
         const bye = Boolean(box.result && /^BYE\b/i.test(box.result));

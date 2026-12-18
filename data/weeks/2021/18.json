@@ -341,7 +341,8 @@
       "event": "401326585",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 100 yds, 50.0 avg, 1 in 20, lng 52"
     },
     "blake-haubeil": {
       "result": "L 17-41 at TB",
@@ -474,7 +475,8 @@
       "event": "401326590",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 213 yds, 42.6 avg, 4 in 20, lng 50"
     },
     "cameron-nizialek": {
       "result": "W 16-13 at BAL",
@@ -2589,7 +2591,8 @@
       "xpMade": 3,
       "xpAtt": 3,
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 90 yds, 45.0 avg, 1 in 20, lng 47"
     },
     "robert-foster": {
       "result": "W 51-26 at PHI",

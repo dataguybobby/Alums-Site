@@ -733,7 +733,8 @@
       "event": "320909007",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": true
+      "dnp": true,
+      "punt": "3 punts, 142 yds, 47.3 avg, 1 in 20, lng 52"
     },
     "ed-dickson": {
       "result": "W 44-13 vs CIN",

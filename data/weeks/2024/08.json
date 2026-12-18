@@ -304,7 +304,8 @@
       "event": "401671850",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 160 yds, 53.3 avg, 2 in 20, lng 60"
     },
     "bowers": {
       "result": "L 20-27 vs KC",
@@ -1737,7 +1738,8 @@
       "espnId": "3126368",
       "rush": "1 att, 0 yds",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 344 yds, 57.3 avg, 3 in 20, lng 67"
     },
     "joe-burrow": {
       "result": "L 17-37 vs PHI",
@@ -1938,7 +1940,8 @@
       "event": "401671852",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 209 yds, 52.3 avg, 1 in 20, lng 64"
     },
     "josh-jacobs": {
       "result": "W 30-27 at JAX",

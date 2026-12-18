@@ -465,7 +465,8 @@
       "event": "401220243",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 183 yds, 36.6 avg, 3 in 20, lng 51"
     },
     "cameron-nizialek": {
       "result": "L 17-41 vs CHI",

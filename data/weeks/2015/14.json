@@ -851,7 +851,8 @@
       "event": "400791513",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 133 yds, 44.3 avg, 1 in 20, lng 49, 1 TB"
     },
     "ed-dickson": {
       "result": "W 38-0 vs ATL",

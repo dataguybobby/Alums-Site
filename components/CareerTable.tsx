@@ -36,7 +36,15 @@ function missingOrZero(value: number, present: boolean): string {
   return stored(value);
 }
 
-function careerCells(player: Player, row: CareerRow): Array<{ key: string; value: string }> {
+function retCell(totals: SeasonTotals, present: CareerFields): string {
+  if (!present.ret) return "";
+  const bits: string[] = [];
+  if (totals.pr) bits.push(`${totals.pr} PR, ${totals.prYds} yds`);
+  if (totals.kr) bits.push(`${totals.kr} KR, ${totals.krYds} yds`);
+  return bits.join("; ");
+}
+
+function careerCells(player: Player, row: CareerRow, showRet: boolean): Array<{ key: string; value: string }> {
   const { totals, present } = row;
   const games = String(totals.games);
   if (player.pos === "QB") {
@@ -49,6 +57,7 @@ function careerCells(player: Player, row: CareerRow): Array<{ key: string; value
       { key: "pass-td", value: missingOrZero(totals.passTd, present.pass) },
       { key: "int", value: missingOrZero(totals.ints, present.pass) },
       { key: "rush-yds", value: missingOrZero(totals.rushYds, present.rush) },
+      ...(showRet ? [{ key: "ret", value: retCell(totals, present) }] : []),
       { key: "ppr", value: showsPpr(player) ? missingOrZero(totals.ppr, present.ppr || present.pass) : "" },
     ];
   }
@@ -62,6 +71,7 @@ function careerCells(player: Player, row: CareerRow): Array<{ key: string; value
       { key: "rec", value: missingOrZero(totals.rec, present.rec) },
       { key: "rec-yds", value: missingOrZero(totals.recYds, present.rec) },
       { key: "rec-td", value: missingOrZero(totals.recTd, present.rec) },
+      ...(showRet ? [{ key: "ret", value: retCell(totals, present) }] : []),
       { key: "ppr", value: showsPpr(player) ? missingOrZero(totals.ppr, present.ppr || present.rec || present.rush) : "" },
     ];
   }
@@ -72,7 +82,7 @@ function careerCells(player: Player, row: CareerRow): Array<{ key: string; value
       { key: "games", value: games },
       { key: "fg", value: present.kick ? `${totals.fgMade}/${totals.fgAtt}` : "" },
       { key: "xp", value: present.kick ? `${totals.xpMade}/${totals.xpAtt}` : "" },
-      { key: "ret", value: present.ret ? `${totals.kr} KR, ${totals.krYds} yds` : "" },
+      { key: "ret", value: retCell(totals, present) },
     ];
   }
   if (isSt(player.pos)) {
@@ -81,7 +91,7 @@ function careerCells(player: Player, row: CareerRow): Array<{ key: string; value
       { key: "pos", value: row.pos },
       { key: "games", value: games },
       { key: "punt", value: present.punt ? `${totals.punts} / ${totals.puntYds}` : "" },
-      { key: "ret", value: present.ret ? `${totals.kr + totals.pr} ret, ${totals.krYds + totals.prYds} yds` : "" },
+      { key: "ret", value: retCell(totals, present) },
       { key: "snaps", value: missingOrZero(totals.stSnaps || totals.snaps, present.snaps) },
     ];
   }
@@ -104,6 +114,7 @@ function careerCells(player: Player, row: CareerRow): Array<{ key: string; value
       { key: "pd", value: missingOrZero(totals.pd, present.def) },
       { key: "int", value: missingOrZero(totals.defInt, present.def) },
       { key: "ff", value: missingOrZero(totals.ff, present.def) },
+      ...(showRet ? [{ key: "ret", value: retCell(totals, present) }] : []),
     ];
   }
   return [
@@ -111,19 +122,24 @@ function careerCells(player: Player, row: CareerRow): Array<{ key: string; value
     { key: "pos", value: row.pos },
     { key: "games", value: games },
     { key: "snaps", value: missingOrZero(totals.snaps, present.snaps) },
+    ...(showRet ? [{ key: "ret", value: retCell(totals, present) }] : []),
   ];
 }
 
-function headsFor(player: Player): string[] {
-  if (player.pos === "QB") return ["Season", "Team", "Pos", "G", "C/A", "Pass yds", "pTD", "INT", "Rush yds", "PPR"];
-  if (player.pos === "RB" || player.pos === "WR" || player.pos === "TE") {
-    return ["Season", "Team", "Pos", "G", "Rush yds", "Tgt", "Rec", "Rec yds", "Rec TD", "PPR"];
+function headsFor(player: Player, showRet: boolean): string[] {
+  if (player.pos === "QB") {
+    return ["Season", "Team", "Pos", "G", "C/A", "Pass yds", "pTD", "INT", "Rush yds", ...(showRet ? ["Returns"] : []), "PPR"];
   }
-  if (player.pos === "K") return ["Season", "Team", "Pos", "G", "FG", "XP", "KR"];
-  if (isSt(player.pos)) return ["Season", "Team", "Pos", "G", "Punt", "Ret", "Snaps"];
+  if (player.pos === "RB" || player.pos === "WR" || player.pos === "TE") {
+    return ["Season", "Team", "Pos", "G", "Rush yds", "Tgt", "Rec", "Rec yds", "Rec TD", ...(showRet ? ["Returns"] : []), "PPR"];
+  }
+  if (player.pos === "K") return ["Season", "Team", "Pos", "G", "FG", "XP", "Returns"];
+  if (isSt(player.pos)) return ["Season", "Team", "Pos", "G", "Punt", "Returns", "Snaps"];
   if (isOl(player.pos)) return ["Season", "Team", "Pos", "G", "Snaps"];
-  if (isDef(player.pos)) return ["Season", "Team", "Pos", "G", "Tkl", "Sk", "TFL", "PD", "INT", "FF"];
-  return ["Season", "Team", "Pos", "G", "Snaps"];
+  if (isDef(player.pos)) {
+    return ["Season", "Team", "Pos", "G", "Tkl", "Sk", "TFL", "PD", "INT", "FF", ...(showRet ? ["Returns"] : [])];
+  }
+  return ["Season", "Team", "Pos", "G", "Snaps", ...(showRet ? ["Returns"] : [])];
 }
 
 export function fieldsPresent(rows: Array<{ box?: { pass?: string; rush?: string; recLine?: string; rec?: number; tgt?: number; recYds?: number; recTD?: number; def?: string; tackles?: number; snaps?: number | string; kick?: string; punt?: string; ret?: string; st?: string; ppr?: number | string; olLine?: string } }>): CareerFields {
@@ -167,7 +183,8 @@ export function fieldsPresent(rows: Array<{ box?: { pass?: string; rush?: string
 
 export function CareerTable({ player, deskSlug, rows }: Props) {
   if (!rows.length) return null;
-  const heads = headsFor(player);
+  const showRet = rows.some((row) => row.present.ret);
+  const heads = headsFor(player, showRet);
   return (
     <div className="section" style={{ paddingLeft: 0, paddingRight: 0 }} id="career">
       <div className="section-head">
@@ -190,7 +207,7 @@ export function CareerTable({ player, deskSlug, rows }: Props) {
                 row.year === SEASON_YEAR
                   ? `${playerHref(deskSlug, player.id)}#game-log`
                   : playerSeasonHref(deskSlug, player.id, row.year);
-              const cells = careerCells(player, row);
+              const cells = careerCells(player, row, showRet);
               return (
                 <tr key={row.year}>
                   <th scope="row">

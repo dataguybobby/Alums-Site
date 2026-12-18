@@ -97,14 +97,78 @@ footer {
 .nav-links::-webkit-scrollbar {
   display: none;
 }
+.nav-menu-btn {
+  display: none;
+  padding: 8px 12px;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #e8d9a0;
+  font-weight: 600;
+  background: transparent;
+  border: 1px solid #fee123;
+  border-radius: 8px;
+}
+.nav-menu-btn[aria-expanded="true"],
+.nav-menu-btn:hover {
+  background: #fee123;
+  color: #111;
+}
+.nav-drawer-backdrop {
+  display: none;
+}
 @media (max-width: 800px) {
   .nav-inner,
-  .nav-bar,
-  .nav-links {
-    flex-wrap: wrap;
+  .nav-bar {
+    flex-wrap: nowrap;
     overflow: visible;
   }
-  .nav-links a,
+  .nav-links-desktop {
+    display: none;
+  }
+  .nav-menu-btn {
+    display: inline-flex;
+    align-items: center;
+  }
+  .nav-drawer-backdrop {
+    display: block;
+    position: fixed;
+    top: 61px;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 90;
+    background: rgba(0, 0, 0, 0.45);
+  }
+  .nav-drawer {
+    position: absolute;
+    top: 58px;
+    right: 12px;
+    left: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 10px;
+    background: #111;
+    border: 1px solid #fee123;
+    border-radius: 10px;
+    max-height: calc(100vh - 80px);
+    overflow-y: auto;
+  }
+  .nav-drawer a {
+    padding: 10px 12px;
+    font-size: 14px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #e8d9a0;
+    font-weight: 600;
+    border-radius: 8px;
+  }
+  .nav-drawer a.active,
+  .nav-drawer a:hover {
+    background: #fee123;
+    color: #111;
+  }
   .nav-drop-btn {
     padding: 8px 10px;
     font-size: 12px;
@@ -124,6 +188,7 @@ footer {
   background: #fee123;
   color: #111111;
 }
+.nav-drop-host,
 .nav-drop {
   position: relative;
   flex-shrink: 0;
@@ -481,6 +546,9 @@ h4 {
   min-height: 160px;
   box-shadow: inset -18px 0 14px -10px rgba(254, 225, 35, 0.28);
 }
+.table-wrap-empty {
+  min-height: 0;
+}
 @media (max-width: 720px) {
   .table-wrap {
     box-shadow: inset -28px 0 18px -8px rgba(254, 225, 35, 0.45);
@@ -605,7 +673,9 @@ footer {
   background: #111;
 }
 .page.network .brand,
-.page.network .nav-links a {
+.page.network .nav-links a,
+.page.network .nav-menu-btn,
+.page.network .nav-drawer a {
   color: #f7f3e8;
 }
 .page.network .nav-links a.active,
@@ -731,6 +801,16 @@ footer {
 .footnote,
 .lede {
   max-width: 62ch;
+}
+.empty-board {
+  padding: 18px 14px;
+  color: #c5d1ca;
+  text-align: left;
+  white-space: normal;
+}
+.empty-board a {
+  color: #fee123;
+  text-decoration: underline;
 }
 .footnote {
   margin-top: 16px;

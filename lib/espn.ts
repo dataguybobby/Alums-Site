@@ -327,12 +327,16 @@ function mergePlayer(
     const yds = takeStat(m, ["puntingYards", "puntingYds", "grossPuntingYards", "yds"]);
     const avg = takeStat(m, ["grossAvgPuntYards", "avg", "puntingAverage"]);
     const in20 = takeStat(m, ["puntsInside20", "in20", "inside20"]);
+    const long = takeStat(m, ["longPunt", "long", "lng"]);
+    const tb = takeStat(m, ["touchbacks", "tb"]);
     const bits: string[] = [];
     if (num(punts) && num(yds)) bits.push(`${punts} punts, ${yds} yds`);
     else if (num(punts)) bits.push(`${punts} punts`);
     else if (num(yds)) bits.push(`${yds} yds`);
     if (num(avg)) bits.push(`${avg} avg`);
     if (num(in20)) bits.push(`${in20} in 20`);
+    if (num(long)) bits.push(`lng ${long}`);
+    if (num(tb)) bits.push(`${tb} TB`);
     if (bits.length) existing.punt = bits.join(", ");
   }
   if (cat.includes("return")) {

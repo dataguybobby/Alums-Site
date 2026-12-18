@@ -289,7 +289,8 @@
       "ff": 0,
       "qbHits": 0,
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 234 yds, 46.8 avg, lng 54"
     },
     "nix": {
       "result": "W 23-17 at LAC",
@@ -373,7 +374,8 @@
       "event": "401872987",
       "espnId": "4799994",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 131 yds, 43.7 avg, 1 in 20, lng 54, 1 TB"
     },
     "brian-branch": {
       "result": "W 45-21 at ARI",
@@ -597,7 +599,8 @@
       "event": "401872985",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 156 yds, 52.0 avg, 1 in 20, lng 59"
     },
     "cameron-latu": {
       "result": "W 45-17 vs LV",
@@ -1549,7 +1552,8 @@
       "event": "401872989",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 239 yds, 47.8 avg, 2 in 20, lng 56"
     },
     "muhammad": {
       "result": "W 19-17 vs PHI",
@@ -2233,7 +2237,8 @@
       "event": "401872988",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 114 yds, 57.0 avg, 2 in 20, lng 59"
     },
     "jordan-van-den-berg": {
       "result": "L 7-31 at GB",

@@ -733,7 +733,8 @@
       "event": "321202033",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": true
+      "dnp": true,
+      "punt": "4 punts, 154 yds, 38.5 avg, 1 in 20, lng 46"
     },
     "ed-dickson": {
       "result": "L 20-23 vs PIT",

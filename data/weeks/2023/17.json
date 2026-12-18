@@ -501,7 +501,8 @@
       "event": "401547631",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 155 yds, 51.7 avg, 1 in 20, lng 54"
     },
     "cameron-latu": {
       "result": "W 27-10 at WSH",
@@ -1318,7 +1319,8 @@
       "ff": 0,
       "qbHits": 0,
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 207 yds, 41.4 avg, 1 in 20, lng 51"
     },
     "jake-fromm": {
       "result": "L 10-27 vs SF",
@@ -1639,7 +1641,8 @@
       "event": "401547630",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 184 yds, 46.0 avg, 2 in 20, lng 61"
     },
     "joe-burrow": {
       "result": "L 17-25 at KC",
@@ -1856,7 +1859,8 @@
       "event": "401547625",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 71 yds, 35.5 avg, lng 38"
     },
     "josh-jacobs": {
       "result": "L 20-23 at IND",

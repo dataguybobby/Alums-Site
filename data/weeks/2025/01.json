@@ -305,7 +305,8 @@
       "event": "401772718",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 188 yds, 47.0 avg, 1 in 20, lng 60"
     },
     "bowers": {
       "result": "W 20-13 at NE",
@@ -2008,7 +2009,8 @@
       "event": "401772714",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 106 yds, 53.0 avg, lng 56"
     },
     "joe-burrow": {
       "result": "W 17-16 at CLE",
@@ -2214,7 +2216,8 @@
       "event": "401772918",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 152 yds, 50.7 avg, 1 in 20, lng 59, 1 TB"
     },
     "josh-fryar": {
       "result": "W 20-13 at NO",

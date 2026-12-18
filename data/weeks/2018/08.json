@@ -457,7 +457,8 @@
       "event": "401030699",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 155 yds, 51.7 avg, lng 60"
     },
     "cameron-wake": {
       "result": "L 23-42 at HOU",
@@ -1392,7 +1393,8 @@
       "event": "401030780",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 214 yds, 42.8 avg, lng 55, 1 TB"
     },
     "joe-walker": {
       "result": "W 18-15 vs SF",

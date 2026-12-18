@@ -460,7 +460,8 @@
       "event": "401030807",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 135 yds, 45.0 avg, 1 in 20, lng 53"
     },
     "cameron-wake": {
       "result": "L 21-32 vs DET",

@@ -281,7 +281,8 @@
       "event": "401671754",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 60 yds, 60.0 avg, lng 60"
     },
     "bowers": {
       "result": "W 26-23 at BAL",
@@ -1410,7 +1411,8 @@
       "event": "401671721",
       "espnId": "4379396",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 230 yds, 46.0 avg, 2 in 20, lng 51"
     },
     "jake-fromm": {
       "result": "L 16-20 vs TB",
@@ -1821,7 +1823,8 @@
       "event": "401671652",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 129 yds, 43.0 avg, 2 in 20, lng 47, 1 TB"
     },
     "joe-burrow": {
       "result": "L 25-26 at KC",
@@ -2034,7 +2037,8 @@
       "event": "401671624",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 173 yds, 43.3 avg, lng 57"
     },
     "josh-jacobs": {
       "result": "W 16-10 vs IND",

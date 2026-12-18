@@ -418,7 +418,8 @@
       "event": "401128037",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 184 yds, 46.0 avg, lng 60, 2 TB"
     },
     "cameron-nizialek": {
       "result": "BYE",
@@ -1390,7 +1391,8 @@
       "event": "401128073",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 106 yds, 35.3 avg, 1 in 20, lng 43"
     },
     "joe-walker": {
       "result": "L 9-31 at NO",

@@ -283,7 +283,8 @@
       "event": "401671617",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 78 yds, 39.0 avg, lng 50"
     },
     "bowers": {
       "result": "L 10-22 at LAC",
@@ -515,7 +516,8 @@
       "event": "401671744",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 103 yds, 51.5 avg, 1 in 20, lng 58"
     },
     "cameron-latu": {
       "result": "L 17-33 vs DAL",
@@ -1386,7 +1388,8 @@
       "event": "401671770",
       "espnId": "4379396",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 38 yds, 38.0 avg, lng 38"
     },
     "jake-fromm": {
       "result": "W 26-20 vs LA",
@@ -1770,7 +1773,8 @@
       "event": "401671659",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "7 punts, 332 yds, 47.4 avg, 1 in 20, lng 56, 2 TB"
     },
     "joe-burrow": {
       "result": "L 10-16 vs NE",
@@ -1975,7 +1979,8 @@
       "event": "401671789",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 75 yds, 37.5 avg, 2 in 20, lng 40"
     },
     "josh-jacobs": {
       "result": "L 29-34 at PHI",

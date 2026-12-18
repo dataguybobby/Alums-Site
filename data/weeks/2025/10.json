@@ -2000,7 +2000,8 @@
       "event": "401772927",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 263 yds, 43.8 avg, 3 in 20, lng 55"
     },
     "joe-burrow": {
       "result": "BYE",
@@ -2190,7 +2191,8 @@
       "event": "401772876",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 248 yds, 49.6 avg, 3 in 20, lng 58"
     },
     "josh-fryar": {
       "result": "L 22-44 at SEA",

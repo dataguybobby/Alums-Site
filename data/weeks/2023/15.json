@@ -315,7 +315,8 @@
       "event": "401547596",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 112 yds, 56.0 avg, 1 in 20, lng 62"
     },
     "bradley-bozeman": {
       "result": "W 9-7 vs ATL",
@@ -518,7 +519,8 @@
       "event": "401547595",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 280 yds, 46.7 avg, 3 in 20, lng 56"
     },
     "cameron-latu": {
       "result": "W 45-29 at ARI",
@@ -1375,7 +1377,8 @@
       "event": "401547598",
       "espnId": "4379396",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 65 yds, 65.0 avg, 1 in 20, lng 65"
     },
     "jake-fromm": {
       "result": "L 20-28 at LA",
@@ -1731,7 +1734,8 @@
       "event": "401547593",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 246 yds, 49.2 avg, 2 in 20, lng 60"
     },
     "joe-burrow": {
       "result": "W 27-24 vs MIN",
@@ -1956,7 +1960,8 @@
       "event": "401547602",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 129 yds, 43.0 avg, 2 in 20, lng 51"
     },
     "josh-jacobs": {
       "result": "W 63-21 vs LAC",

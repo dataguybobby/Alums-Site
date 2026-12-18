@@ -852,7 +852,8 @@
       "event": "400791571",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 172 yds, 43.0 avg, 3 in 20, lng 54"
     },
     "ed-dickson": {
       "result": "L 13-20 at ATL",

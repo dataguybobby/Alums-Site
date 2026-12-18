@@ -225,7 +225,8 @@
       "event": "401671775",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 310 yds, 51.7 avg, 4 in 20, lng 58"
     },
     "bowers": {
       "result": "L 19-29 vs DEN",
@@ -1627,7 +1628,8 @@
       "event": "401671689",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 165 yds, 41.3 avg, 2 in 20, lng 45"
     },
     "joe-burrow": {
       "result": "BYE",
@@ -1835,7 +1837,8 @@
       "event": "401671689",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 163 yds, 54.3 avg, 1 in 20, lng 62"
     },
     "josh-jacobs": {
       "result": "W 38-10 vs SF",

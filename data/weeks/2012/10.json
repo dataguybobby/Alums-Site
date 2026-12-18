@@ -692,7 +692,8 @@
       "event": "321112023",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": true
+      "dnp": true,
+      "punt": "6 punts, 256 yds, 42.7 avg, lng 58, 1 TB"
     },
     "ed-dickson": {
       "result": "W 55-20 vs OAK",

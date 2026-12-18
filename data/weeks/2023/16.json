@@ -324,7 +324,8 @@
       "event": "401547619",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 313 yds, 52.2 avg, 1 in 20, lng 77, 1 TB"
     },
     "bradley-bozeman": {
       "result": "L 30-33 vs GB",
@@ -537,7 +538,8 @@
       "event": "401547612",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 266 yds, 44.3 avg, 4 in 20, lng 56"
     },
     "cameron-latu": {
       "result": "L 19-33 vs BAL",
@@ -1358,7 +1360,8 @@
       "event": "401547615",
       "espnId": "4379396",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 101 yds, 50.5 avg, 1 in 20, lng 51"
     },
     "jake-fromm": {
       "result": "L 28-30 at NYJ",
@@ -1702,7 +1705,8 @@
       "event": "401547611",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 200 yds, 50.0 avg, 1 in 20, lng 57"
     },
     "joe-burrow": {
       "result": "L 11-34 at PIT",
@@ -1928,7 +1932,8 @@
       "event": "401547622",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 130 yds, 43.3 avg, 2 in 20, lng 56"
     },
     "josh-jacobs": {
       "result": "W 20-14 at KC",

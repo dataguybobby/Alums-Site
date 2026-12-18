@@ -366,7 +366,8 @@
       "ff": 0,
       "qbHits": 0,
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 132 yds, 44.0 avg, 2 in 20, lng 55"
     },
     "blake-haubeil": {
       "result": "L 28-36 at DAL",
@@ -522,7 +523,8 @@
       "event": "401326381",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 251 yds, 50.2 avg, 1 in 20, lng 61"
     },
     "cameron-nizialek": {
       "result": "L 30-34 vs WSH",
@@ -531,7 +533,8 @@
       "event": "401326380",
       "espnId": "3072765",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 97 yds, 48.5 avg, lng 51"
     },
     "carl-nassib": {
       "result": "L 14-28 at LAC",

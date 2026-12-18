@@ -276,7 +276,8 @@
       "event": "401671678",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 40 yds, 40.0 avg, 1 in 20, lng 40"
     },
     "bowers": {
       "result": "BYE",
@@ -1614,7 +1615,8 @@
       "event": "401671751",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 116 yds, 38.7 avg, 1 in 20, lng 47"
     },
     "joe-burrow": {
       "result": "L 34-35 at BAL",
@@ -1809,7 +1811,8 @@
       "event": "401671810",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 231 yds, 46.2 avg, 2 in 20, lng 54"
     },
     "josh-jacobs": {
       "result": "BYE",

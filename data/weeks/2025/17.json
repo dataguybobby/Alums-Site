@@ -1997,7 +1997,8 @@
       "event": "401772951",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "7 punts, 273 yds, 39.0 avg, 1 in 20, lng 49"
     },
     "joe-burrow": {
       "result": "W 37-14 vs ARI",
@@ -2199,7 +2200,8 @@
       "event": "401772953",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 42 yds, 42.0 avg, 1 in 20, lng 42"
     },
     "josh-fryar": {
       "result": "L 14-37 at CIN",

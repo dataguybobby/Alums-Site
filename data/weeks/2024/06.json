@@ -308,7 +308,8 @@
       "ff": 0,
       "qbHits": 0,
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 211 yds, 52.8 avg, 1 in 20, lng 58, 1 TB"
     },
     "bowers": {
       "result": "L 13-32 vs PIT",
@@ -1348,7 +1349,8 @@
       "event": "401671735",
       "espnId": "4379396",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 132 yds, 44.0 avg, 1 in 20, lng 47"
     },
     "jake-fromm": {
       "result": "W 47-9 at DAL",
@@ -1716,7 +1718,8 @@
       "event": "401671655",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 159 yds, 39.8 avg, 3 in 20, lng 43"
     },
     "joe-burrow": {
       "result": "W 17-7 at NYG",
@@ -1919,7 +1922,8 @@
       "event": "401671625",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 50 yds, 50.0 avg, lng 50"
     },
     "josh-jacobs": {
       "result": "W 34-13 vs ARI",

@@ -2043,7 +2043,8 @@
       "event": "401772759",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 95 yds, 47.5 avg, 2 in 20, lng 55"
     },
     "josh-fryar": {
       "result": "BYE",

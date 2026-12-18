@@ -1994,7 +1994,8 @@
       "event": "401772775",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 195 yds, 48.8 avg, 2 in 20, lng 57"
     },
     "joe-burrow": {
       "result": "L 12-34 at PIT",
@@ -2199,7 +2200,8 @@
       "event": "401772777",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 176 yds, 44.0 avg, 2 in 20, lng 52, 1 TB"
     },
     "josh-fryar": {
       "result": "L 22-41 vs SF",

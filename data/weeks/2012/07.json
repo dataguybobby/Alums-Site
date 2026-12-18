@@ -669,7 +669,8 @@
       "event": "321021004",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": true
+      "dnp": true,
+      "punt": "2 punts, 94 yds, 47.0 avg, 1 in 20, lng 55"
     },
     "ed-dickson": {
       "result": "L 13-43 at HOU",

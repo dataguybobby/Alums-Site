@@ -323,7 +323,8 @@
       "event": "401772843",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 258 yds, 51.6 avg, 2 in 20, lng 55, 1 TB"
     },
     "bowers": {
       "result": "L 24-41 at WSH",
@@ -577,7 +578,8 @@
       "event": "401772937",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 95 yds, 47.5 avg, lng 48"
     },
     "cameron-latu": {
       "result": "W 33-26 vs LA",
@@ -2102,7 +2104,8 @@
       "event": "401772735",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 249 yds, 49.8 avg, lng 60, 1 TB"
     },
     "joe-burrow": {
       "result": "L 10-48 at MIN",
@@ -2300,7 +2303,8 @@
       "event": "401772812",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 157 yds, 52.3 avg, 2 in 20, lng 63"
     },
     "josh-fryar": {
       "result": "L 15-16 at SF",

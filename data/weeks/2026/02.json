@@ -310,7 +310,8 @@
       "event": "401872943",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "7 punts, 289 yds, 41.3 avg, 3 in 20, lng 49"
     },
     "nix": {
       "result": "W 20-13 vs JAX",
@@ -394,7 +395,8 @@
       "event": "401872937",
       "espnId": "4799994",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 297 yds, 49.5 avg, 2 in 20, lng 62"
     },
     "brian-branch": {
       "result": "L 31-41 at BUF",
@@ -595,7 +597,8 @@
       "event": "401872946",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "8 punts, 385 yds, 48.1 avg, 3 in 20, lng 53, 1 TB"
     },
     "cameron-latu": {
       "result": "W 20-3 vs PIT",
@@ -1553,7 +1556,8 @@
       "event": "401872941",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 258 yds, 51.6 avg, 2 in 20, lng 57"
     },
     "muhammad": {
       "result": "L 13-20 at DEN",
@@ -2280,7 +2284,8 @@
       "event": "401872947",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 315 yds, 52.5 avg, 3 in 20, lng 78, 1 TB"
     },
     "jordan-van-den-berg": {
       "result": "L 3-9 vs MIN",

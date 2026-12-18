@@ -272,7 +272,8 @@
       "event": "401873061",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 150 yds, 50.0 avg, 1 in 20, lng 56"
     },
     "nix": {
       "result": "BYE",
@@ -351,7 +352,8 @@
       "event": "401873060",
       "espnId": "4799994",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 177 yds, 59.0 avg, 2 in 20, lng 64"
     },
     "brian-branch": {
       "result": "W 35-10 vs NE",
@@ -550,7 +552,8 @@
       "event": "401873064",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 233 yds, 46.6 avg, 1 in 20, lng 54"
     },
     "cameron-latu": {
       "result": "L 10-35 at DET",
@@ -1442,7 +1445,8 @@
       "event": "401873065",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 259 yds, 43.2 avg, 2 in 20, lng 57, 1 TB"
     },
     "muhammad": {
       "result": "W 40-23 at TEN",
@@ -2100,7 +2104,8 @@
       "event": "401873052",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 224 yds, 44.8 avg, 2 in 20, lng 68, 1 TB"
     },
     "jordan-van-den-berg": {
       "result": "BYE",

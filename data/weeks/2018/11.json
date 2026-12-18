@@ -448,7 +448,8 @@
       "ff": 0,
       "qbHits": 0,
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 159 yds, 39.8 avg, 2 in 20, lng 46"
     },
     "cameron-wake": {
       "result": "BYE",
@@ -1366,7 +1367,8 @@
       "event": "401030878",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 284 yds, 47.3 avg, 2 in 20, lng 67, 1 TB"
     },
     "joe-walker": {
       "result": "L 21-23 vs OAK",

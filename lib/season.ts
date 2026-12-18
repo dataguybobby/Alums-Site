@@ -1,3 +1,4 @@
+import { countNoun } from "./grammar";
 import { isDef, isOl, isSkill, num, pprValue, signedYds } from "./scoring";
 import type { Player, WeekBox } from "./types";
 
@@ -35,6 +36,9 @@ export type SeasonTotals = {
   prYds: number;
   punts: number;
   puntYds: number;
+  puntIn20: number;
+  puntLong: number;
+  puntTb: number;
   stSnaps: number;
   ppr: number;
   wins: number;
@@ -57,6 +61,16 @@ export function weekLabel(box: WeekBox | undefined): "BYE" | "DNP" | "played" | 
   if (weekPlayed(box)) return "played";
   if (box.result && box.result !== "—" && box.result !== "-") return "DNP";
   if (box.dnp) return "DNP";
+  return "DNP";
+}
+
+/** Idle week-line copy: BYE, DNP, or Not played yet. Null when the player has a box. */
+export function weekIdleLabel(box: WeekBox | undefined): "BYE" | "DNP" | "Not played yet" | null {
+  const label = weekLabel(box);
+  if (label === "played") return null;
+  if (label === "BYE") return "BYE";
+  const result = String(box?.result || "").trim();
+  if (!result || result === "-" || result === "—" || label === "—") return "Not played yet";
   return "DNP";
 }
 
@@ -102,7 +116,16 @@ function parsePunt(box: WeekBox | undefined) {
   const punt = String(box?.punt || "");
   const count = punt.match(/(\d+)\s*punt/i);
   const yds = signedYds(punt);
-  return { punts: count ? num(count[1]) : 0, puntYds: yds };
+  const in20 = punt.match(/(\d+)\s*in 20/i);
+  const long = punt.match(/lng\s+(\d+)/i);
+  const tb = punt.match(/(\d+)\s*TB/i);
+  return {
+    punts: count ? num(count[1]) : 0,
+    puntYds: yds,
+    puntIn20: in20 ? num(in20[1]) : 0,
+    puntLong: long ? num(long[1]) : 0,
+    puntTb: tb ? num(tb[1]) : 0,
+  };
 }
 
 function parseStSnaps(box: WeekBox | undefined) {
@@ -164,6 +187,9 @@ export function emptyTotals(): SeasonTotals {
     prYds: 0,
     punts: 0,
     puntYds: 0,
+    puntIn20: 0,
+    puntLong: 0,
+    puntTb: 0,
     stSnaps: 0,
     ppr: 0,
     wins: 0,
@@ -212,6 +238,9 @@ export function addBox(totals: SeasonTotals, box: WeekBox | undefined): SeasonTo
     prYds: totals.prYds + ret.prYds,
     punts: totals.punts + punt.punts,
     puntYds: totals.puntYds + punt.puntYds,
+    puntIn20: totals.puntIn20 + punt.puntIn20,
+    puntLong: Math.max(totals.puntLong, punt.puntLong),
+    puntTb: totals.puntTb + punt.puntTb,
     stSnaps: totals.stSnaps + parseStSnaps(box),
     ppr: +(totals.ppr + pprValue(box)).toFixed(1),
     wins: totals.wins + record.wins,
@@ -226,6 +255,17 @@ export function sumSeason(rows: WeekRow[]): SeasonTotals {
 
 export type StatTile = { label: string; value: string };
 
+function returnTiles(totals: SeasonTotals, n: (value: number) => string): StatTile[] {
+  const tiles: StatTile[] = [];
+  if (totals.pr || totals.prYds) {
+    tiles.push({ label: "PR", value: n(totals.pr) }, { label: "PR yds", value: n(totals.prYds) });
+  }
+  if (totals.kr || totals.krYds) {
+    tiles.push({ label: "KR", value: n(totals.kr) }, { label: "KR yds", value: n(totals.krYds) });
+  }
+  return tiles;
+}
+
 export function seasonTiles(player: Player, totals: SeasonTotals): StatTile[] {
   const n = (value: number) => (totals.games ? String(value) : "—");
   if (player.pos === "QB") {
@@ -238,6 +278,7 @@ export function seasonTiles(player: Player, totals: SeasonTotals): StatTile[] {
       { label: "Rush TD", value: n(totals.rushTd) },
       { label: "PPR", value: n(totals.ppr) },
       { label: "Games", value: String(totals.games) },
+      ...returnTiles(totals, n),
     ];
   }
   if (player.pos === "RB" || player.pos === "WR" || player.pos === "TE") {
@@ -250,24 +291,29 @@ export function seasonTiles(player: Player, totals: SeasonTotals): StatTile[] {
       { label: "Rec TD", value: n(totals.recTd) },
       { label: "PPR", value: n(totals.ppr) },
       { label: "Games", value: String(totals.games) },
+      ...returnTiles(totals, n),
     ];
   }
   if (player.pos === "K") {
     return [
       { label: "FG", value: totals.games ? `${totals.fgMade}/${totals.fgAtt}` : "—" },
       { label: "XP", value: totals.games ? `${totals.xpMade}/${totals.xpAtt}` : "—" },
-      { label: "KR yds", value: totals.kr || totals.krYds ? n(totals.krYds) : "—" },
-      { label: "PR yds", value: totals.pr || totals.prYds ? n(totals.prYds) : "—" },
+      ...returnTiles(totals, n),
       { label: "Games", value: String(totals.games) },
     ];
   }
   if (player.pos === "P") {
-    return [
-      { label: "Punts", value: totals.punts ? n(totals.punts) : "—" },
-      { label: "Punt yds", value: totals.punts || totals.puntYds ? n(totals.puntYds) : "—" },
-      { label: "ST snaps", value: n(totals.stSnaps || totals.snaps) },
-      { label: "Games", value: String(totals.games) },
+    const tiles: StatTile[] = [
+      { label: "Punts", value: n(totals.punts) },
+      { label: "Punt yds", value: n(totals.puntYds) },
     ];
+    if (totals.punts && totals.puntYds) {
+      tiles.push({ label: "Avg", value: (totals.puntYds / totals.punts).toFixed(1) });
+    }
+    if (totals.puntIn20) tiles.push({ label: "In 20", value: n(totals.puntIn20) });
+    if (totals.puntLong) tiles.push({ label: "Long", value: n(totals.puntLong) });
+    tiles.push({ label: "ST snaps", value: n(totals.stSnaps || totals.snaps) }, { label: "Games", value: String(totals.games) });
+    return tiles;
   }
   if (isOl(player.pos)) {
     return [
@@ -285,11 +331,13 @@ export function seasonTiles(player: Player, totals: SeasonTotals): StatTile[] {
       { label: "FF", value: n(totals.ff) },
       { label: "QB hits", value: n(totals.qbHits) },
       { label: "Games", value: String(totals.games) },
+      ...returnTiles(totals, n),
     ];
   }
   return [
     { label: "Games", value: String(totals.games) },
     { label: "Snaps", value: n(totals.snaps) },
+    ...returnTiles(totals, n),
   ];
 }
 
@@ -334,8 +382,8 @@ export function boardBoxFromTotals(totals: SeasonTotals): WeekBox {
   }
   if (totals.tackles || totals.sacks || totals.tfl || totals.pd || totals.defInt || totals.ff || totals.qbHits) {
     const bits: string[] = [];
-    if (totals.tackles) bits.push(`${totals.tackles} tackles`);
-    if (totals.sacks) bits.push(`${totals.sacks} sack`);
+    if (totals.tackles) bits.push(countNoun(totals.tackles, "tackle"));
+    if (totals.sacks) bits.push(countNoun(totals.sacks, "sack"));
     if (totals.tfl) bits.push(`${totals.tfl} TFL`);
     if (totals.pd) bits.push(`${totals.pd} PD`);
     if (totals.defInt) bits.push(`${totals.defInt} INT`);
@@ -359,11 +407,19 @@ export function boardBoxFromTotals(totals: SeasonTotals): WeekBox {
   }
   const ret = retLine(totals);
   if (ret) box.ret = ret;
-  if (totals.punts && totals.puntYds) box.punt = `${totals.punts} punts, ${totals.puntYds} yds`;
-  else if (totals.punts) box.punt = `${totals.punts} punts`;
-  else if (totals.puntYds) box.punt = `${totals.puntYds} punt yds`;
+  if (totals.punts || totals.puntYds) {
+    const bits: string[] = [];
+    if (totals.punts && totals.puntYds) bits.push(`${countNoun(totals.punts, "punt")}, ${totals.puntYds} yds`);
+    else if (totals.punts) bits.push(countNoun(totals.punts, "punt"));
+    else bits.push(`${totals.puntYds} punt yds`);
+    if (totals.punts && totals.puntYds) bits.push(`${(totals.puntYds / totals.punts).toFixed(1)} avg`);
+    if (totals.puntIn20) bits.push(`${totals.puntIn20} in 20`);
+    if (totals.puntLong) bits.push(`lng ${totals.puntLong}`);
+    if (totals.puntTb) bits.push(`${totals.puntTb} TB`);
+    box.punt = bits.join(", ");
+  }
   if (totals.stSnaps) box.st = `${totals.stSnaps} ST snaps`;
-  if (totals.snaps && !box.pass && !box.rush && !box.recLine && !box.def && !box.kick && !box.punt && !box.ret) {
+  if (totals.snaps && !box.pass && !box.rush && !box.recLine) {
     box.olLine = `${totals.snaps} snaps`;
   }
   return box;

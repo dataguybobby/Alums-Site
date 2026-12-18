@@ -464,7 +464,8 @@
       "ff": 0,
       "qbHits": 0,
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 154 yds, 51.3 avg, 1 in 20, lng 54"
     },
     "cameron-nizialek": {
       "result": "W 59-10 at MIA",
@@ -1419,7 +1420,8 @@
       "event": "401127913",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "9 punts, 428 yds, 47.6 avg, 5 in 20, lng 63"
     },
     "joe-walker": {
       "result": "T 27-27 vs DET",

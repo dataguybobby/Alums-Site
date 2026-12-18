@@ -1341,7 +1341,8 @@
       "event": "401547440",
       "espnId": "4379396",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 230 yds, 57.5 avg, 2 in 20, lng 74"
     },
     "jake-fromm": {
       "result": "L 3-37 vs BUF",
@@ -1686,7 +1687,8 @@
       "event": "401547436",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 112 yds, 37.3 avg, 1 in 20, lng 52"
     },
     "joe-burrow": {
       "result": "W 19-16 vs LA",
@@ -1932,7 +1934,8 @@
       "event": "401547427",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "7 punts, 329 yds, 47.0 avg, 2 in 20, lng 65"
     },
     "josh-jacobs": {
       "result": "L 18-23 vs PIT",

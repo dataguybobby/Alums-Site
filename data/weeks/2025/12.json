@@ -2163,7 +2163,8 @@
       "event": "401772782",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 246 yds, 61.5 avg, 1 in 20, lng 74"
     },
     "josh-fryar": {
       "result": "L 24-27 vs JAX",

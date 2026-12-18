@@ -247,7 +247,8 @@
       "event": "401873104",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 52 yds, 52.0 avg, lng 52"
     },
     "nix": {
       "result": "W 41-10 vs MIA",
@@ -334,7 +335,8 @@
       "event": "401873106",
       "espnId": "4799994",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 46 yds, 46.0 avg, 1 in 20, lng 46"
     },
     "brian-branch": {
       "result": "W 20-12 at ATL",
@@ -533,7 +535,8 @@
       "event": "401873107",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 142 yds, 47.3 avg, 3 in 20, lng 50"
     },
     "cameron-latu": {
       "result": "W 26-24 vs BUF",
@@ -1438,7 +1441,8 @@
       "event": "401873101",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 65 yds, 65.0 avg, 1 in 20, lng 65"
     },
     "muhammad": {
       "result": "L 9-27 at CHI",
@@ -2096,7 +2100,8 @@
       "event": "401873095",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 108 yds, 54.0 avg, 1 in 20, lng 56"
     },
     "jordan-van-den-berg": {
       "result": "W 27-9 vs JAX",

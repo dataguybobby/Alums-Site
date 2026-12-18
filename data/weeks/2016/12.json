@@ -1036,7 +1036,8 @@
       "event": "400874566",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 166 yds, 41.5 avg, 1 in 20, lng 51"
     },
     "ed-dickson": {
       "result": "L 32-35 at OAK",

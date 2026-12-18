@@ -692,7 +692,8 @@
       "event": "321104019",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": true
+      "dnp": true,
+      "punt": "4 punts, 165 yds, 41.3 avg, 2 in 20, lng 53, 1 TB"
     },
     "ed-dickson": {
       "result": "W 25-15 at CLE",

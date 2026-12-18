@@ -123,7 +123,7 @@ for (const p of nflPlayers) {
       errors.push(`${p.id} missing from week ${week.week} snapshot`);
       continue;
     }
-    const lineT = String(box.def || "").match(/(\d+)\s*tackles/);
+    const lineT = String(box.def || "").match(/(\d+)\s*tackles?\b/i);
     if (lineT && box.tackles != null && Number(box.tackles) !== Number(lineT[1])) {
       errors.push(`${p.id} week ${week.week} tackles ${box.tackles} != def line ${lineT[1]}`);
     }
@@ -259,9 +259,12 @@ function countField(year, field) {
 for (const year of [2012, 2020, 2025, 2026]) {
   if (countField(year, "kick") < 1) errors.push(`${year} has no stored kick lines`);
   if (countField(year, "ret") < 1) errors.push(`${year} has no stored return lines`);
+  if (countField(year, "punt") < 1) errors.push(`${year} has no stored punt lines`);
 }
 const reichardKickWeeks = loadYearWeeks(2026).filter((week) => week.players?.["will-reichard"]?.kick).length;
 if (reichardKickWeeks < 1) errors.push("will-reichard 2026 missing kick lines");
+const johnstonPuntWeeks = loadYearWeeks(2026).filter((week) => week.players?.["cameron-johnston"]?.punt).length;
+if (johnstonPuntWeeks < 1) errors.push("cameron-johnston 2026 missing punt lines");
 
 let flippedNegatives = 0;
 for (let year = 2012; year <= 2026; year++) {

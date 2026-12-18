@@ -1739,7 +1739,8 @@
       "event": "401671675",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 280 yds, 46.7 avg, 2 in 20, lng 58"
     },
     "joe-burrow": {
       "result": "L 27-34 at LAC",
@@ -1951,7 +1952,8 @@
       "event": "401671630",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 217 yds, 54.3 avg, 1 in 20, lng 70, 1 TB"
     },
     "josh-jacobs": {
       "result": "W 20-19 at CHI",

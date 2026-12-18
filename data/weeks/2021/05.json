@@ -366,7 +366,8 @@
       "event": "401326403",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 268 yds, 53.6 avg, 3 in 20, lng 60"
     },
     "blake-haubeil": {
       "result": "L 18-21 vs PHI",
@@ -499,7 +500,8 @@
       "event": "401326398",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 99 yds, 33.0 avg, 1 in 20, lng 54"
     },
     "cameron-nizialek": {
       "result": "W 27-20 vs NYJ",

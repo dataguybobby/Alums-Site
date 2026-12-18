@@ -568,7 +568,8 @@
       "event": "401772905",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 182 yds, 45.5 avg, lng 49"
     },
     "cameron-latu": {
       "result": "W 31-0 vs LV",
@@ -2021,7 +2022,8 @@
       "event": "401772798",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 150 yds, 37.5 avg, 3 in 20, lng 48"
     },
     "joe-burrow": {
       "result": "L 0-24 vs BAL",
@@ -2231,7 +2233,8 @@
       "event": "401772796",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 135 yds, 45.0 avg, 1 in 20, lng 53, 1 TB"
     },
     "josh-fryar": {
       "result": "L 20-40 at HOU",

@@ -286,7 +286,8 @@
       "event": "401326471",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 202 yds, 40.4 avg, 1 in 20, lng 43, 1 TB"
     },
     "blake-haubeil": {
       "result": "W 34-10 at ARI",

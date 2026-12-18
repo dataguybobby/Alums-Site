@@ -442,7 +442,8 @@
       "event": "401326415",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 212 yds, 42.4 avg, 4 in 20, lng 55"
     },
     "cameron-nizialek": {
       "result": "BYE",

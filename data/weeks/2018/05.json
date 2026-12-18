@@ -457,7 +457,8 @@
       "event": "401030803",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 187 yds, 46.8 avg, 2 in 20, lng 57"
     },
     "cameron-wake": {
       "result": "L 17-27 at CIN",

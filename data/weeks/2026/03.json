@@ -287,7 +287,8 @@
       "event": "401872958",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 201 yds, 50.3 avg, 2 in 20, lng 63, 1 TB"
     },
     "nix": {
       "result": "W 30-26 vs LAR",
@@ -584,7 +585,8 @@
       "event": "401872950",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 51 yds, 51.0 avg, 1 in 20, lng 51"
     },
     "cameron-latu": {
       "result": "L 6-35 at JAX",
@@ -1493,7 +1495,8 @@
       "event": "401872953",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 145 yds, 48.3 avg, lng 56, 1 TB"
     },
     "muhammad": {
       "result": "W 35-6 vs NE",
@@ -2199,7 +2202,8 @@
       "event": "401872956",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 303 yds, 50.5 avg, 3 in 20, lng 74"
     },
     "jordan-van-den-berg": {
       "result": "W 27-7 vs PHI",

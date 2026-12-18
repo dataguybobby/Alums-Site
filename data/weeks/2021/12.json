@@ -323,7 +323,8 @@
       "espnId": "4045180",
       "pass": "0/1, 0 yds",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 235 yds, 47.0 avg, lng 53"
     },
     "blake-haubeil": {
       "result": "L 10-33 at MIA",
@@ -481,7 +482,8 @@
       "event": "401326498",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 236 yds, 47.2 avg, 2 in 20, lng 56"
     },
     "cameron-nizialek": {
       "result": "W 21-14 at JAX",

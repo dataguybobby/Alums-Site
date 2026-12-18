@@ -377,7 +377,8 @@
       "event": "401873109",
       "espnId": "4799994",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 310 yds, 51.7 avg, 3 in 20, lng 59, 1 TB"
     },
     "brian-branch": {
       "result": "W 31-24 vs TEN",
@@ -589,7 +590,8 @@
       "event": "401873123",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 88 yds, 44.0 avg, 1 in 20, lng 44"
     },
     "cameron-latu": {
       "result": "L 9-10 vs MIN",
@@ -1470,7 +1472,8 @@
       "event": "401873118",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 86 yds, 43.0 avg, 2 in 20, lng 44"
     },
     "muhammad": {
       "result": "W 27-9 vs PIT",
@@ -2180,7 +2183,8 @@
       "ff": 0,
       "qbHits": 0,
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 143 yds, 35.8 avg, lng 52"
     },
     "jordan-van-den-berg": {
       "result": "W 29-23 at MIA",

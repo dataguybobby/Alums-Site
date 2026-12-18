@@ -1844,7 +1844,8 @@
       "event": "401772764",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 209 yds, 52.3 avg, lng 60"
     },
     "joe-burrow": {
       "result": "L 42-47 vs CHI",
@@ -2043,7 +2044,8 @@
       "ff": 0,
       "qbHits": 0,
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 336 yds, 56.0 avg, 4 in 20, lng 64, 1 TB"
     },
     "josh-fryar": {
       "result": "W 27-17 at DAL",

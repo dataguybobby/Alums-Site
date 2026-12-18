@@ -434,7 +434,8 @@
       "event": "401220264",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 284 yds, 47.3 avg, 3 in 20, lng 56"
     },
     "cameron-nizialek": {
       "result": "L 26-30 vs CHI",
@@ -1531,7 +1532,8 @@
       "event": "401220323",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 38 yds, 38.0 avg, lng 38"
     },
     "joe-burrow": {
       "result": "T 23-23 at PHI",

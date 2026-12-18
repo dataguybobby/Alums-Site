@@ -452,7 +452,8 @@
       "ff": 0,
       "qbHits": 0,
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 144 yds, 48.0 avg, 1 in 20, lng 57"
     },
     "cameron-nizialek": {
       "result": "L 28-33 at KC",
@@ -1419,7 +1420,8 @@
       "event": "401127925",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 212 yds, 53.0 avg, 3 in 20, lng 66, 1 TB"
     },
     "joe-walker": {
       "result": "L 20-38 vs CAR",

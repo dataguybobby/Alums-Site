@@ -306,7 +306,8 @@
       "event": "401873067",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 241 yds, 40.2 avg, 3 in 20, lng 55, 1 TB"
     },
     "nix": {
       "result": "W 38-24 vs LV",
@@ -366,7 +367,8 @@
       "event": "401873077",
       "espnId": "4799994",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 122 yds, 61.0 avg, 2 in 20, lng 64"
     },
     "brian-branch": {
       "result": "W 31-21 vs TB",
@@ -576,7 +578,8 @@
       "event": "401873076",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 295 yds, 49.2 avg, 1 in 20, lng 61"
     },
     "cameron-latu": {
       "result": "BYE",
@@ -1413,7 +1416,8 @@
       "event": "401873074",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 99 yds, 49.5 avg, 1 in 20, lng 53"
     },
     "muhammad": {
       "result": "L 18-23 at NYG",
@@ -2067,7 +2071,8 @@
       "event": "401873069",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 241 yds, 60.3 avg, 1 in 20, lng 66"
     },
     "jordan-van-den-berg": {
       "result": "W 21-13 vs NO",

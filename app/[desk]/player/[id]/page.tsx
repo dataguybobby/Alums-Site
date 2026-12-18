@@ -18,7 +18,7 @@ import {
 } from "@/lib/history";
 import { newsArticleHref, newsForPlayerDesk } from "@/lib/news";
 import { getPlayer, playersForSchool } from "@/lib/players";
-import { seasonTiles, showsPpr, sumSeason, weekLabel } from "@/lib/season";
+import { seasonTiles, showsPpr, sumSeason, weekIdleLabel } from "@/lib/season";
 import { experienceYears } from "@/lib/experience";
 import { countNoun, hasValue } from "@/lib/grammar";
 import {
@@ -126,7 +126,9 @@ export default async function PlayerPage({
                 {kickerBits.length ? <div className="kicker">{kickerBits.join(" · ")}</div> : null}
                 <h1>{player.name}</h1>
                 <p className="lede-summary">{summary}</p>
-                {former || isCfl ? null : <StatsUpdated iso={currentBox?.lastUpdated ?? null} />}
+                {former || isCfl ? null : (
+                  <StatsUpdated iso={currentBox?.lastUpdated ?? null} caption="Latest week snapshot" />
+                )}
                 <div className="chips" style={{ marginTop: 12, display: "flex", gap: 6, flexWrap: "wrap" }}>
                   <span className="chip gold">{player.pos}</span>
                   {former ? <span className="chip">No longer on an NFL roster</span> : null}
@@ -175,56 +177,56 @@ export default async function PlayerPage({
                       <div className="card pad">
                         <h2 style={{ marginBottom: 10, textTransform: "uppercase" }}>Week {fallbackWeek} line</h2>
                         <p>
-                          <b>Result:</b> {dash(box?.result)}
+                          <b>Result:</b> {weekField(box, box?.result)}
                         </p>
                         {player.pos === "QB" ? (
                           <>
                             <p>
-                              <b>Passing:</b> {dash(box?.pass)}
+                              <b>Passing:</b> {weekField(box, box?.pass)}
                             </p>
                             <p>
-                              <b>Rushing:</b> {dash(box?.rush)}
+                              <b>Rushing:</b> {weekField(box, box?.rush)}
                             </p>
                           </>
                         ) : null}
                         {player.pos === "RB" || player.pos === "WR" || player.pos === "TE" ? (
                           <>
                             <p>
-                              <b>Rushing:</b> {dash(box?.rush)}
+                              <b>Rushing:</b> {weekField(box, box?.rush)}
                             </p>
                             <p>
-                              <b>Receiving:</b> {dash(box?.recLine)}
+                              <b>Receiving:</b> {weekField(box, box?.recLine)}
                             </p>
                           </>
                         ) : null}
                         {def ? (
                           <p>
-                            <b>Defense:</b> {dash(box?.def)}
+                            <b>Defense:</b> {weekField(box, box?.def)}
                           </p>
                         ) : null}
                         {ol ? (
                           <p>
-                            <b>Snaps:</b> {weekLabel(box) === "played" ? dash(box?.olLine || box?.snaps) : "—"}
+                            <b>Snaps:</b> {weekField(box, box?.olLine || box?.snaps)}
                           </p>
                         ) : null}
                         {player.pos === "K" ? (
                           <p>
-                            <b>Kicking:</b> {dash(box?.kick)}
+                            <b>Kicking:</b> {weekField(box, box?.kick)}
                           </p>
                         ) : null}
                         {player.pos === "P" ? (
                           <p>
-                            <b>Punting:</b> {dash(box?.punt || box?.snaps)}
+                            <b>Punting:</b> {weekField(box, box?.punt)}
                           </p>
                         ) : null}
                         {box?.ret ? (
                           <p>
-                            <b>Returns:</b> {dash(box.ret)}
+                            <b>Returns:</b> {weekField(box, box.ret)}
                           </p>
                         ) : null}
                         {box?.st ? (
                           <p>
-                            <b>Special teams:</b> {dash(box.st)}
+                            <b>Special teams:</b> {weekField(box, box.st)}
                           </p>
                         ) : null}
                       </div>
@@ -313,6 +315,12 @@ export default async function PlayerPage({
       </main>
     </>
   );
+}
+
+function weekField(box: Parameters<typeof weekIdleLabel>[0], value: unknown): string {
+  const idle = weekIdleLabel(box);
+  if (idle) return idle;
+  return dash(value);
 }
 
 function formerSummary(player: ReturnType<typeof getAnyPlayer>): string {

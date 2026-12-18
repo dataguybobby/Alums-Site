@@ -762,7 +762,8 @@
       "event": "321118023",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": true
+      "dnp": true,
+      "punt": "8 punts, 357 yds, 44.6 avg, 4 in 20, lng 51"
     },
     "ed-dickson": {
       "result": "W 13-10 at PIT",

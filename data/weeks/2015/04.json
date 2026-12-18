@@ -835,7 +835,8 @@
       "event": "400791718",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 44 yds, 44.0 avg, lng 44"
     },
     "ed-dickson": {
       "result": "W 37-23 at TB",

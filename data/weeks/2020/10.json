@@ -440,7 +440,8 @@
       "event": "401220251",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 236 yds, 47.2 avg, 2 in 20, lng 56"
     },
     "cameron-nizialek": {
       "result": "BYE",
@@ -1539,7 +1540,8 @@
       "event": "401220295",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 215 yds, 43.0 avg, 1 in 20, lng 59"
     },
     "joe-burrow": {
       "result": "L 10-36 at PIT",

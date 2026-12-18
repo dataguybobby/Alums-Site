@@ -70,7 +70,10 @@ export default async function StatsPage({
               <div>
                 <h2>Stats</h2>
                 <p>Pick a week, then a position. PPR is skill-position scoring only. No projections.</p>
-                <StatsUpdated iso={lastUpdated} />
+                <StatsUpdated
+                  iso={lastUpdated}
+                  caption={seasonView ? "Season snapshots through" : "Week snapshot"}
+                />
               </div>
             </div>
             <StatsBoards

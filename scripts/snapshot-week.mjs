@@ -16,6 +16,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { COLLEGE } from "./desks-config.mjs";
+import { applyPuntsToBoxes, gsisByPlayerId, loadPuntWeeks, puntsForWeek } from "./pbp-punts.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SEASON = 2026;
@@ -409,7 +410,7 @@ function buildNflverseWeek(week, sitePlayers, mapping, bundle) {
   for (const [id, snaps] of snapFor) {
     const existing = boxes[id] || stub();
     if (snaps.total > 0) existing.snaps = snaps.total;
-    else if (existing.pass || existing.rush || existing.recLine || existing.def || existing.kick || existing.ret) {
+    else if (existing.pass || existing.rush || existing.recLine || existing.def || existing.kick || existing.punt || existing.ret) {
       existing.snaps = existing.snaps || 1;
     }
     if (snaps.st > 0) existing.st = `${snaps.st} ST snaps`;
@@ -423,7 +424,7 @@ function buildNflverseWeek(week, sitePlayers, mapping, bundle) {
   for (const id of Object.keys(boxes)) {
     const box = boxes[id];
     const player = bySite.get(id);
-    if ((box.pass || box.rush || box.recLine || box.def || box.kick || box.ret) && !num(box.snaps)) {
+    if ((box.pass || box.rush || box.recLine || box.def || box.kick || box.punt || box.ret) && !num(box.snaps)) {
       box.snaps = 1;
     }
     const bye = Boolean(box.result && /^BYE\b/i.test(box.result));
@@ -605,12 +606,16 @@ async function buildEspnWeek(week, sitePlayers, mapping) {
             const yds = takeStat(map, ["puntingYards", "puntingYds", "grossPuntingYards", "yds"]);
             const avg = takeStat(map, ["grossAvgPuntYards", "avg", "puntingAverage"]);
             const in20 = takeStat(map, ["puntsInside20", "in20", "inside20"]);
+            const longPunt = takeStat(map, ["longPunt", "long", "lng"]);
+            const tb = takeStat(map, ["touchbacks", "tb"]);
             const bits = [];
             if (num(punts) && num(yds)) bits.push(`${punts} punts, ${yds} yds`);
             else if (num(punts)) bits.push(`${punts} punts`);
             else if (num(yds)) bits.push(`${yds} yds`);
             if (num(avg)) bits.push(`${avg} avg`);
             if (num(in20)) bits.push(`${in20} in 20`);
+            if (num(longPunt)) bits.push(`lng ${longPunt}`);
+            if (num(tb)) bits.push(`${tb} TB`);
             if (bits.length) existing.punt = bits.join(", ");
           }
           if (cname.includes("return")) {
@@ -880,6 +885,16 @@ async function main() {
   const before = auditGaps(sitePlayers, byId, bundle, weekDir);
   console.log("Gap audit before:", JSON.stringify(before, null, 2));
 
+  const cacheDir = path.join(root, ".nflverse-cache");
+  let puntWeeks = null;
+  try {
+    puntWeeks = await loadPuntWeeks(SEASON, cacheDir);
+    console.log(`PBP punts: ${puntWeeks.size} punters`);
+  } catch (err) {
+    console.warn(`PBP punts unavailable: ${err.message}`);
+  }
+  const gsisById = gsisByPlayerId(sitePlayers);
+
   let wroteAny = false;
   for (const week of weeks) {
     let built = buildNflverseWeek(week, sitePlayers, byId, bundle);
@@ -891,6 +906,10 @@ async function main() {
       console.error(`Week ${week}: failed (${built.reason})`);
       process.exitCode = 1;
       continue;
+    }
+    if (puntWeeks) {
+      const n = applyPuntsToBoxes(built.players, gsisById, puntsForWeek(puntWeeks, week));
+      if (n) console.log(`Week ${week}: applied PBP punts to ${n} boxes`);
     }
     const out = writeWeekFile(built);
     if (out.wrote) wroteAny = true;

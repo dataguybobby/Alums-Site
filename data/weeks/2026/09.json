@@ -301,7 +301,8 @@
       "event": "401873048",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 269 yds, 44.8 avg, 4 in 20, lng 55"
     },
     "nix": {
       "result": "W 26-21 at CAR",
@@ -385,7 +386,8 @@
       "event": "401873051",
       "espnId": "4799994",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 240 yds, 48.0 avg, 4 in 20, lng 66"
     },
     "brian-branch": {
       "result": "W 19-9 at MIA",
@@ -1415,7 +1417,8 @@
       "event": "401873046",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 189 yds, 47.3 avg, 1 in 20, lng 54"
     },
     "muhammad": {
       "result": "W 33-10 at BAL",
@@ -2085,7 +2088,8 @@
       "event": "401873044",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 314 yds, 52.3 avg, 5 in 20, lng 62"
     },
     "jordan-van-den-berg": {
       "result": "W 27-24 vs TB",

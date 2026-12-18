@@ -289,7 +289,8 @@
       "event": "401671661",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 187 yds, 46.8 avg, 3 in 20, lng 55"
     },
     "bowers": {
       "result": "L 24-41 at CIN",
@@ -1677,7 +1678,8 @@
       "event": "401671629",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "7 punts, 330 yds, 47.1 avg, 1 in 20, lng 55"
     },
     "joe-burrow": {
       "result": "W 41-24 vs LV",
@@ -1876,7 +1878,8 @@
       "event": "401671623",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 98 yds, 49.0 avg, 1 in 20, lng 58"
     },
     "josh-jacobs": {
       "result": "L 14-24 vs DET",

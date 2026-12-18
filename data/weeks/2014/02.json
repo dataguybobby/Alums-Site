@@ -813,7 +813,8 @@
       "event": "400554211",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 164 yds, 41.0 avg, 2 in 20, lng 51"
     },
     "ed-dickson": {
       "result": "W 24-7 vs DET",

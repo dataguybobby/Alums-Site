@@ -451,7 +451,8 @@
       "event": "401220260",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 226 yds, 45.2 avg, 2 in 20, lng 49, 1 TB"
     },
     "cameron-nizialek": {
       "result": "L 14-28 at IND",
@@ -1565,7 +1566,8 @@
       "event": "401220275",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 87 yds, 43.5 avg, 1 in 20, lng 45"
     },
     "joe-burrow": {
       "result": "L 3-38 vs BAL",

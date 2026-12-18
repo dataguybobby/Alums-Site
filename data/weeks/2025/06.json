@@ -1978,7 +1978,8 @@
       "event": "401772750",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 94 yds, 47.0 avg, 2 in 20, lng 55"
     },
     "joe-burrow": {
       "result": "L 18-27 at GB",
@@ -2172,7 +2173,8 @@
       "event": "401772855",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 53 yds, 53.0 avg, lng 53, 1 TB"
     },
     "josh-fryar": {
       "result": "L 27-31 at IND",

@@ -1324,7 +1324,8 @@
       "event": "401030858",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 210 yds, 42.0 avg, 1 in 20, lng 53"
     },
     "joe-walker": {
       "result": "BYE",

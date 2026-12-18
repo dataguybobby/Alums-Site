@@ -442,7 +442,8 @@
       "event": "401030692",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 240 yds, 48.0 avg, 2 in 20, lng 53"
     },
     "cameron-wake": {
       "result": "W 31-28 vs CHI",
@@ -1365,7 +1366,8 @@
       "event": "401030783",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 155 yds, 38.8 avg, 1 in 20, lng 41, 1 TB"
     },
     "joe-walker": {
       "result": "L 17-27 at MIN",

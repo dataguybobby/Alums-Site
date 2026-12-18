@@ -828,7 +828,8 @@
       "event": "400554447",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "9 punts, 393 yds, 43.7 avg, 2 in 20, lng 54, 1 TB"
     },
     "ed-dickson": {
       "result": "W 17-13 vs CLE",

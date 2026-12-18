@@ -478,7 +478,8 @@
       "event": "401030869",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 88 yds, 44.0 avg, 2 in 20, lng 49"
     },
     "cameron-wake": {
       "result": "L 12-31 at GB",
@@ -1455,7 +1456,8 @@
       "event": "401030756",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 37 yds, 18.5 avg, 1 in 20, lng 37"
     },
     "joe-walker": {
       "result": "L 14-26 at KC",

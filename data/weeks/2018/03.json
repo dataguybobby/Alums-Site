@@ -479,7 +479,8 @@
       "event": "401030782",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 128 yds, 42.7 avg, lng 52"
     },
     "cameron-wake": {
       "result": "W 28-20 vs OAK",
@@ -1434,7 +1435,8 @@
       "espnId": "3126368",
       "pass": "0/1, 0 yds",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 232 yds, 46.4 avg, 2 in 20, lng 58"
     },
     "joe-walker": {
       "result": "L 14-16 vs CHI",

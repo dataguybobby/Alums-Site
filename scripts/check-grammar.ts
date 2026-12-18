@@ -13,6 +13,7 @@ if (countNoun(1, "tackle") !== "1 tackle") errors.push("1 tackle");
 if (countNoun(1, "snap") !== "1 snap") errors.push("1 snap");
 if (countNoun(5, "stored game") !== "5 stored games") errors.push("5 stored games");
 if (fixCountNouns("1 tackles, 1 snaps") !== "1 tackle, 1 snap") errors.push("fixCountNouns");
+if (fixCountNouns("1 punts, 1 returns") !== "1 punt, 1 return") errors.push("fixCountNouns punts");
 if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);

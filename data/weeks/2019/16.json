@@ -433,7 +433,8 @@
       "espnId": "3051397",
       "source": "nflverse",
       "olLine": "1 snaps",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 163 yds, 40.8 avg, 1 in 20, lng 45"
     },
     "cameron-nizialek": {
       "result": "W 31-15 at CLE",
@@ -1421,7 +1422,8 @@
       "event": "401127946",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 234 yds, 46.8 avg, 2 in 20, lng 60"
     },
     "joe-walker": {
       "result": "W 27-13 at SEA",

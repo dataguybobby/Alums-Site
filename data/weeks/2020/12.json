@@ -430,7 +430,8 @@
       "event": "401220262",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 245 yds, 49.0 avg, 1 in 20, lng 63"
     },
     "cameron-nizialek": {
       "result": "W 43-6 vs LV",
@@ -1502,7 +1503,8 @@
       "event": "401220290",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 92 yds, 46.0 avg, 1 in 20, lng 50"
     },
     "joe-burrow": {
       "result": "L 17-19 vs NYG",

@@ -289,7 +289,8 @@
       "espnId": "4045180",
       "source": "nflverse",
       "olLine": "1 snaps",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 152 yds, 50.7 avg, 2 in 20, lng 61"
     },
     "bradley-bozeman": {
       "result": "L 0-9 vs TB",
@@ -528,7 +529,8 @@
       "espnId": "3051397",
       "rush": "1 att, -23 yds",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 298 yds, 49.7 avg, 4 in 20, lng 62"
     },
     "cameron-latu": {
       "result": "L 20-21 vs LA",
@@ -1339,7 +1341,8 @@
       "event": "401547640",
       "espnId": "4379396",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 330 yds, 55.0 avg, lng 74, 2 TB"
     },
     "jake-fromm": {
       "result": "L 10-38 vs DAL",
@@ -1662,7 +1665,8 @@
       "event": "401547645",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 218 yds, 43.6 avg, 2 in 20, lng 49"
     },
     "joe-burrow": {
       "result": "W 31-14 vs CLE",
@@ -1876,7 +1880,8 @@
       "event": "401547639",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "7 punts, 377 yds, 53.9 avg, 1 in 20, lng 66, 1 TB"
     },
     "josh-jacobs": {
       "result": "W 27-14 vs DEN",

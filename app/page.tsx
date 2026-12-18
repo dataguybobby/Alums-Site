@@ -10,7 +10,14 @@ import { pprValue } from "@/lib/scoring";
 import { websiteJsonLd } from "@/lib/seo";
 import { SITE_DESCRIPTION } from "@/lib/site";
 import { SKILL_POSITIONS } from "@/lib/types";
-import { availableWeeks, boxesForWeek, parseWeekParam, resolveDefaultWeek } from "@/lib/weeks";
+import { parseBoardView } from "@/lib/nav";
+import {
+  availableWeeks,
+  boxesForSeasonSoFar,
+  boxesForWeek,
+  parseWeekParam,
+  resolveDefaultWeek,
+} from "@/lib/weeks";
 import type { Metadata } from "next";
 
 export const revalidate = 3600;
@@ -23,13 +30,16 @@ export const metadata: Metadata = {
 export default async function HomePage({
   searchParams,
 }: {
-  searchParams: Promise<{ week?: string }>;
+  searchParams: Promise<{ week?: string; view?: string }>;
 }) {
   const params = await searchParams;
   const weeks = await availableWeeks();
   const fallback = await resolveDefaultWeek();
   const week = parseWeekParam(params.week, fallback.week, weeks);
-  const { boxes, status } = await boxesForWeek(week);
+  const seasonView = parseBoardView(params.view) === "season";
+  const packed = seasonView ? null : await boxesForWeek(week);
+  const boxes = seasonView ? await boxesForSeasonSoFar(weeks) : packed?.boxes || {};
+  const status = packed?.status || "final";
   const cup = cupStandings(allPlayers, boxes);
   const kings = sundayKings(allPlayers, boxes);
 
@@ -44,11 +54,18 @@ export default async function HomePage({
             </p>
             <h1>Whose alumni won Sunday?</h1>
             <p className="lede" style={{ maxWidth: "54ch", marginTop: 16, fontSize: 18, lineHeight: 1.45 }}>
-              One board for five college trees. Flip the week and every table below moves with it.
+              One board for five college trees. Flip the week — or season so far — and every table below moves with it.
             </p>
-            {status === "provisional" ? <p className="week-status">Week {week} provisional</p> : null}
+            {status === "provisional" && !seasonView ? <p className="week-status">Week {week} provisional</p> : null}
             <div style={{ marginTop: 22 }}>
-              <WeekToggle weeks={weeks} selected={week} hrefFor={(n) => (n === fallback.week ? "/" : `/?week=${n}`)} />
+              <WeekToggle
+                weeks={weeks}
+                selected={week}
+                hrefFor={(n) => (n === fallback.week ? "/" : `/?week=${n}`)}
+                seasonHref="/?view=season"
+                seasonSelected={seasonView}
+                seasonLabel="Season so far"
+              />
             </div>
           </div>
         </section>
@@ -154,7 +171,7 @@ export default async function HomePage({
             <div className="section-head">
               <div>
                 <h2>Sunday kings</h2>
-                <p>Highest single-game PPR across all five desks.</p>
+                <p>{seasonView ? "Highest season PPR across all five desks." : "Highest single-game PPR across all five desks."}</p>
               </div>
             </div>
             <div className="table-wrap">

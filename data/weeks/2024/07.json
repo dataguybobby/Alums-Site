@@ -259,7 +259,8 @@
       "event": "401671699",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 178 yds, 44.5 avg, 4 in 20, lng 54"
     },
     "bowers": {
       "result": "L 15-20 at LA",
@@ -1689,7 +1690,8 @@
       "event": "401671699",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 75 yds, 37.5 avg, 1 in 20, lng 39"
     },
     "joe-burrow": {
       "result": "W 21-14 at CLE",
@@ -1866,7 +1868,8 @@
       "event": "401671695",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 87 yds, 43.5 avg, lng 57, 1 TB"
     },
     "josh-jacobs": {
       "result": "W 24-22 vs HOU",

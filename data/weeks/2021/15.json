@@ -361,7 +361,8 @@
       "event": "401326551",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "9 punts, 412 yds, 45.8 avg, 4 in 20, lng 58"
     },
     "blake-haubeil": {
       "result": "L 14-31 at BUF",
@@ -524,7 +525,8 @@
       "event": "401326545",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 193 yds, 48.3 avg, 3 in 20, lng 55"
     },
     "cameron-nizialek": {
       "result": "L 13-31 at SF",

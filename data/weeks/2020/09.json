@@ -1522,7 +1522,8 @@
       "event": "401220359",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 154 yds, 51.3 avg, lng 57, 1 TB"
     },
     "joe-burrow": {
       "result": "BYE",

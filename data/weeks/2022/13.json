@@ -284,7 +284,8 @@
       "event": "401437887",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 262 yds, 43.7 avg, 3 in 20, lng 62"
     },
     "bradley-bozeman": {
       "result": "BYE",
@@ -449,7 +450,8 @@
       "event": "401437878",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "7 punts, 354 yds, 50.6 avg, 2 in 20, lng 64, 1 TB"
     },
     "cameron-nizialek": {
       "result": "W 19-16 at ATL",
@@ -889,7 +891,8 @@
       "event": "401437884",
       "espnId": "4040607",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 40 yds, 40.0 avg, 1 in 20, lng 40"
     },
     "dye": {
       "result": "W 27-22 vs NYJ",
@@ -1206,7 +1209,8 @@
       "ff": 0,
       "qbHits": 0,
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 247 yds, 49.4 avg, 1 in 20, lng 66, 2 TB"
     },
     "jake-fromm": {
       "result": "T 20-20 at NYG",
@@ -1489,7 +1493,8 @@
       "event": "401437885",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 137 yds, 45.7 avg, 1 in 20, lng 48"
     },
     "joe-burrow": {
       "result": "W 27-24 vs KC",
@@ -1680,7 +1685,8 @@
       "event": "401437875",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 303 yds, 50.5 avg, 5 in 20, lng 63"
     },
     "josh-jacobs": {
       "result": "W 27-20 vs LAC",

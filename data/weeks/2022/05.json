@@ -306,7 +306,8 @@
       "event": "401437768",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 189 yds, 47.3 avg, lng 62, 2 TB"
     },
     "bradley-bozeman": {
       "result": "L 15-37 vs SF",
@@ -474,7 +475,8 @@
       "event": "401437765",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 293 yds, 48.8 avg, 3 in 20, lng 58, 1 TB"
     },
     "cameron-nizialek": {
       "result": "L 3-38 at BUF",
@@ -1268,7 +1270,8 @@
       "ff": 0,
       "qbHits": 0,
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 197 yds, 49.3 avg, lng 65, 1 TB"
     },
     "jake-fromm": {
       "result": "L 17-21 vs TEN",
@@ -1561,7 +1564,8 @@
       "event": "401437764",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 37 yds, 37.0 avg, lng 37"
     },
     "joe-burrow": {
       "result": "L 17-19 at BAL",
@@ -1747,7 +1751,8 @@
       "event": "401437775",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 79 yds, 39.5 avg, 2 in 20, lng 41"
     },
     "josh-jacobs": {
       "result": "L 29-30 at KC",

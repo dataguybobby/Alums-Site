@@ -790,7 +790,8 @@
       "event": "321230023",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": true
+      "dnp": true,
+      "punt": "6 punts, 251 yds, 41.8 avg, 1 in 20, lng 60"
     },
     "ed-dickson": {
       "result": "L 17-23 at CIN",

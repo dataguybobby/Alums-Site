@@ -281,7 +281,8 @@
       "event": "401671726",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 42 yds, 42.0 avg, 1 in 20, lng 42"
     },
     "bowers": {
       "result": "L 17-19 at KC",
@@ -1791,7 +1792,8 @@
       "espnId": "3126368",
       "pass": "1/1, 3 yds",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 146 yds, 48.7 avg, 2 in 20, lng 52"
     },
     "joe-burrow": {
       "result": "L 38-44 vs PIT",
@@ -2001,7 +2003,8 @@
       "event": "401671666",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 191 yds, 47.8 avg, lng 58"
     },
     "josh-jacobs": {
       "result": "W 30-17 vs MIA",

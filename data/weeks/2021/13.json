@@ -327,7 +327,8 @@
       "event": "401326509",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 308 yds, 51.3 avg, 1 in 20, lng 62"
     },
     "blake-haubeil": {
       "result": "BYE",
@@ -473,7 +474,8 @@
       "event": "401326514",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 302 yds, 50.3 avg, 1 in 20, lng 60"
     },
     "cameron-nizialek": {
       "result": "L 17-30 vs TB",

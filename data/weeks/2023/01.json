@@ -1331,7 +1331,8 @@
       "event": "401547398",
       "espnId": "4379396",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 327 yds, 54.5 avg, 2 in 20, lng 63, 1 TB"
     },
     "jake-fromm": {
       "result": "W 20-16 vs ARI",
@@ -1663,7 +1664,8 @@
       "event": "401547401",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 145 yds, 48.3 avg, lng 62, 1 TB"
     },
     "joe-burrow": {
       "result": "L 3-24 at CLE",
@@ -1894,7 +1896,8 @@
       "event": "401547396",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 249 yds, 49.8 avg, 3 in 20, lng 67"
     },
     "josh-jacobs": {
       "result": "W 17-16 at DEN",

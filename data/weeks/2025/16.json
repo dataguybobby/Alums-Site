@@ -2064,7 +2064,8 @@
       "event": "401772910",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 55 yds, 55.0 avg, 1 in 20, lng 55"
     },
     "joe-burrow": {
       "result": "W 45-21 at MIA",
@@ -2281,7 +2282,8 @@
       "event": "401772804",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 84 yds, 42.0 avg, 1 in 20, lng 45"
     },
     "josh-fryar": {
       "result": "L 19-26 vs ATL",

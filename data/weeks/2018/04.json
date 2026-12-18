@@ -453,7 +453,8 @@
       "event": "401030842",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 308 yds, 51.3 avg, 2 in 20, lng 68, 3 TB"
     },
     "cameron-wake": {
       "result": "L 7-38 at NE",
@@ -1418,7 +1419,8 @@
       "event": "401030844",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 171 yds, 42.8 avg, 2 in 20, lng 51, 1 TB"
     },
     "joe-walker": {
       "result": "L 17-20 vs SEA",

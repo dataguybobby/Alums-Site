@@ -429,7 +429,8 @@
       "event": "401220268",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 268 yds, 53.6 avg, 3 in 20, lng 62"
     },
     "cameron-nizialek": {
       "result": "L 25-38 vs SEA",
@@ -1507,7 +1508,8 @@
       "event": "401220300",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 40 yds, 40.0 avg, 1 in 20, lng 40"
     },
     "joe-burrow": {
       "result": "L 13-16 vs LAC",

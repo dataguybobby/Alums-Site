@@ -410,7 +410,8 @@
       "event": "401127987",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 152 yds, 50.7 avg, lng 52"
     },
     "cameron-nizialek": {
       "result": "W 30-16 at SEA",
@@ -1336,7 +1337,8 @@
       "event": "401127949",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 166 yds, 55.3 avg, 1 in 20, lng 57"
     },
     "joe-walker": {
       "result": "W 27-21 at NYG",

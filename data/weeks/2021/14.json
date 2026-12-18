@@ -356,7 +356,8 @@
       "event": "401326529",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 258 yds, 51.6 avg, 1 in 20, lng 62"
     },
     "blake-haubeil": {
       "result": "L 21-29 vs ATL",
@@ -494,7 +495,8 @@
       "event": "401326527",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 229 yds, 45.8 avg, 1 in 20, lng 58, 1 TB"
     },
     "cameron-nizialek": {
       "result": "W 29-21 at CAR",

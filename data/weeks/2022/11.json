@@ -312,7 +312,8 @@
       "event": "401437851",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 239 yds, 47.8 avg, 3 in 20, lng 55"
     },
     "bradley-bozeman": {
       "result": "L 3-13 at BAL",
@@ -482,7 +483,8 @@
       "event": "401437848",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 286 yds, 47.7 avg, 1 in 20, lng 53"
     },
     "cameron-nizialek": {
       "result": "L 30-37 vs CIN",
@@ -883,7 +885,8 @@
       "event": "401437856",
       "espnId": "4040607",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 162 yds, 54.0 avg, 2 in 20, lng 65, 1 TB"
     },
     "dye": {
       "result": "L 3-40 vs DAL",
@@ -1479,7 +1482,8 @@
       "event": "401437854",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 147 yds, 49.0 avg, 1 in 20, lng 52"
     },
     "joe-burrow": {
       "result": "W 37-30 at PIT",
@@ -1663,7 +1667,8 @@
       "event": "401437846",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "7 punts, 251 yds, 35.9 avg, 4 in 20, lng 52, 2 TB"
     },
     "josh-jacobs": {
       "result": "W 22-16 at DEN",

@@ -790,7 +790,8 @@
       "event": "321216006",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": true
+      "dnp": true,
+      "punt": "6 punts, 258 yds, 43.0 avg, 2 in 20, lng 54, 2 TB"
     },
     "ed-dickson": {
       "result": "L 17-34 vs DEN",

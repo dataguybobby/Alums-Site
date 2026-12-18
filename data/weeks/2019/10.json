@@ -1294,7 +1294,8 @@
       "event": "401127944",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 141 yds, 35.3 avg, 2 in 20, lng 41"
     },
     "joe-walker": {
       "result": "L 27-30 at TB",

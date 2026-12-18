@@ -299,7 +299,8 @@
       "event": "401547529",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 156 yds, 52.0 avg, 1 in 20, lng 54"
     },
     "bradley-bozeman": {
       "result": "L 13-16 at CHI",
@@ -506,7 +507,8 @@
       "event": "401547526",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 169 yds, 42.3 avg, 2 in 20, lng 47"
     },
     "cameron-latu": {
       "result": "W 34-3 at JAX",
@@ -1259,7 +1261,8 @@
       "event": "401547528",
       "espnId": "4379396",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 171 yds, 34.2 avg, 1 in 20, lng 47"
     },
     "jake-fromm": {
       "result": "L 26-29 at SEA",
@@ -1584,7 +1587,8 @@
       "event": "401547530",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 107 yds, 53.5 avg, lng 58"
     },
     "joe-burrow": {
       "result": "L 27-30 vs HOU",
@@ -1818,7 +1822,8 @@
       "ff": 0,
       "qbHits": 0,
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 161 yds, 53.7 avg, 1 in 20, lng 59, 2 TB"
     },
     "josh-jacobs": {
       "result": "W 16-12 vs NYJ",

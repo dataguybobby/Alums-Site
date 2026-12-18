@@ -1735,7 +1735,8 @@
       "event": "401671749",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 125 yds, 41.7 avg, lng 46"
     },
     "joe-burrow": {
       "result": "W 24-6 vs CLE",
@@ -1940,7 +1941,8 @@
       "event": "401671778",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 105 yds, 35.0 avg, 2 in 20, lng 50"
     },
     "josh-jacobs": {
       "result": "W 34-0 vs NO",

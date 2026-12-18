@@ -347,7 +347,8 @@
       "event": "401326575",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 215 yds, 43.0 avg, 3 in 20, lng 63, 1 TB"
     },
     "blake-haubeil": {
       "result": "L 10-18 at NO",
@@ -499,7 +500,8 @@
       "event": "401326580",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "7 punts, 328 yds, 46.9 avg, 1 in 20, lng 53, 1 TB"
     },
     "cameron-nizialek": {
       "result": "W 26-14 vs CLE",
@@ -1539,7 +1541,8 @@
       "event": "401326574",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 159 yds, 39.8 avg, lng 47"
     },
     "joe-burrow": {
       "result": "W 34-31 vs KC",

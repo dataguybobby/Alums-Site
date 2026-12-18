@@ -729,7 +729,8 @@
       "event": "321125005",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": true
+      "dnp": true,
+      "punt": "6 punts, 275 yds, 45.8 avg, 1 in 20, lng 55"
     },
     "ed-dickson": {
       "result": "W 16-13 at SD",

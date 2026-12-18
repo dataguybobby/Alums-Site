@@ -1950,7 +1950,8 @@
       "event": "401772756",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 53 yds, 53.0 avg, lng 53, 1 TB"
     },
     "joe-burrow": {
       "result": "W 33-31 vs PIT",

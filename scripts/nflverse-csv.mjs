@@ -87,3 +87,69 @@ export function textFromDownload(url, buf) {
   if (url.endsWith(".gz")) return gunzipSync(buf).toString("utf8");
   return buf.toString("utf8");
 }
+
+export function cachePath(url, cacheDir) {
+  return path.join(cacheDir, url.split("/").pop() || "download");
+}
+
+/** Download if missing; do not load the whole file into memory. */
+export async function ensureCached(url, cacheDir) {
+  const dest = cachePath(url, cacheDir);
+  if (fs.existsSync(dest) && fs.statSync(dest).size > 512) return dest;
+  await downloadToCache(url, cacheDir);
+  return dest;
+}
+
+/** Stream a CSV (optionally gzipped on disk) without holding every row. */
+export async function forEachCsvFile(filePath, onRow) {
+  const { createReadStream } = await import("node:fs");
+  const { createGunzip } = await import("node:zlib");
+  const stream = filePath.endsWith(".gz") ? createReadStream(filePath).pipe(createGunzip()) : createReadStream(filePath);
+  await forEachCsvStream(stream, onRow);
+}
+
+export function forEachCsvStream(stream, onRow) {
+  return new Promise((resolve, reject) => {
+    let header = null;
+    let row = [];
+    let cur = "";
+    let inQuotes = false;
+    stream.on("data", (chunk) => {
+      const text = chunk.toString("utf8");
+      for (let i = 0; i < text.length; i++) {
+        const c = text[i];
+        if (inQuotes) {
+          if (c === '"') {
+            if (text[i + 1] === '"') {
+              cur += '"';
+              i++;
+            } else inQuotes = false;
+          } else cur += c;
+        } else if (c === '"') inQuotes = true;
+        else if (c === ",") {
+          row.push(cur);
+          cur = "";
+        } else if (c === "\n") {
+          row.push(cur.replace(/\r$/, ""));
+          cur = "";
+          if (!header) header = row;
+          else if (row.some((cell) => cell && cell.trim())) {
+            onRow(Object.fromEntries(header.map((h, idx) => [h, row[idx] ?? ""])));
+          }
+          row = [];
+        } else cur += c;
+      }
+    });
+    stream.on("error", reject);
+    stream.on("end", () => {
+      if (cur.length || row.length) {
+        row.push(cur.replace(/\r$/, ""));
+        if (!header) header = row;
+        else if (row.some((cell) => cell && cell.trim())) {
+          onRow(Object.fromEntries(header.map((h, idx) => [h, row[idx] ?? ""])));
+        }
+      }
+      resolve();
+    });
+  });
+}

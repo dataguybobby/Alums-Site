@@ -261,7 +261,8 @@
       "event": "401671660",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 63 yds, 63.0 avg, lng 63"
     },
     "bowers": {
       "result": "L 13-28 at TB",
@@ -1642,7 +1643,8 @@
       "event": "401671788",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 213 yds, 42.6 avg, 3 in 20, lng 58"
     },
     "joe-burrow": {
       "result": "W 27-20 at DAL",

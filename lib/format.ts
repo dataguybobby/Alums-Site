@@ -17,41 +17,45 @@ export function teamScore(box: WeekBox | undefined): string {
   return m ? m[0] : "—";
 }
 
+function hasLine(value: unknown): value is string {
+  return Boolean(value) && value !== "-" && value !== "—";
+}
+
+export function stStatLine(box: WeekBox | undefined): string {
+  const snaps = Number(box?.snaps);
+  const snapLine = Number.isFinite(snaps) && snaps > 0 ? countNoun(snaps, "ST snap") : "";
+  const bits = [box?.kick, box?.punt, box?.ret, box?.st].filter(hasLine);
+  return formatStatText(bits.join(" | ") || snapLine || "—");
+}
+
 export function statLine(player: Player, box: WeekBox | undefined): string {
   if (!hasSnap(box)) return "—";
   const snaps = Number(box?.snaps);
   const snapLine = Number.isFinite(snaps) && snaps > 0 ? countNoun(snaps, "snap") : "";
+  let raw = "—";
   if (isOl(player.pos)) {
-    if (box?.olLine && box.olLine !== "-" && box.olLine !== "—") return box.olLine;
-    return snapLine || "—";
+    raw = hasLine(box?.olLine) ? box.olLine : snapLine || "—";
+  } else if (player.pos === "QB") {
+    raw = hasLine(box?.pass) ? box.pass : snapLine || "—";
+  } else if (player.pos === "RB") {
+    const rush = hasLine(box?.rush) ? box.rush : "";
+    const rec = hasLine(box?.recLine) ? box.recLine : "";
+    raw = [rush, rec].filter(Boolean).join(" | ") || snapLine || "—";
+  } else if (player.pos === "WR" || player.pos === "TE") {
+    raw = hasLine(box?.recLine) ? box.recLine : snapLine || "—";
+  } else if (isSt(player.pos)) {
+    raw = stStatLine(box);
+    return raw;
+  } else if (isDef(player.pos)) {
+    const def = hasLine(box?.def) ? box.def : "";
+    const ret = hasLine(box?.ret) ? box.ret : "";
+    const st = hasLine(box?.st) ? box.st : "";
+    raw = [def, ret, st].filter(Boolean).join(" | ") || snapLine || "—";
+  } else {
+    const extra = [box?.kick, box?.punt, box?.ret, box?.st].filter(hasLine);
+    raw = extra.length ? extra.join(" | ") : box?.note || snapLine || "—";
   }
-  if (player.pos === "QB") return box?.pass && box.pass !== "-" && box.pass !== "—" ? box.pass : snapLine || "—";
-  if (player.pos === "RB") {
-    const rush = box?.rush && box.rush !== "-" && box.rush !== "—" ? box.rush : "";
-    const rec = box?.recLine && box.recLine !== "-" && box.recLine !== "—" ? box.recLine : "";
-    return [rush, rec].filter(Boolean).join(" | ") || snapLine || "—";
-  }
-  if (player.pos === "WR" || player.pos === "TE") {
-    return box?.recLine && box.recLine !== "-" && box.recLine !== "—" ? box.recLine : snapLine || "—";
-  }
-  if (isSt(player.pos)) {
-    const kick = box?.kick && box.kick !== "-" && box.kick !== "—" ? box.kick : "";
-    const punt = box?.punt && box.punt !== "-" && box.punt !== "—" ? box.punt : "";
-    const ret = box?.ret && box.ret !== "-" && box.ret !== "—" ? box.ret : "";
-    const st = box?.st && box.st !== "-" && box.st !== "—" ? box.st : "";
-    return [kick, punt, ret, st].filter(Boolean).join(" | ") || snapLine || "—";
-  }
-  if (isDef(player.pos)) {
-    const def = box?.def && box.def !== "-" ? box.def : "";
-    const ret = box?.ret && box.ret !== "-" ? box.ret : "";
-    const st = box?.st && box.st !== "-" ? box.st : "";
-    return [def, ret, st].filter(Boolean).join(" | ") || snapLine || "—";
-  }
-  const extra = [box?.kick, box?.punt, box?.ret, box?.st].filter(
-    (value) => value && value !== "-" && value !== "—",
-  );
-  if (extra.length) return extra.join(" | ");
-  return box?.note || snapLine || "—";
+  return formatStatText(raw);
 }
 
 export function pprCell(player: Player, box: WeekBox | undefined): string {

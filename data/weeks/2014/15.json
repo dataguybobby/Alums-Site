@@ -835,7 +835,8 @@
       "event": "400554342",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "8 punts, 307 yds, 38.4 avg, 6 in 20, lng 48"
     },
     "ed-dickson": {
       "result": "W 19-17 vs TB",

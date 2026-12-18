@@ -438,7 +438,8 @@
       "event": "401128124",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 209 yds, 52.3 avg, 3 in 20, lng 57"
     },
     "cameron-nizialek": {
       "result": "W 23-17 vs ARI",
@@ -1421,7 +1422,8 @@
       "event": "401128098",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "8 punts, 381 yds, 47.6 avg, 1 in 20, lng 59, 1 TB"
     },
     "joe-walker": {
       "result": "L 17-23 at BAL",

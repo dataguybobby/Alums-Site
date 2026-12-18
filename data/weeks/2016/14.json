@@ -1068,7 +1068,8 @@
       "event": "400874556",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 236 yds, 47.2 avg, 1 in 20, lng 62"
     },
     "ed-dickson": {
       "result": "W 28-16 vs SD",

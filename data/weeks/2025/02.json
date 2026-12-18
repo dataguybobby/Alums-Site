@@ -336,7 +336,8 @@
       "event": "401772730",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 123 yds, 61.5 avg, lng 62"
     },
     "bowers": {
       "result": "L 9-20 vs LAC",
@@ -595,7 +596,8 @@
       "event": "401772727",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 130 yds, 43.3 avg, 2 in 20, lng 48"
     },
     "cameron-latu": {
       "result": "W 20-17 at KC",
@@ -2084,7 +2086,8 @@
       "event": "401772811",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 158 yds, 52.7 avg, 2 in 20, lng 56"
     },
     "joe-burrow": {
       "result": "W 31-27 vs JAX",
@@ -2290,7 +2293,8 @@
       "event": "401772726",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 259 yds, 51.8 avg, 2 in 20, lng 58"
     },
     "josh-fryar": {
       "result": "W 27-22 vs CAR",

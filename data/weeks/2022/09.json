@@ -280,7 +280,8 @@
       "event": "401437831",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 232 yds, 46.4 avg, 2 in 20, lng 53"
     },
     "bradley-bozeman": {
       "result": "L 21-42 at CIN",
@@ -431,7 +432,8 @@
       "event": "401437819",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 208 yds, 52.0 avg, 1 in 20, lng 67, 2 TB"
     },
     "cameron-nizialek": {
       "result": "BYE",
@@ -1157,7 +1159,8 @@
       "ff": 0,
       "qbHits": 0,
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 357 yds, 59.5 avg, 4 in 20, lng 74, 1 TB"
     },
     "jake-fromm": {
       "result": "L 17-20 vs MIN",
@@ -1423,7 +1426,8 @@
       "event": "401437820",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 168 yds, 42.0 avg, 1 in 20, lng 48"
     },
     "joe-burrow": {
       "result": "W 42-21 vs CAR",
@@ -1605,7 +1609,8 @@
       "event": "401437831",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 193 yds, 48.3 avg, 2 in 20, lng 67"
     },
     "josh-jacobs": {
       "result": "L 20-27 at JAX",

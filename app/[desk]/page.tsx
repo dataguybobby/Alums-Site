@@ -126,7 +126,10 @@ export default async function DeskHomePage({
               <div>
                 <h2>{seasonView ? `${SEASON_YEAR} season so far` : `Week ${week} board`}</h2>
                 <p className="lede-summary">{summary}</p>
-                <StatsUpdated iso={lastUpdated} />
+                <StatsUpdated
+                  iso={lastUpdated}
+                  caption={seasonView ? "Season snapshots through" : "Week snapshot"}
+                />
                 <p>
                   {desk.id === "oregon"
                     ? "Only players who recorded a snap. Practice-squad names stay on Players for a call-up."

@@ -457,7 +457,8 @@
       "event": "401220355",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 307 yds, 51.2 avg, 3 in 20, lng 61, 1 TB"
     },
     "cameron-nizialek": {
       "result": "L 16-30 at GB",
@@ -1486,7 +1487,8 @@
       "event": "401220293",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 81 yds, 40.5 avg, lng 44, 1 TB"
     },
     "joe-burrow": {
       "result": "W 33-25 vs JAX",

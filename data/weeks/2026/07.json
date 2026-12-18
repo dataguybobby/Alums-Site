@@ -286,7 +286,8 @@
       "event": "401873019",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 180 yds, 36.0 avg, 1 in 20, lng 46"
     },
     "nix": {
       "result": "W 30-16 at ARI",
@@ -363,7 +364,8 @@
       "event": "401873014",
       "espnId": "4799994",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 75 yds, 37.5 avg, 2 in 20, lng 42"
     },
     "brian-branch": {
       "result": "W 20-17 vs GB",
@@ -582,7 +584,8 @@
       "event": "401873011",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 89 yds, 44.5 avg, 1 in 20, lng 54"
     },
     "cameron-latu": {
       "result": "L 24-30 at CHI",
@@ -2152,7 +2155,8 @@
       "event": "401873016",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 199 yds, 49.8 avg, 1 in 20, lng 66, 1 TB"
     },
     "jordan-van-den-berg": {
       "result": "W 30-24 vs NE",

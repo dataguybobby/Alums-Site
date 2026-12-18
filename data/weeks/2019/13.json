@@ -457,7 +457,8 @@
       "event": "401128070",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 128 yds, 42.7 avg, 2 in 20, lng 46"
     },
     "cameron-nizialek": {
       "result": "W 20-17 vs SF",
@@ -1454,7 +1455,8 @@
       "event": "401128095",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 140 yds, 46.7 avg, 2 in 20, lng 47"
     },
     "joe-walker": {
       "result": "L 7-34 vs LA",

@@ -293,7 +293,8 @@
       "event": "401547493",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 240 yds, 48.0 avg, 1 in 20, lng 58"
     },
     "bradley-bozeman": {
       "result": "BYE",
@@ -1238,7 +1239,8 @@
       "event": "401547491",
       "espnId": "4379396",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 144 yds, 48.0 avg, 1 in 20, lng 52"
     },
     "jake-fromm": {
       "result": "L 7-14 at NYG",
@@ -1567,7 +1569,8 @@
       "event": "401547488",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 261 yds, 52.2 avg, 4 in 20, lng 65"
     },
     "joe-burrow": {
       "result": "BYE",
@@ -1772,7 +1775,8 @@
       "event": "401547489",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 112 yds, 56.0 avg, lng 57"
     },
     "josh-jacobs": {
       "result": "L 12-30 at CHI",

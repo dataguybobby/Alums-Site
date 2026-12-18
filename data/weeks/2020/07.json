@@ -412,7 +412,8 @@
       "event": "401220259",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 255 yds, 51.0 avg, 1 in 20, lng 57"
     },
     "cameron-nizialek": {
       "result": "L 22-23 vs DET",
@@ -1513,7 +1514,8 @@
       "event": "401220183",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 207 yds, 41.4 avg, 1 in 20, lng 62"
     },
     "joe-burrow": {
       "result": "L 34-37 vs CLE",

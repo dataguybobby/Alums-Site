@@ -259,7 +259,8 @@
       "event": "401873024",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 173 yds, 43.3 avg, 2 in 20, lng 48"
     },
     "nix": {
       "result": "W 28-24 vs KC",
@@ -352,7 +353,8 @@
       "event": "401873030",
       "espnId": "4799994",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 217 yds, 43.4 avg, 2 in 20, lng 50"
     },
     "brian-branch": {
       "result": "W 19-15 vs MIN",
@@ -556,7 +558,8 @@
       "event": "401873027",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 168 yds, 42.0 avg, 2 in 20, lng 54"
     },
     "cameron-latu": {
       "result": "W 24-19 at MIA",
@@ -1408,7 +1411,8 @@
       "event": "401873032",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 191 yds, 47.8 avg, 3 in 20, lng 57"
     },
     "muhammad": {
       "result": "W 42-7 vs IND",

@@ -745,7 +745,8 @@
       "event": "321209023",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": true
+      "dnp": true,
+      "punt": "7 punts, 332 yds, 47.4 avg, 2 in 20, lng 79"
     },
     "ed-dickson": {
       "result": "L 28-31 at WSH",

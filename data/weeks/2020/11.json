@@ -401,7 +401,8 @@
       "event": "401220167",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 249 yds, 41.5 avg, 1 in 20, lng 52, 1 TB"
     },
     "cameron-nizialek": {
       "result": "L 9-24 at NO",
@@ -1453,7 +1454,8 @@
       "event": "401220191",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 117 yds, 39.0 avg, lng 40"
     },
     "joe-burrow": {
       "result": "L 9-20 at WSH",

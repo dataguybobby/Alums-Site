@@ -313,7 +313,8 @@
       "event": "401772747",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "7 punts, 367 yds, 52.4 avg, 2 in 20, lng 63, 1 TB"
     },
     "bowers": {
       "result": "L 6-40 at IND",
@@ -1935,7 +1936,8 @@
       "event": "401772853",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 96 yds, 48.0 avg, 1 in 20, lng 54"
     },
     "joe-burrow": {
       "result": "L 24-37 vs DET",
@@ -2121,7 +2123,8 @@
       "event": "401772743",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 182 yds, 45.5 avg, 1 in 20, lng 60"
     },
     "josh-fryar": {
       "result": "L 21-22 vs TEN",

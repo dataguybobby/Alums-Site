@@ -264,7 +264,8 @@
       "event": "401671756",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 106 yds, 53.0 avg, 1 in 20, lng 60"
     },
     "bowers": {
       "result": "L 18-34 at DEN",
@@ -1848,7 +1849,8 @@
       "event": "401671626",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 168 yds, 56.0 avg, 1 in 20, lng 67, 1 TB"
     },
     "josh-jacobs": {
       "result": "W 24-19 at LA",

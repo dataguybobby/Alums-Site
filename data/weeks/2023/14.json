@@ -532,7 +532,8 @@
       "event": "401547582",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "8 punts, 405 yds, 50.6 avg, 2 in 20, lng 65"
     },
     "cameron-latu": {
       "result": "W 28-16 vs SEA",
@@ -1325,7 +1326,8 @@
       "event": "401547579",
       "espnId": "4379396",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 325 yds, 54.2 avg, 2 in 20, lng 63"
     },
     "jake-fromm": {
       "result": "BYE",
@@ -1665,7 +1667,8 @@
       "event": "401547584",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 287 yds, 57.4 avg, 2 in 20, lng 83, 1 TB"
     },
     "joe-burrow": {
       "result": "W 34-14 vs IND",
@@ -1869,7 +1872,8 @@
       "event": "401547585",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 191 yds, 47.8 avg, 2 in 20, lng 51"
     },
     "josh-jacobs": {
       "result": "L 0-3 vs MIN",

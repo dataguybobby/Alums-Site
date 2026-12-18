@@ -305,7 +305,8 @@
       "event": "401873092",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 213 yds, 53.3 avg, 3 in 20, lng 57"
     },
     "nix": {
       "result": "L 5-27 at PIT",
@@ -398,7 +399,8 @@
       "event": "401873084",
       "espnId": "4799994",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 166 yds, 55.3 avg, lng 62, 2 TB"
     },
     "brian-branch": {
       "result": "L 35-39 vs CHI",
@@ -609,7 +611,8 @@
       "event": "401873083",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 206 yds, 41.2 avg, 2 in 20, lng 54, 1 TB"
     },
     "cameron-latu": {
       "result": "W 35-10 at LAC",
@@ -1535,7 +1538,8 @@
       "event": "401873093",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 216 yds, 43.2 avg, 2 in 20, lng 52"
     },
     "muhammad": {
       "result": "W 37-20 vs TEN",
@@ -2246,7 +2250,8 @@
       "event": "401873088",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 173 yds, 43.3 avg, 2 in 20, lng 53"
     },
     "jordan-van-den-berg": {
       "result": "W 39-35 at DET",

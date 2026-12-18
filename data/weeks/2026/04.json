@@ -292,7 +292,8 @@
       "ff": 0,
       "qbHits": 0,
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 259 yds, 43.2 avg, 1 in 20, lng 52"
     },
     "nix": {
       "result": "L 14-24 at SF",
@@ -591,7 +592,8 @@
       "event": "401872964",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 259 yds, 51.8 avg, 3 in 20, lng 62, 1 TB"
     },
     "cameron-latu": {
       "result": "W 29-26 at BUF",
@@ -1521,7 +1523,8 @@
       "event": "401872977",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 220 yds, 44.0 avg, 1 in 20, lng 47, 1 TB"
     },
     "muhammad": {
       "result": "W 22-17 at CIN",
@@ -2229,7 +2232,8 @@
       "event": "401872966",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 146 yds, 48.7 avg, 2 in 20, lng 51"
     },
     "jordan-van-den-berg": {
       "result": "W 23-12 vs NYJ",

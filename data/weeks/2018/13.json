@@ -491,7 +491,8 @@
       "event": "401030871",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 93 yds, 46.5 avg, 1 in 20, lng 50"
     },
     "cameron-wake": {
       "result": "W 21-17 vs BUF",
@@ -1518,7 +1519,8 @@
       "event": "401030965",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "7 punts, 339 yds, 48.4 avg, 2 in 20, lng 57, 2 TB"
     },
     "joe-walker": {
       "result": "W 20-17 at GB",

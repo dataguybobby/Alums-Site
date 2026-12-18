@@ -459,7 +459,8 @@
       "event": "401220339",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 115 yds, 28.8 avg, 1 in 20, lng 42, 1 TB"
     },
     "cameron-nizialek": {
       "result": "L 27-31 vs TB",
@@ -1524,7 +1525,8 @@
       "event": "401220294",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 275 yds, 45.8 avg, 2 in 20, lng 57"
     },
     "joe-burrow": {
       "result": "W 27-17 vs PIT",

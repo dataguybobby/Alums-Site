@@ -776,7 +776,8 @@
       "event": "400554429",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 183 yds, 45.8 avg, 2 in 20, lng 48"
     },
     "ed-dickson": {
       "result": "W 41-10 at NO",

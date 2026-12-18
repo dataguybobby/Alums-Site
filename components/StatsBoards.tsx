@@ -3,7 +3,7 @@
 import { useMemo, useState, type ReactNode } from "react";
 // week switching is server-driven via weekHref links
 import Link from "next/link";
-import { avg, parseBox, pct, pprCell, statLine } from "@/lib/format";
+import { avg, parseBox, pct, pprCell, stStatLine, statLine } from "@/lib/format";
 import { deskHref, playerHref } from "@/lib/desks";
 import { dash, hasSnap, isDef, isOl, isSt, pprValue } from "@/lib/scoring";
 import type { DeskSlug, Player, WeekBox } from "@/lib/types";
@@ -45,15 +45,17 @@ function Table({
   title,
   heads,
   rows,
+  empty,
 }: {
   title: string;
   heads: string[];
   rows: ReactNode;
+  empty?: ReactNode;
 }) {
   return (
     <div className="stat-block">
       <h3>{title}</h3>
-      <div className="table-wrap">
+      <div className={`table-wrap${empty ? " table-wrap-empty" : ""}`}>
         <table className="box-grid">
           <thead>
             <tr>
@@ -64,7 +66,17 @@ function Table({
               ))}
             </tr>
           </thead>
-          <tbody>{rows}</tbody>
+          <tbody>
+            {empty ? (
+              <tr>
+                <td colSpan={heads.length} className="empty-board">
+                  {empty}
+                </td>
+              </tr>
+            ) : (
+              rows
+            )}
+          </tbody>
         </table>
       </div>
     </div>
@@ -124,6 +136,21 @@ export function StatsBoards({
   const special = sorted.filter(
     (p) => isSt(p.pos) || boxes[p.id]?.kick || boxes[p.id]?.punt || boxes[p.id]?.ret || boxes[p.id]?.st,
   );
+  const stOnly = filter === "ST";
+  const boardEmpty =
+    !sorted.length ? (
+      <>
+        {seasonSelected
+          ? `No ${filter === "all" ? "players" : `${filter} players`} have a stored box for the season so far.`
+          : `No ${filter === "all" ? "players" : `${filter} players`} have a played box in Week ${week} yet.`}
+        {!seasonSelected && seasonHref ? (
+          <>
+            {" "}
+            <Link href={seasonHref}>Open Season so far</Link> for totals through the last completed week.
+          </>
+        ) : null}
+      </>
+    ) : null;
 
   return (
     <>
@@ -164,6 +191,7 @@ export function StatsBoards({
       <Table
         title={boardTitle || `Week ${week} board`}
         heads={["Rank", "Player", "Pos", "Pro team", "Result", "Line", "PPR"]}
+        empty={boardEmpty}
         rows={sorted.map((p, i) => (
           <tr key={p.id}>
             <th scope="row">{i + 1}</th>
@@ -173,12 +201,12 @@ export function StatsBoards({
             <td>{p.pos}</td>
             <td>{p.team}</td>
             <td>{boxes[p.id]?.result || "—"}</td>
-            <td>{statLine(p, boxes[p.id])}</td>
+            <td>{stOnly ? stStatLine(boxes[p.id]) : statLine(p, boxes[p.id])}</td>
             <td>{pprCell(p, boxes[p.id])}</td>
           </tr>
         ))}
       />
-      {passing.length ? (
+      {!stOnly && passing.length ? (
       <Table
         title="Passing"
         heads={["Player", "Pos", "Team", "CMP", "ATT", "CMP%", "YDS", "AVG", "TD", "INT", "PPR"]}
@@ -201,7 +229,7 @@ export function StatsBoards({
           })}
       />
       ) : null}
-      {rushing.length ? (
+      {!stOnly && rushing.length ? (
       <Table
         title="Rushing"
         heads={["Player", "Pos", "Team", "ATT", "YDS", "AVG", "TD", "PPR"]}
@@ -221,7 +249,7 @@ export function StatsBoards({
           })}
       />
       ) : null}
-      {receiving.length ? (
+      {!stOnly && receiving.length ? (
       <Table
         title="Receiving"
         heads={["Player", "Pos", "Team", "TGT", "REC", "YDS", "TD", "PPR"]}
@@ -241,7 +269,7 @@ export function StatsBoards({
           })}
       />
       ) : null}
-      {defense.length ? (
+      {!stOnly && defense.length ? (
       <Table
         title="Defense"
         heads={["Player", "Pos", "Team", "Result", "Line", "Tackles", "Sacks", "TFL", "PD", "INT", "FF"]}
@@ -264,7 +292,7 @@ export function StatsBoards({
           })}
       />
       ) : null}
-      {line.length ? (
+      {!stOnly && line.length ? (
       <Table
         title="Offensive line"
         heads={["Player", "Pos", "Team", "Result", "Snaps", "Line"]}
@@ -276,7 +304,7 @@ export function StatsBoards({
                 {nameCells(p)}
                 <td>{w?.result || "—"}</td>
                 <td>{dash(w?.snaps)}</td>
-                <td>{dash(w?.olLine)}</td>
+                <td>{dash(w?.olLine || (w?.snaps ? `${w.snaps} snaps` : ""))}</td>
               </tr>
             );
           })}

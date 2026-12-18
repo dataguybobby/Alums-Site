@@ -305,7 +305,8 @@
       "event": "401437810",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 80 yds, 40.0 avg, 2 in 20, lng 46"
     },
     "bradley-bozeman": {
       "result": "L 34-37 at ATL",
@@ -467,7 +468,8 @@
       "event": "401437813",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "8 punts, 374 yds, 46.8 avg, 3 in 20, lng 60"
     },
     "cameron-nizialek": {
       "result": "L 13-35 at PHI",
@@ -1183,7 +1185,8 @@
       "event": "401437805",
       "espnId": "4379396",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 267 yds, 53.4 avg, 2 in 20, lng 66, 1 TB"
     },
     "jake-fromm": {
       "result": "W 17-16 at IND",
@@ -1664,7 +1667,8 @@
       "event": "401437805",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 210 yds, 52.5 avg, 2 in 20, lng 57"
     },
     "josh-jacobs": {
       "result": "L 0-24 at NO",

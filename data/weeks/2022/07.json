@@ -280,7 +280,8 @@
       "event": "401437791",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 94 yds, 47.0 avg, 2 in 20, lng 58"
     },
     "bradley-bozeman": {
       "result": "W 21-3 vs TB",
@@ -455,7 +456,8 @@
       "event": "401437800",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "1 punts, 55 yds, 55.0 avg, 1 in 20, lng 55"
     },
     "cameron-nizialek": {
       "result": "L 10-16 at MIA",
@@ -1134,7 +1136,8 @@
       "event": "401437793",
       "espnId": "4379396",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 279 yds, 46.5 avg, 2 in 20, lng 62, 2 TB"
     },
     "jake-fromm": {
       "result": "W 23-21 vs GB",
@@ -1420,7 +1423,8 @@
       "event": "401437801",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 228 yds, 45.6 avg, 3 in 20, lng 50"
     },
     "joe-burrow": {
       "result": "W 35-17 vs ATL",
@@ -1602,7 +1606,8 @@
       "event": "401437792",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 181 yds, 60.3 avg, 1 in 20, lng 69, 1 TB"
     },
     "josh-jacobs": {
       "result": "W 38-20 vs HOU",

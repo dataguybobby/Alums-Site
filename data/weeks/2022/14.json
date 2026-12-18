@@ -399,7 +399,8 @@
       "event": "401437891",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 197 yds, 49.3 avg, 2 in 20, lng 60"
     },
     "cameron-nizialek": {
       "result": "L 14-16 vs BAL",
@@ -830,7 +831,8 @@
       "event": "401437890",
       "espnId": "4040607",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 205 yds, 41.0 avg, 2 in 20, lng 51"
     },
     "dye": {
       "result": "L 23-34 at DET",
@@ -1133,7 +1135,8 @@
       "event": "401437897",
       "espnId": "4379396",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 157 yds, 52.3 avg, lng 61"
     },
     "jake-fromm": {
       "result": "BYE",
@@ -1410,7 +1413,8 @@
       "event": "401437896",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 176 yds, 44.0 avg, lng 55"
     },
     "joe-burrow": {
       "result": "W 23-10 vs CLE",
@@ -1594,7 +1598,8 @@
       "event": "401437894",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 124 yds, 41.3 avg, 1 in 20, lng 46"
     },
     "josh-jacobs": {
       "result": "L 16-17 at LA",

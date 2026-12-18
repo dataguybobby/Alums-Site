@@ -337,7 +337,8 @@
       "event": "401326128",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 294 yds, 49.0 avg, 1 in 20, lng 60"
     },
     "blake-haubeil": {
       "result": "W 26-7 vs NO",
@@ -484,7 +485,8 @@
       "event": "401326130",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 209 yds, 52.3 avg, 1 in 20, lng 56, 1 TB"
     },
     "cameron-nizialek": {
       "result": "L 25-48 at TB",
@@ -493,7 +495,8 @@
       "event": "401326358",
       "espnId": "3072765",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 157 yds, 39.3 avg, 1 in 20, lng 54, 1 TB"
     },
     "carl-nassib": {
       "result": "W 26-17 at PIT",

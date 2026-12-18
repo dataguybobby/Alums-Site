@@ -330,7 +330,8 @@
       "event": "401326448",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "3 punts, 158 yds, 52.7 avg, 1 in 20, lng 63"
     },
     "blake-haubeil": {
       "result": "W 19-13 at ATL",
@@ -469,7 +470,8 @@
       "event": "401326442",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "7 punts, 364 yds, 52.0 avg, 2 in 20, lng 63"
     },
     "cameron-nizialek": {
       "result": "L 13-19 vs CAR",

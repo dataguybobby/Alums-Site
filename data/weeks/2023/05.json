@@ -265,7 +265,8 @@
       "ff": 0,
       "qbHits": 0,
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 219 yds, 54.8 avg, lng 62"
     },
     "bradley-bozeman": {
       "result": "L 24-42 at DET",
@@ -469,7 +470,8 @@
       "event": "401547463",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 234 yds, 39.0 avg, 2 in 20, lng 48"
     },
     "cameron-latu": {
       "result": "W 42-10 vs DAL",
@@ -1759,7 +1761,8 @@
       "ff": 0,
       "qbHits": 0,
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 154 yds, 30.8 avg, 3 in 20, lng 50"
     },
     "josh-jacobs": {
       "result": "W 17-13 vs GB",

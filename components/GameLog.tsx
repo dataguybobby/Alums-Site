@@ -30,6 +30,7 @@ export function gameResult(box: WeekBox | undefined, blankMissing = false): stri
 export function GameLog({ player, weekRows, blankMissing = false, pprOk }: Props) {
   const def = isDef(player.pos);
   const ol = isOl(player.pos);
+  const showRet = weekRows.some((row) => row.box?.ret && row.box.ret !== "-" && row.box.ret !== "—");
   const idleCell = (value: unknown, idle: boolean) => {
     if (idle) return blankMissing ? "" : "—";
     return cell(value, blankMissing);
@@ -87,6 +88,7 @@ export function GameLog({ player, weekRows, blankMissing = false, pprOk }: Props
               <th scope="col">Rec</th>
               <th scope="col">Rec yds</th>
               <th scope="col">Rec TD</th>
+              {showRet ? <th scope="col">Returns</th> : null}
               <th scope="col">PPR</th>
             </tr>
           </thead>
@@ -100,6 +102,7 @@ export function GameLog({ player, weekRows, blankMissing = false, pprOk }: Props
                 <td>{cell(row.box?.rec, blankMissing)}</td>
                 <td>{cell(row.box?.recYds, blankMissing)}</td>
                 <td>{cell(row.box?.recTD, blankMissing)}</td>
+                {showRet ? <td>{cell(row.box?.ret, blankMissing)}</td> : null}
                 <td>{cell(row.box?.ppr, blankMissing)}</td>
               </tr>
             ))}
@@ -121,6 +124,7 @@ export function GameLog({ player, weekRows, blankMissing = false, pprOk }: Props
               <th scope="col">FF</th>
               <th scope="col">QBH</th>
               <th scope="col">Snaps</th>
+              {showRet ? <th scope="col">Returns</th> : null}
             </tr>
           </thead>
           <tbody>
@@ -139,6 +143,7 @@ export function GameLog({ player, weekRows, blankMissing = false, pprOk }: Props
                   <td>{idleCell(row.box?.ff, idle)}</td>
                   <td>{idleCell(row.box?.qbHits, idle)}</td>
                   <td>{idleCell(row.box?.snaps, idle)}</td>
+                  {showRet ? <td>{idleCell(row.box?.ret, idle)}</td> : null}
                 </tr>
               );
             })}

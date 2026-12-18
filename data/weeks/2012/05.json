@@ -706,7 +706,8 @@
       "event": "321007023",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": true
+      "dnp": true,
+      "punt": "4 punts, 185 yds, 46.3 avg, 1 in 20, lng 57"
     },
     "ed-dickson": {
       "result": "W 9-6 at KC",

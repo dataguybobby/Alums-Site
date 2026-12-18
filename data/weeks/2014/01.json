@@ -817,7 +817,8 @@
       "event": "400554301",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 218 yds, 43.6 avg, lng 61, 2 TB"
     },
     "ed-dickson": {
       "result": "W 20-14 at TB",

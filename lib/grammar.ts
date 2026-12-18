@@ -41,6 +41,8 @@ const COUNT_NOUNS: Array<[RegExp, string, string]> = [
   [/\b1 targets\b/gi, "1 target", "targets"],
   [/\b1 carries\b/gi, "1 carry", "carries"],
   [/\b1 sacks\b/gi, "1 sack", "sacks"],
+  [/\b1 punts\b/gi, "1 punt", "punts"],
+  [/\b1 returns\b/gi, "1 return", "returns"],
 ];
 
 export function fixCountNouns(text: string): string {

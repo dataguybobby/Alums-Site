@@ -267,7 +267,8 @@
       "event": "401547568",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 252 yds, 50.4 avg, 2 in 20, lng 62, 1 TB"
     },
     "bradley-bozeman": {
       "result": "L 18-21 at TB",
@@ -463,7 +464,8 @@
       "event": "401547571",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "7 punts, 354 yds, 50.6 avg, 2 in 20, lng 69, 2 TB"
     },
     "cameron-latu": {
       "result": "W 42-19 at PHI",
@@ -1267,7 +1269,8 @@
       "event": "401547569",
       "espnId": "4379396",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "8 punts, 369 yds, 46.1 avg, 1 in 20, lng 61, 1 TB"
     },
     "jake-fromm": {
       "result": "L 15-45 vs MIA",
@@ -1592,7 +1595,8 @@
       "event": "401547567",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "8 punts, 367 yds, 45.9 avg, 7 in 20, lng 62, 1 TB"
     },
     "joe-burrow": {
       "result": "W 34-31 at JAX",

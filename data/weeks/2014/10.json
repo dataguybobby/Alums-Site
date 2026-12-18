@@ -765,7 +765,8 @@
       "event": "400554397",
       "espnId": "15209",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "6 punts, 268 yds, 44.7 avg, 1 in 20, lng 49"
     },
     "ed-dickson": {
       "result": "L 21-45 at PHI",

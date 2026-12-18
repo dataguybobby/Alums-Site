@@ -279,7 +279,8 @@
       "event": "401437838",
       "espnId": "4045180",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 259 yds, 51.8 avg, 2 in 20, lng 62, 1 TB"
     },
     "bradley-bozeman": {
       "result": "W 25-15 vs ATL",
@@ -427,7 +428,8 @@
       "event": "401437837",
       "espnId": "3051397",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 229 yds, 45.8 avg, 2 in 20, lng 52"
     },
     "cameron-nizialek": {
       "result": "W 20-10 vs NO",
@@ -1115,7 +1117,8 @@
       "event": "401435638",
       "espnId": "4379396",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "2 punts, 122 yds, 61.0 avg, lng 63"
     },
     "jake-fromm": {
       "result": "W 32-21 at PHI",
@@ -1401,7 +1404,8 @@
       "event": "401437842",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "5 punts, 200 yds, 40.0 avg, 1 in 20, lng 44, 1 TB"
     },
     "joe-burrow": {
       "result": "BYE",

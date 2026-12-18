@@ -119,7 +119,10 @@ export default async function PastDeskHomePage({
               <div>
                 <h2>{seasonView ? `${year} season totals` : `Week ${week} board`}</h2>
                 <p className="lede-summary">{summary}</p>
-                <StatsUpdated iso={file?.lastUpdated ?? null} />
+                <StatsUpdated
+                  iso={file?.lastUpdated ?? null}
+                  caption={seasonView ? "Season snapshots through" : "Week snapshot"}
+                />
                 <p>Result, line, and PPR from the stored {year} snapshots. A bye is never a game.</p>
               </div>
               <Link className="more" href={deskHref(deskSlug, "stats", year)}>

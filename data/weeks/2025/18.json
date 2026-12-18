@@ -1952,7 +1952,8 @@
       "event": "401772956",
       "espnId": "3126368",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "7 punts, 355 yds, 50.7 avg, 4 in 20, lng 58, 1 TB"
     },
     "joe-burrow": {
       "result": "L 18-20 vs CLE",
@@ -2154,7 +2155,8 @@
       "event": "401772960",
       "espnId": "4260224",
       "source": "nflverse",
-      "dnp": false
+      "dnp": false,
+      "punt": "4 punts, 191 yds, 47.8 avg, 3 in 20, lng 54"
     },
     "josh-fryar": {
       "result": "L 20-37 at LA",
